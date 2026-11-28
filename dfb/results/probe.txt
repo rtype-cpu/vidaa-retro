@@ -1,0 +1,123 @@
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=1302
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: dfbtest
+commandline read: probe
+  init(NULL, NULL)                                     -> 0
+[1;33mInit wrapper sys mutex successful. Pid:1302
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 27, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+  create(&dfb)                                         -> 0
+layout IDirectFB              expected 124 bytes, allocated 124: matches
+slot IDirectFB 0 value 0x1c12508
+slot IDirectFB 1 value 0xb15171d
+slot IDirectFB 2 value (nil)
+slot IDirectFB 3 offset 22079 dfb 
+slot IDirectFB 4 offset 25fd5 dfb 
+slot IDirectFB 5 offset 25be5 dfb 
+slot IDirectFB 6 offset 24191 dfb 
+slot IDirectFB 7 offset 24691 dfb 
+slot IDirectFB 8 offset 244a1 dfb 
+slot IDirectFB 9 offset 25b05 dfb 
+slot IDirectFB 10 offset 23f8d dfb 
+slot IDirectFB 11 offset 23d91 dfb 
+slot IDirectFB 12 offset 23bed dfb 
+slot IDirectFB 13 offset 239e9 dfb 
+slot IDirectFB 14 offset 2383d dfb 
+slot IDirectFB 15 offset 23245 dfb 
+slot IDirectFB 16 offset 23641 dfb 
+slot IDirectFB 17 offset 2310d dfb 
+slot IDirectFB 18 offset 233f1 dfb 
+slot IDirectFB 19 offset 22f81 dfb 
+slot IDirectFB 20 offset 22df9 dfb 
+slot IDirectFB 21 offset 22c25 dfb 
+slot IDirectFB 22 offset 22a69 dfb 
+slot IDirectFB 23 offset 2292d dfb 
+slot IDirectFB 24 offset 22811 dfb 
+slot IDirectFB 25 offset 226e9 dfb 
+slot IDirectFB 26 offset 225f1 dfb 
+slot IDirectFB 27 offset 224f9 dfb 
+slot IDirectFB 28 offset 22401 dfb 
+slot IDirectFB 29 offset 22309 dfb 
+slot IDirectFB 30 offset 22171 dfb 
+  dfb->GetDeviceDescription(dfb, &device)              -> 0
+graphics device: "Software Rasterizer" by "Generic"
+  dfb->GetDisplayLayer(dfb, DLID_PRIMARY, &layer)      -> 0
+layout IDirectFBDisplayLayer  expected 172 bytes, allocated 212: DIFFERENT
+slot IDirectFBDisplayLayer 0 value 0x1c12778
+slot IDirectFBDisplayLayer 1 value 0xb15171d
+slot IDirectFBDisplayLayer 2 value (nil)
+slot IDirectFBDisplayLayer 3 offset 6180d dfb 
+slot IDirectFBDisplayLayer 4 offset 63475 dfb 
+slot IDirectFBDisplayLayer 5 offset 62121 dfb 
+slot IDirectFBDisplayLayer 6 offset 616e1 dfb 
+slot IDirectFBDisplayLayer 7 offset 62591 dfb 
+slot IDirectFBDisplayLayer 8 offset 64a75 dfb 
+slot IDirectFBDisplayLayer 9 offset 650c5 dfb 
+slot IDirectFBDisplayLayer 10 offset 64f9d dfb 
+slot IDirectFBDisplayLayer 11 offset 64dad dfb 
+slot IDirectFBDisplayLayer 12 offset 63fed dfb 
+slot IDirectFBDisplayLayer 13 offset 63ead dfb 
+slot IDirectFBDisplayLayer 14 offset 63be5 dfb 
+slot IDirectFBDisplayLayer 15 offset 645e1 dfb 
+slot IDirectFBDisplayLayer 16 offset 62411 dfb 
+slot IDirectFBDisplayLayer 17 offset 62231 dfb 
+slot IDirectFBDisplayLayer 18 offset 61d59 dfb 
+slot IDirectFBDisplayLayer 19 offset 61d99 dfb 
+slot IDirectFBDisplayLayer 20 offset 64b71 dfb 
+slot IDirectFBDisplayLayer 21 offset 64899 dfb 
+slot IDirectFBDisplayLayer 22 offset 62909 dfb 
+slot IDirectFBDisplayLayer 23 offset 627c9 dfb 
+slot IDirectFBDisplayLayer 24 offset 644c1 dfb 
+slot IDirectFBDisplayLayer 25 offset 643a1 dfb 
+slot IDirectFBDisplayLayer 26 offset 64251 dfb 
+slot IDirectFBDisplayLayer 27 offset 640f9 dfb 
+slot IDirectFBDisplayLayer 28 offset 63ab9 dfb 
+slot IDirectFBDisplayLayer 29 offset 637d9 dfb 
+slot IDirectFBDisplayLayer 30 offset 63955 dfb 
+slot IDirectFBDisplayLayer 31 offset 636cd dfb 
+slot IDirectFBDisplayLayer 32 offset 635a5 dfb 
+slot IDirectFBDisplayLayer 33 offset 653c9 dfb 
+slot IDirectFBDisplayLayer 34 offset 631b9 dfb 
+slot IDirectFBDisplayLayer 35 offset 62e1d dfb 
+slot IDirectFBDisplayLayer 36 offset 62cb9 dfb 
+slot IDirectFBDisplayLayer 37 offset 63069 dfb 
+slot IDirectFBDisplayLayer 38 offset 62f31 dfb 
+slot IDirectFBDisplayLayer 39 offset 62b31 dfb 
+slot IDirectFBDisplayLayer 40 offset 62a25 dfb 
+slot IDirectFBDisplayLayer 41 offset 626d1 dfb 
+slot IDirectFBDisplayLayer 42 offset 63309 dfb 
+slot IDirectFBDisplayLayer 43 offset 62015 dfb 
+slot IDirectFBDisplayLayer 44 offset 61df5 dfb 
+slot IDirectFBDisplayLayer 45 offset 64c7d dfb 
+slot IDirectFBDisplayLayer 46 offset 61f29 dfb 
+slot IDirectFBDisplayLayer 47 value (nil)
+slot IDirectFBDisplayLayer 48 offset 61c25 dfb 
+slot IDirectFBDisplayLayer 49 offset 61b19 dfb 
+slot IDirectFBDisplayLayer 50 offset 61a01 dfb 
+slot IDirectFBDisplayLayer 51 offset 61905 dfb 
+slot IDirectFBDisplayLayer 52 value (nil)
+  layer->GetConfiguration(layer, &config)              -> 0
+main screen layer: 1920 x 1080, pixel format 0x00418c25
+the library does not match the public headers closely enough; not drawing
+[1;33mDestroy wrapper sys mutex successful. Pid:1302
+[0mdisconnected, exit 1

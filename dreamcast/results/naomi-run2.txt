@@ -1,0 +1,40 @@
+exit code 0
+GPU: Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd30d0000 RAM(16 MB) 0xdf0d0000 VRAM64(8 MB) 0xd70d0000 ARAM(2 MB) 0xf30d0000
+loading /APPS/dreamcast/naomi/mvsc2.zip (resolution 640x480, threaded drawing enabled, sorting per-triangle (normal))
+[BOOT] retro_load_game: /APPS/dreamcast/naomi/mvsc2.zip
+File extension is: .zip
+emulator asks for GPU context type 2, version 0.0, depth 1, stencil 1, bottom-left 1
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd30d0000 RAM(32 MB) 0xdf0d0000 VRAM64(16 MB) 0xd70d0000 ARAM(8 MB) 0xf30d0000
+[NAOMI] NAOMI GAME ID [MARVEL VS CAPCOM2  JAPAN] region ff players 2 vertical 1
+[BOOT] Game ID is [MARVEL VS CAPCOM2  JAPAN]
+[NAOMI] Initializing Naomi EEPROM for game MARVEL VS CAPCOM2  JAPAN        
+[NAOMI] EEPROM: horizontal monitor orientation
+[BOOT] Game ID is [MARVEL VS CAPCOM2  JAPAN]
+emulator reports 640x480 (max 853x853), 59.83 frames a second, sound 44100 Hz
+frame buffer 853x853: complete
+[RENDERER] OpenGL ES version 3.2
+[RENDERER] Vendor 'ARM' Renderer 'Mali-G57' Version 'OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19'
+[RENDERER] glBlitFramebuffer test successful
+emulator sets picture 640x480 (max 853x853)
+t=  5s  speed 195.0%  new pictures  30.3/s  run calls  35.3/s  (640x480)
+t= 10s  speed 196.0%  new pictures  41.2/s  run calls  45.1/s  (640x480)
+t= 15s  speed 209.7%  new pictures  31.8/s  run calls  36.8/s  (640x480)
+t= 20s  speed 214.6%  new pictures  30.2/s  run calls  35.4/s  (640x480)
+t= 26s  speed 181.8%  new pictures  40.9/s  run calls  44.6/s  (640x480)
+t= 31s  speed 217.4%  new pictures  36.4/s  run calls  41.0/s  (640x480)
+t= 36s  speed 215.0%  new pictures  29.9/s  run calls  35.3/s  (640x480)
+t= 41s  speed 183.6%  new pictures  38.3/s  run calls  42.2/s  (640x480)
+t= 46s  speed 205.4%  new pictures  37.9/s  run calls  42.1/s  (640x480)
+t= 51s  speed 224.3%  new pictures  29.7/s  run calls  35.1/s  (640x480)
+t= 56s  speed 193.2%  new pictures  35.3/s  run calls  39.7/s  (640x480)
+t= 61s  speed 184.7%  new pictures  40.6/s  run calls  44.0/s  (640x480)
+t= 66s  speed 224.4%  new pictures  29.9/s  run calls  35.3/s  (640x480)
+t= 71s  speed 205.2%  new pictures  33.5/s  run calls  38.3/s  (640x480)
+t= 76s  speed 190.5%  new pictures  40.3/s  run calls  44.2/s  (640x480)
+total: 80.0 s, sound for 160.4 s of game time, 2751 new pictures, 362 repeats
+requests the emulator made that this test does not answer: 65581 52 16 69 35 18 65582 28 12 57 13 23 8388610 8388612 55 39 1 65585
+GL error at end: 0x0
+done

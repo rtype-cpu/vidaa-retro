@@ -1,0 +1,73 @@
+=== scale 0.5
+Resolution: 320 x 240
+(null): line 1: syntax error
+(null): line 2: syntax error
+(null): line 3: syntax error
+(null): line 4: syntax error
+(null): line 5: syntax error
+(null): line 6: syntax error
+(null): line 41: syntax error
+(null): line 42: syntax error
+(null): line 43: syntax error
+(null): line 44: syntax error
+Too many errors... Give up read (null)
+tv-sdl: 33.2 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 49.0 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 48.6 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 46.2 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 48.0 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: layer put back to 1920x1080: result 0
+=== scale 0.375
+Resolution: 320 x 200
+(null): line 1: syntax error
+(null): line 2: syntax error
+(null): line 3: syntax error
+(null): line 4: syntax error
+(null): line 5: syntax error
+(null): line 6: syntax error
+(null): line 41: syntax error
+(null): line 42: syntax error
+(null): line 43: syntax error
+(null): line 44: syntax error
+Too many errors... Give up read (null)
+tv-sdl: 34.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 52.1 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 51.0 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 51.6 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 49.2 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: layer put back to 1920x1080: result 0
+=== scale 0.667
+Resolution: 426 x 320
+(null): line 1: syntax error
+(null): line 2: syntax error
+(null): line 3: syntax error
+(null): line 4: syntax error
+(null): line 5: syntax error
+(null): line 6: syntax error
+(null): line 41: syntax error
+(null): line 42: syntax error
+(null): line 43: syntax error
+(null): line 44: syntax error
+Too many errors... Give up read (null)
+tv-sdl: 30.6 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 41.3 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 43.0 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 41.1 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: layer put back to 1920x1080: result 0
+=== scale 1
+Resolution: 640 x 480
+(null): line 1: syntax error
+(null): line 2: syntax error
+(null): line 3: syntax error
+(null): line 4: syntax error
+(null): line 5: syntax error
+(null): line 6: syntax error
+(null): line 41: syntax error
+(null): line 42: syntax error
+(null): line 43: syntax error
+(null): line 44: syntax error
+Too many errors... Give up read (null)
+tv-sdl: 24.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 31.3 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 31.7 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: layer put back to 1920x1080: result 0

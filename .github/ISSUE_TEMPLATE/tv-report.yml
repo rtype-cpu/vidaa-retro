@@ -1,0 +1,84 @@
+name: TV compatibility report
+description: Tell us how this went on your TV, whether it worked or not
+title: "TV report: <model>, firmware <version>"
+labels: ["tv-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports from other TVs are the most useful thing this project can get.
+        The check script and the benchmark's report hold no network addresses or serial numbers, but please read what you paste before posting.
+  - type: input
+    id: model
+    attributes:
+      label: TV model
+      description: As shown under Settings, About (for example 100U7SAU)
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      placeholder: V02.09.50U.Q0311
+    validations:
+      required: true
+  - type: dropdown
+    id: rooted
+    attributes:
+      label: How the TV is rooted
+      options:
+        - alvidaa lane 3 (native Home)
+        - alvidaa lane 2 (on-TV bridge)
+        - Something else (say what below)
+    validations:
+      required: true
+  - type: textarea
+    id: tvcheck
+    attributes:
+      label: Output of tvcheck.sh
+      description: Run `sh tvcheck.sh` on the TV (see tvcheck/README.md) and paste everything it prints
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: tvbench-report.txt
+      description: If you ran `tvbench probe` or the on-screen benchmark, paste the report file, or attach it
+      render: text
+  - type: dropdown
+    id: result
+    attributes:
+      label: How far did it get?
+      options:
+        - The checks said STOP, I went no further
+        - The checks passed, I did not install
+        - Installed, programs do not start
+        - Installed, programs run with problems
+        - Installed, everything I tried works
+    validations:
+      required: true
+  - type: checkboxes
+    id: worked
+    attributes:
+      label: What worked
+      options:
+        - label: On-screen benchmark
+        - label: NES
+        - label: Super Nintendo
+        - label: PlayStation
+        - label: Doom (PrBoom)
+        - label: GZDoom
+        - label: Dreamcast / Naomi
+        - label: Home-screen tiles
+        - label: Controller setup (for a pad other than the 8BitDo M30)
+  - type: input
+    id: controller
+    attributes:
+      label: Controller used
+      placeholder: 8BitDo M30 2.4G, Xbox pad, ...
+  - type: textarea
+    id: notes
+    attributes:
+      label: What happened
+      description: Anything that did not go as the documents said, what you saw on screen, and the last lines of any log

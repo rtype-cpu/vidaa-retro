@@ -1,0 +1,10 @@
+starting, recompiler disabled
+CAN_DUPE reports false
+non memcard1 config?non memcard2 config?loaded; running 3600 frames
+frames     0-  600:   93.5 fps =  156% of full speed |  10.7 ms a frame | cpu  10.6 ms a frame | 256x240, 600 pictures
+frames   600- 1200:   96.5 fps =  161% of full speed |  10.4 ms a frame | cpu  10.3 ms a frame | 320x240, 600 pictures
+frames  1200- 1800:   95.2 fps =  159% of full speed |  10.5 ms a frame | cpu  10.4 ms a frame | 256x240, 600 pictures
+frames  1800- 2400:   93.0 fps =  155% of full speed |  10.8 ms a frame | cpu  10.7 ms a frame | 364x240, 600 pictures
+frames  2400- 3000:   88.1 fps =  147% of full speed |  11.3 ms a frame | cpu  11.2 ms a frame | 364x240, 600 pictures
+frames  3000- 3600:   87.7 fps =  146% of full speed |  11.4 ms a frame | cpu  11.3 ms a frame | 364x240, 600 pictures
+total 39.0 s, 2651816 audio frames

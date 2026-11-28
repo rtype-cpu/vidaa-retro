@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>SNES</title>
+<style>
+  html, body { margin:0; padding:0; width:100%; height:100%; background:#000; overflow:hidden;
+               font-family: Arial, Helvetica, sans-serif; color:#8a93a6; }
+  #screen { position:absolute; top:0; image-rendering:pixelated; }
+  .side { position:absolute; top:30px; font-size:17px; line-height:1.4; white-space:pre-wrap; }
+  #help { left:10px; }
+  #stats { right:10px; font-size:15px; }
+  #msg { position:absolute; top:45%; width:100%; text-align:center; font-size:40px; color:#ffd166; }
+</style>
+</head>
+<body>
+<canvas id="screen" width="256" height="224"></canvas>
+<div class="side" id="help"></div>
+<div class="side" id="stats"></div>
+<div id="msg">Loading...</div>
+<script>
+// SNES player for the TV. Emulator core: snes9x2005 (Snes9x licence, free for non-commercial use),
+// built from libretro/snes9x2005 with build.sh.
+(function () {
+  "use strict";
+  var ROM_FILE = "sm.sfc", CORE_FILE = "vendor/snes9x2005.wasm", SAVE_KEY = "snes-save-sm";
+  var REPORT_URL = "http://127.0.0.1:8765/snes";   // only answers while the PC link is open
+  var FPS = 60.0988, CORE_RATE = 32040;
+
+  // SNES buttons as the emulator numbers them
+  var B = 1, Y = 2, SELECT = 4, START = 8, UP = 16, DOWN = 32, LEFT = 64, RIGHT = 128,
+      A = 256, X = 512, L = 1024, R = 2048;
+
+  var DOUBLE_TAP_MS = 300, LATCH_WINDOW_MS = 400, LATCH_MIN_MS = 700;
+  var AUTOFIRE_HOLD_MS = 1200, PAUSE_HOLD_MS = 3000;
+
+  function $(id) { return document.getElementById(id); }
+  function now() { return performance.now(); }
+
+  var errors = [], keyLog = [], info = {};
+  function fail(what) {
+    errors.push(String(what));
+    $("msg").textContent = "Problem: " + what;
+    $("msg").style.display = "block";
+    send();
+  }
+  window.onerror = function (m, src, line) { fail(m + " (line " + line + ")"); };
+
+  // ---------- screen layout: full height, 4:3 like a TV of the time ----------
+  var canvas = $("screen");
+  (function () {
+    var h = window.innerHeight, w = Math.min(Math.round(h * 4 / 3), window.innerWidth);
+    canvas.style.height = h + "px";
+    canvas.style.width = w + "px";
+    canvas.style.left = Math.round((window.innerWidth - w) / 2) + "px";
+    var side = Math.max(180, (window.innerWidth - w) / 2 - 20);
+    $("help").style.width = side + "px";
+    $("stats").style.width = side + "px";
+  })();
+  $("help").textContent =
+    "TV REMOTE\n\n" +
+    "OK in menus\nStart / confirm\n\n" +
+    "OK in the game\nJump\n\n" +
+    "Arrows\nMove, aim up, crouch\n\n" +
+    "Run\nTap left or right twice and hold\n\n" +
+    "Running jump\nHold a direction, then OK straight away\n\n" +
+    "Hold OK 1.5 seconds, let go\nAuto-shoot on / off\n\n" +
+    "Hold OK 3 seconds\nPause and map\n\n" +
+    "Back\nLeave";
+
+  // ---------- input ----------
+  var DIR_KEYS = { 38: UP, 40: DOWN, 37: LEFT, 39: RIGHT };
+  // Extra buttons, used only if the remote sends them: colour keys, then a keyboard layout.
+  var EXTRA_KEYS = { 403: X, 404: SELECT, 405: Y, 406: START, 415: START, 19: START, 179: START, 10252: START,
+                     88: A, 90: B, 83: X, 65: Y, 81: L, 87: R, 16: SELECT, 80: START };
+  var held = 0, frameNo = 0, minHold = {}, pulseUntil = {}, lastUp = {}, keyDownAt = {};
+  var runDir = 0, latch = null, autoFire = false, okInGame = false, pauseTimer = null;
+  var inGame = false, gameState = -1;
+
+  function pulse(bit, frames) { pulseUntil[bit] = frameNo + (frames || 6); }
+  function press(bit) { held |= bit; minHold[bit] = frameNo + 2; }
+  function release(bit) { held &= ~bit; }
+
+  function recentDirection(t) {
+    var best = 0, age = LATCH_WINDOW_MS;
+    [LEFT, RIGHT].forEach(function (d) {
+      if (held & d) { best = d; age = -1; }
+      else if (age >= 0 && lastUp[d] !== undefined && t - lastUp[d] < age) { best = d; age = t - lastUp[d]; }
+    });
+    return best;
+  }
+
+  function onDown(e) {
+    var code = e.keyCode, t = now();
+    if (audio.ctx && audio.ctx.state === "suspended") { audio.ctx.resume(); }
+    if (keyDownAt[code] !== undefined) { e.preventDefault(); return; }   // auto-repeat
+    keyDownAt[code] = t;
+    var dir = DIR_KEYS[code];
+    if (dir) {
+      if ((dir === LEFT || dir === RIGHT) && lastUp[dir] !== undefined && t - lastUp[dir] < DOUBLE_TAP_MS) { runDir = dir; }
+      else if (runDir && runDir !== dir) { runDir = 0; }
+      if (latch && latch.dir !== dir) { latch = null; }
+      press(dir);
+    } else if (code === 13) {
+      if (inGame) {
+        var d = recentDirection(t);
+        if (d) { latch = { dir: d, until: t + LATCH_MIN_MS }; }
+        press(A);
+        okInGame = true;
+      } else {
+        pulse(START); pulse(A);
+      }
+      pauseTimer = setTimeout(function () { release(A); latch = null; pulse(START); }, PAUSE_HOLD_MS);
+    } else if (EXTRA_KEYS[code]) {
+      press(EXTRA_KEYS[code]);
+    } else {
+      note("unused key " + code + (e.key ? " " + e.key : ""));
+      return;
+    }
+    note("down " + code);
+    e.preventDefault();
+  }
+
+  function onUp(e) {
+    var code = e.keyCode, t = now();
+    var since = keyDownAt[code] === undefined ? "?" : Math.round(t - keyDownAt[code]);
+    delete keyDownAt[code];
+    var dir = DIR_KEYS[code];
+    if (dir) { release(dir); lastUp[dir] = t; }
+    else if (code === 13) {
+      clearTimeout(pauseTimer); release(A);
+      // Decided on release, so holding on for the pause screen does not also switch auto-shoot.
+      if (okInGame && since >= AUTOFIRE_HOLD_MS && since < PAUSE_HOLD_MS) {
+        autoFire = !autoFire; note("auto-shoot " + (autoFire ? "on" : "off")); showStats();
+      }
+      okInGame = false;
+    }
+    else if (EXTRA_KEYS[code]) { release(EXTRA_KEYS[code]); }
+    else { return; }
+    note("up " + code + " after " + since + " ms");
+    e.preventDefault();
+  }
+  document.addEventListener("keydown", onDown, false);
+  document.addEventListener("keyup", onUp, false);
+
+  function note(s) {
+    keyLog.push((now() / 1000).toFixed(2) + "s " + s);
+    if (keyLog.length > 150) { keyLog.shift(); }
+  }
+
+  function gamepadButtons() {
+    var pads = navigator.getGamepads ? navigator.getGamepads() : [], m = 0;
+    for (var i = 0; i < pads.length; i++) {
+      var p = pads[i];
+      if (!p) { continue; }
+      info.gamepad = p.id;
+      var down = function (n) { return !!(p.buttons[n] && p.buttons[n].pressed); };
+      // standard layout: bottom, right, left, top, shoulders, select, start, d-pad
+      [B, A, Y, X, L, R, 0, 0, SELECT, START, 0, 0, UP, DOWN, LEFT, RIGHT].forEach(function (bit, n) {
+        if (bit && down(n)) { m |= bit; }
+      });
+      if (p.axes[0] < -0.5) { m |= LEFT; }
+      if (p.axes[0] > 0.5) { m |= RIGHT; }
+      if (p.axes[1] < -0.5) { m |= UP; }
+      if (p.axes[1] > 0.5) { m |= DOWN; }
+    }
+    return m;
+  }
+
+  // Called immediately before every emulated frame, so the newest input is used.
+  function buttons() {
+    var t = now(), m = held;
+    [UP, DOWN, LEFT, RIGHT, A, B, X, Y, L, R, START, SELECT].forEach(function (bit) {
+      if (frameNo < (minHold[bit] || 0) || frameNo < (pulseUntil[bit] || 0)) { m |= bit; }
+    });
+    if (latch) {
+      if (t < latch.until || (held & A)) { m |= latch.dir; } else { latch = null; }
+    }
+    if (runDir) {
+      if (m & runDir) { m |= B; }
+      else if (t - (lastUp[runDir] || 0) > LATCH_WINDOW_MS) { runDir = 0; }
+    }
+    if (autoFire && inGame && frameNo % 12 < 3) { m |= X; }
+    return m | gamepadButtons();
+  }
+
+  // ---------- sound: stereo, resampled from the SNES rate, gently kept filled ----------
+  function RingPlayer(target, baseStep) {
+    var SIZE = 16384, left = new Float32Array(SIZE), right = new Float32Array(SIZE);
+    var r = 0, w = 0, frac = 0, waiting = true, lastL = 0, lastR = 0, self = this;
+    self.underruns = 0; self.drops = 0;
+    function fill() { return (w - r) & (SIZE - 1); }
+    self.fill = fill;
+    self.push = function (data) {          // interleaved left/right, 16-bit
+      for (var i = 0; i < data.length; i += 2) {
+        left[w] = data[i] / 32768; right[w] = data[i + 1] / 32768; w = (w + 1) & (SIZE - 1);
+      }
+      if (fill() > target * 2 + 1024) { r = (w - target) & (SIZE - 1); self.drops++; }
+    };
+    self.pull = function (outL, outR) {
+      if (waiting && fill() >= target) { waiting = false; }
+      var error = (fill() - target) / target;
+      var step = baseStep * (1 + Math.max(-0.008, Math.min(0.008, error * 0.008)));
+      for (var i = 0; i < outL.length; i++) {
+        if (!waiting && fill() < 2) { waiting = true; self.underruns++; }
+        if (waiting) { lastL *= 0.995; lastR *= 0.995; outL[i] = lastL; outR[i] = lastR; continue; }
+        var n = (r + 1) & (SIZE - 1);
+        lastL = left[r] + (left[n] - left[r]) * frac; lastR = right[r] + (right[n] - right[r]) * frac;
+        outL[i] = lastL; outR[i] = lastR;
+        frac += step;
+        while (frac >= 1) { frac -= 1; r = (r + 1) & (SIZE - 1); }
+      }
+    };
+  }
+
+  var audio = { ctx: null, node: null, player: null, mode: "none", stats: { fill: 0, underruns: 0, drops: 0 } };
+  function startAudio() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { return Promise.resolve(); }
+    var ctx = audio.ctx = new AC({ latencyHint: 0 });
+    var step = CORE_RATE / ctx.sampleRate;
+    // one output block of the TV, plus a little more than one game frame
+    var target = Math.round((ctx.baseLatency || 0.02) * CORE_RATE) + 650;
+    info.audioTarget = target;
+    ctx.resume();
+    function useScript() {
+      var player = audio.player = new RingPlayer(target + 700, step);
+      var node = ctx.createScriptProcessor(1024, 0, 2);
+      node.onaudioprocess = function (ev) {
+        player.pull(ev.outputBuffer.getChannelData(0), ev.outputBuffer.getChannelData(1));
+      };
+      node.connect(ctx.destination);
+      audio.node = node; audio.mode = "ScriptProcessor";
+    }
+    if (!ctx.audioWorklet) { useScript(); return Promise.resolve(); }
+    var code = RingPlayer.toString() +
+      "\nclass P extends AudioWorkletProcessor {" +
+      " constructor(o) { super(); this.p = new RingPlayer(o.processorOptions.target, o.processorOptions.step);" +
+      "   this.n = 0; this.port.onmessage = (e) => this.p.push(e.data); }" +
+      " process(i, o) { this.p.pull(o[0][0], o[0][1]);" +
+      "   if (++this.n % 200 === 0) this.port.postMessage({fill: this.p.fill(), underruns: this.p.underruns, drops: this.p.drops});" +
+      "   return true; } }" +
+      "\nregisterProcessor('ring', P);";
+    function connect() {
+      var node = new AudioWorkletNode(ctx, "ring",
+        { numberOfInputs: 0, outputChannelCount: [2], processorOptions: { target: target, step: step } });
+      node.port.onmessage = function (e) { audio.stats = e.data; };
+      node.connect(ctx.destination);
+      audio.node = node; audio.mode = "AudioWorklet";
+    }
+    var blobUrl = URL.createObjectURL(new Blob([code], { type: "application/javascript" }));
+    return ctx.audioWorklet.addModule(blobUrl).then(connect).catch(function () {
+      return ctx.audioWorklet.addModule("data:application/javascript," + encodeURIComponent(code)).then(connect);
+    }).catch(function (e) { info.workletError = String(e); useScript(); });
+  }
+
+  function pushAudio() {
+    var frames = core.web_audio_frames();
+    if (!audio.node || !frames) { return; }
+    var chunk = new Int16Array(core.memory.buffer, core.web_audio(), frames * 2).slice();
+    if (audio.mode === "AudioWorklet") { audio.node.port.postMessage(chunk, [chunk.buffer]); }
+    else { audio.player.push(chunk); }
+  }
+
+  // ---------- picture ----------
+  var gl, texW = 0, texH = 0;
+  function initVideo() {
+    gl = canvas.getContext("webgl2", { alpha: false, antialias: false, depth: false });
+    if (!gl) { throw new Error("WebGL 2 is not available"); }
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(
+      [-1, -1, 0, 1,  1, -1, 1, 1,  -1, 1, 0, 0,  1, 1, 1, 0]), gl.STATIC_DRAW);
+    gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    function shader(type, src) {
+      var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { throw new Error(gl.getShaderInfoLog(s)); }
+      return s;
+    }
+    var p = gl.createProgram();
+    gl.attachShader(p, shader(gl.VERTEX_SHADER,
+      "#version 300 es\nin vec2 aPos; in vec2 aTex; out vec2 vTex;" +
+      "void main(){ gl_Position=vec4(aPos,0.0,1.0); vTex=aTex; }"));
+    gl.attachShader(p, shader(gl.FRAGMENT_SHADER,
+      "#version 300 es\nprecision highp float; in vec2 vTex; out vec4 o; uniform sampler2D s;" +
+      "void main(){ o=vec4(texture(s,vTex).rgb,1.0); }"));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { throw new Error(gl.getProgramInfoLog(p)); }
+    gl.useProgram(p);
+    var a = gl.getAttribLocation(p, "aPos"), b = gl.getAttribLocation(p, "aTex");
+    gl.enableVertexAttribArray(a); gl.enableVertexAttribArray(b);
+    gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 16, 0);
+    gl.vertexAttribPointer(b, 2, gl.FLOAT, false, 16, 8);
+  }
+  function draw() {
+    var ptr = core.web_video();
+    if (!ptr) { return; }
+    var w = core.web_width(), h = core.web_height(), rowPixels = core.web_pitch() / 2;
+    var data = new Uint16Array(core.memory.buffer, ptr, rowPixels * (h - 1) + w);
+    gl.pixelStorei(gl.UNPACK_ROW_LENGTH, rowPixels);
+    if (w !== texW || h !== texH) {
+      texW = w; texH = h; canvas.width = w; canvas.height = h; gl.viewport(0, 0, w, h);
+      info.picture = w + "x" + h;
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB565, w, h, 0, gl.RGB, gl.UNSIGNED_SHORT_5_6_5, data);
+    } else {
+      gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, w, h, gl.RGB, gl.UNSIGNED_SHORT_5_6_5, data);
+    }
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+
+  // ---------- emulator ----------
+  var core;
+  function loadFile(name) {
+    return new Promise(function (resolve, reject) {
+      var x = new XMLHttpRequest();   // works for files stored on the TV
+      x.open("GET", name, true);
+      x.responseType = "arraybuffer";
+      x.onload = function () {
+        if (x.response && x.response.byteLength && (x.status === 200 || x.status === 0)) { resolve(x.response); }
+        else { reject(new Error("could not read " + name)); }
+      };
+      x.onerror = function () { reject(new Error("could not read " + name)); };
+      x.send();
+    });
+  }
+  var wasi = {
+    clock_time_get: function (id, precision, out) {
+      new DataView(core.memory.buffer).setBigUint64(out, BigInt(Math.round(now() * 1000)) * BigInt(1000), true);
+      return 0;
+    }
+  };
+
+  // The game's own save slots, kept in the browser's storage.
+  var lastSave = "";
+  function saveBytes() { return new Uint8Array(core.memory.buffer, core.web_save(), core.web_save_size()); }
+  function loadSave() {
+    try {
+      var text = localStorage.getItem(SAVE_KEY);
+      if (!text) { info.save = "none yet"; return; }
+      var raw = atob(text), dst = saveBytes();
+      for (var i = 0; i < dst.length && i < raw.length; i++) { dst[i] = raw.charCodeAt(i); }
+      lastSave = text; info.save = "restored";
+    } catch (e) { info.save = "unavailable: " + e.message; }
+  }
+  function storeSave() {
+    if (!core || !core.web_save_size() || manual) { return; }
+    try {
+      var text = btoa(String.fromCharCode.apply(null, saveBytes()));
+      if (text !== lastSave) { localStorage.setItem(SAVE_KEY, text); lastSave = text; }
+    } catch (e) { info.save = "could not save: " + e.message; }
+  }
+
+  var coreTime = 0, drawTime = 0;
+  function runFrame(show) {
+    var t0 = now();
+    core.web_run(buttons(), show ? 1 : 0);
+    coreTime += now() - t0;
+    pushAudio();
+    frameNo++;
+    // Super Metroid keeps its current screen number at $7E0998; 8 is normal play, 8 to 18 includes doors and pause.
+    gameState = new Uint8Array(core.memory.buffer, core.web_ram() + 0x998, 1)[0];
+    inGame = gameState >= 8 && gameState <= 11;
+  }
+
+  var lastTs = 0, owed = 0, manual = false;
+  var win = { t: 0, raf: 0, frames: 0, drawn: 0, worst: 0, gap: 0 };
+
+  // ?debug lets the PC test step the game frame by frame.
+  if (location.search.indexOf("debug") >= 0) {
+    window.snesDebug = {
+      step: function (n) {
+        manual = true;
+        for (var i = 0; i < n; i++) { runFrame(i === n - 1); }
+        draw();
+        return { frame: frameNo, state: gameState, picture: canvas.toDataURL() };
+      },
+      speed: function (n) {
+        manual = true;
+        var t0 = now();
+        for (var i = 0; i < n; i++) { core.web_run(0, 1); }
+        return n / (now() - t0) * 1000;
+      }
+    };
+  }
+
+  function loop(ts) {
+    requestAnimationFrame(loop);
+    if (manual) { return; }
+    var dt = lastTs ? (ts - lastTs) / 1000 : 1 / FPS;
+    lastTs = ts;
+    if (dt > 0.25) { dt = 1 / FPS; }
+    owed += dt * FPS;
+    var n = Math.floor(owed + 0.5);
+    if (n > 3) { n = 3; owed = 0; } else { owed -= n; }
+    var t0 = now();
+    // When catching up, only the last frame is drawn.
+    for (var i = 0; i < n; i++) { runFrame(i === n - 1); }
+    if (n > 0) { var d0 = now(); draw(); drawTime += now() - d0; win.drawn++; }
+    var work = now() - t0;
+    win.raf++; win.frames += n;
+    win.worst = Math.max(win.worst, work); win.gap = Math.max(win.gap, dt * 1000);
+  }
+
+  var perf = "", history = [];
+  function showStats() {
+    var t = now(), secs = (t - win.t) / 1000;
+    if (win.t && secs > 1 && win.frames) {
+      var st = audio.mode === "ScriptProcessor"
+        ? { fill: audio.player.fill(), underruns: audio.player.underruns, drops: audio.player.drops } : audio.stats;
+      var ctx = audio.ctx || {};
+      var speed = Math.round(win.frames / secs / FPS * 100);
+      perf = [
+        "game speed " + speed + "%",
+        "pictures " + (win.drawn / secs).toFixed(1) + " /s",
+        "emulator " + (coreTime / win.frames).toFixed(1) + " ms a frame",
+        "drawing " + (drawTime / Math.max(1, win.drawn)).toFixed(1) + " ms",
+        "worst " + win.worst.toFixed(1) + " ms",
+        "longest gap " + win.gap.toFixed(0) + " ms",
+        "sound " + audio.mode,
+        "buffer " + (st.fill / CORE_RATE * 1000).toFixed(0) + " ms",
+        "device " + (((ctx.baseLatency || 0) + (ctx.outputLatency || 0)) * 1000).toFixed(0) + " ms",
+        "gaps in sound " + st.underruns + ", skips " + st.drops
+      ].join("\n");
+      history.push([Math.round(t / 1000), "state " + gameState, speed + "%", (win.drawn / secs).toFixed(0) + " pics",
+        (coreTime / win.frames).toFixed(1) + " ms", "worst " + win.worst.toFixed(0), "gaps " + st.underruns].join(" | "));
+      if (history.length > 120) { history.shift(); }
+      win = { t: t, raf: 0, frames: 0, drawn: 0, worst: 0, gap: 0 };
+      coreTime = drawTime = 0;
+    } else if (!win.t) { win.t = t; }
+    var last = keyLog.length ? keyLog[keyLog.length - 1].replace(/^\S+ /, "") : "none";
+    $("stats").textContent = perf + "\n\nauto-shoot " + (autoFire ? "ON" : "off") + "\nlast key\n" + last;
+    send();
+  }
+
+  function send() {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("POST", REPORT_URL, true);
+      x.setRequestHeader("Content-Type", "text/plain");
+      x.send("== info\n" + JSON.stringify(info) + "\n== errors\n" + errors.join("\n") +
+             "\n== latest performance\n" + perf + "\n== history\n" + history.join("\n") +
+             "\n== keys\n" + keyLog.join("\n"));
+    } catch (e) {}
+  }
+
+  loadFile(CORE_FILE).then(function (bin) {
+    return WebAssembly.instantiate(bin, { wasi_snapshot_preview1: wasi });
+  }).then(function (res) {
+    core = res.instance.exports;
+    core._initialize();
+    core.web_init();
+    return startAudio().then(function () { return loadFile(ROM_FILE); });
+  }).then(function (rom) {
+    var bytes = new Uint8Array(rom);
+    var ptr = core.web_rom_alloc(bytes.length);
+    new Uint8Array(core.memory.buffer, ptr, bytes.length).set(bytes);
+    if (!core.web_load(bytes.length)) { throw new Error("the game file was not accepted"); }
+    info.saveSize = core.web_save_size();
+    loadSave();
+    initVideo();
+    $("msg").style.display = "none";
+    requestAnimationFrame(loop);
+    setInterval(showStats, 2000);
+    setInterval(storeSave, 3000);
+  }).catch(function (e) { fail(e && e.message ? e.message : e); });
+
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) { storeSave(); }
+    if (!audio.ctx) { return; }
+    if (document.hidden) { audio.ctx.suspend(); } else { audio.ctx.resume(); }
+  }, false);
+  window.addEventListener("pagehide", storeSave, false);
+})();
+</script>
+</body>
+</html>

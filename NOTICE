@@ -1,0 +1,6 @@
+vidaa-retro: what the licence in LICENSE covers
+
+This licence covers the files written for this project. It does not cover the
+third-party software listed in THIRD-PARTY.md, including the built programs in
+prebuilt/, the files under */vendor/, dfb/gen/ and gzdoom/patches/ (which are
+changes to GPL software and carry that software's licence).

@@ -1,0 +1,125 @@
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=10815
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: dfbtest
+commandline read: surface
+  init(NULL, NULL)                                     -> 0
+[1;33mInit wrapper sys mutex successful. Pid:10815
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 27, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+  create(&dfb)                                         -> 0
+layout IDirectFB              needs 124 bytes, allocated 124: large enough
+  dfb->GetDeviceDescription(dfb, &device)              -> 0
+graphics device: "Software Rasterizer" by "Generic"
+  dfb->GetDisplayLayer(dfb, DLID_PRIMARY, &layer)      -> 0
+layout IDirectFBDisplayLayer  needs 180 bytes, allocated 212: large enough
+  layer->GetConfiguration(layer, &config)              -> 0
+main screen layer: 1920 x 1080, pixel format 0x00418c25
+  layer->CreateWindow(layer, &wd, &window)             -> 0
+layout IDirectFBWindow        needs 232 bytes, allocated 268: large enough
+  window->GetSurface(window, &surface)                 -> 0
+layout IDirectFBSurface       needs 256 bytes, allocated 332: large enough
+slot IDirectFBSurface 0 value 0x1a89af0
+slot IDirectFBSurface 1 value 0xb15171d
+slot IDirectFBSurface 2 value (nil)
+slot IDirectFBSurface 3 offset 587d1 dfb 
+slot IDirectFBSurface 4 offset 60709 dfb 
+slot IDirectFBSurface 5 offset 5ddd1 dfb 
+slot IDirectFBSurface 6 offset 586ad dfb 
+slot IDirectFBSurface 7 offset 58589 dfb 
+slot IDirectFBSurface 8 offset 58461 dfb 
+slot IDirectFBSurface 9 offset 58345 dfb 
+slot IDirectFBSurface 10 offset 5dbd1 dfb 
+slot IDirectFBSurface 11 offset 5da29 dfb 
+slot IDirectFBSurface 12 offset 5d8f1 dfb 
+slot IDirectFBSurface 13 offset 5d7d1 dfb 
+slot IDirectFBSurface 14 offset 56ba1 dfb 
+slot IDirectFBSurface 15 offset 56bf5 dfb 
+slot IDirectFBSurface 16 offset 59181 dfb 
+slot IDirectFBSurface 17 offset 5df25 dfb 
+slot IDirectFBSurface 18 offset 5821d dfb 
+slot IDirectFBSurface 19 offset 60e99 dfb 
+slot IDirectFBSurface 20 offset 60f79 dfb 
+slot IDirectFBSurface 21 offset 5d6a1 dfb 
+slot IDirectFBSurface 22 offset 5e711 dfb 
+slot IDirectFBSurface 23 offset 5d48d dfb 
+slot IDirectFBSurface 24 offset 580cd dfb 
+slot IDirectFBSurface 25 offset 5e1a9 dfb 
+slot IDirectFBSurface 26 offset 5e361 dfb 
+slot IDirectFBSurface 27 offset 57fa9 dfb 
+slot IDirectFBSurface 28 offset 57e85 dfb 
+slot IDirectFBSurface 29 offset 57d2d dfb 
+slot IDirectFBSurface 30 offset 5d2f9 dfb 
+slot IDirectFBSurface 31 offset 57bc1 dfb 
+slot IDirectFBSurface 32 offset 5d14d dfb 
+slot IDirectFBSurface 33 offset 57a39 dfb 
+slot IDirectFBSurface 34 offset 57929 dfb 
+slot IDirectFBSurface 35 offset 5c785 dfb 
+slot IDirectFBSurface 36 offset 5cd35 dfb 
+slot IDirectFBSurface 37 offset 5cc49 dfb 
+slot IDirectFBSurface 38 offset 5c125 dfb 
+slot IDirectFBSurface 39 offset 5c035 dfb 
+slot IDirectFBSurface 40 offset 57819 dfb 
+slot IDirectFBSurface 41 offset 5baf1 dfb 
+slot IDirectFBSurface 42 offset 5b439 dfb 
+slot IDirectFBSurface 43 offset 5b8d9 dfb 
+slot IDirectFBSurface 44 offset 5b7f9 dfb 
+slot IDirectFBSurface 45 offset 5ae55 dfb 
+slot IDirectFBSurface 46 offset 5b359 dfb 
+slot IDirectFBSurface 47 offset 5b12d dfb 
+slot IDirectFBSurface 48 offset 5ad75 dfb 
+slot IDirectFBSurface 49 offset 576e9 dfb 
+slot IDirectFBSurface 50 offset 575b9 dfb 
+slot IDirectFBSurface 51 offset 58d11 dfb 
+slot IDirectFBSurface 52 offset 5a77d dfb 
+slot IDirectFBSurface 53 offset 574c1 dfb 
+slot IDirectFBSurface 54 offset 61491 dfb 
+slot IDirectFBSurface 55 offset 5a5d1 dfb 
+slot IDirectFBSurface 56 offset 5a425 dfb 
+slot IDirectFBSurface 57 offset 573b1 dfb 
+slot IDirectFBSurface 58 offset 572a5 dfb 
+slot IDirectFBSurface 59 offset 5cff9 dfb 
+slot IDirectFBSurface 60 offset 57195 dfb 
+slot IDirectFBSurface 61 offset 5a319 dfb 
+slot IDirectFBSurface 62 offset 57021 dfb 
+slot IDirectFBSurface 63 offset 56db1 dfb 
+slot IDirectFBSurface 64 offset 5a191 dfb 
+slot IDirectFBSurface 65 offset 5a011 dfb 
+slot IDirectFBSurface 66 offset 5e511 dfb 
+slot IDirectFBSurface 67 offset 5c489 dfb 
+slot IDirectFBSurface 68 offset 56ab5 dfb 
+slot IDirectFBSurface 69 offset 5aab1 dfb 
+slot IDirectFBSurface 70 offset 56c55 dfb 
+slot IDirectFBSurface 71 offset 59f4d dfb 
+slot IDirectFBSurface 72 offset 56ca1 dfb 
+slot IDirectFBSurface 73 offset 56d29 dfb 
+slot IDirectFBSurface 74 offset 59e49 dfb 
+slot IDirectFBSurface 75 offset 59e15 dfb 
+slot IDirectFBSurface 76 offset 59de1 dfb 
+slot IDirectFBSurface 77 offset 59b5d dfb 
+slot IDirectFBSurface 78 offset 56b11 dfb 
+slot IDirectFBSurface 79 offset 5987d dfb 
+slot IDirectFBSurface 80 offset 5937d dfb 
+slot IDirectFBSurface 81 offset 56b4d dfb 
+slot IDirectFBSurface 82 offset 588c9 dfb 
+[1;33mDestroy wrapper sys mutex successful. Pid:10815
+[0mdisconnected, exit 0

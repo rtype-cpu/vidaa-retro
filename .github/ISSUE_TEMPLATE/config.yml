@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Rooting a TV, or getting SSH to it
+    url: https://github.com/carteakey/alvidaa
+    about: This project needs a TV that is already rooted and cannot help with rooting. That is the work of alvidaa.

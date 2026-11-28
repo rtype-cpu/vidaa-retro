@@ -1,0 +1,18 @@
+Received 2026-11-27 00:17:04
+== info
+{"core":"binjnes-simd","audioTarget":2948,"desynchronized":false,"mediumIntBits":15,"colourCheck":"110 of 110 points correct","skyColour":"142,141,255"}
+== errors
+
+== latest performance
+screen 60.0 /s
+game 60.0 /s
+work 13.6 ms a frame
+worst 15.8 ms
+longest gap 17 ms
+sound AudioWorklet
+state running
+buffer 72 ms
+device 131 ms
+gaps in sound 1, skips 0
+== keys
+

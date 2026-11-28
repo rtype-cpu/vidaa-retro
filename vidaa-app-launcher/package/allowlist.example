@@ -1,0 +1,7 @@
+# One program per line:   key=Launcher-<name> fixed arguments
+# The key is what a tile page sends as "program". The file Launcher-<name> must be in
+# /APPS/launcher/bin. Arguments are split on single spaces; nothing comes from the tile.
+# Examples (remove the # and adapt):
+#psx=Launcher-psx /APPS/psx/mygame 864000 play
+#nes=Launcher-nes /APPS/nes 864000 play
+#doom=Launcher-doom /APPS/doom 864000 play

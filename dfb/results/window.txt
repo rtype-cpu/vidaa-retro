@@ -1,0 +1,107 @@
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=9013
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: dfbtest
+commandline read: window
+  init(NULL, NULL)                                     -> 0
+[1;33mInit wrapper sys mutex successful. Pid:9013
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 27, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+  create(&dfb)                                         -> 0
+layout IDirectFB              needs 124 bytes, allocated 124: large enough
+  dfb->GetDeviceDescription(dfb, &device)              -> 0
+graphics device: "Software Rasterizer" by "Generic"
+  dfb->GetDisplayLayer(dfb, DLID_PRIMARY, &layer)      -> 0
+layout IDirectFBDisplayLayer  needs 180 bytes, allocated 212: large enough
+  layer->GetConfiguration(layer, &config)              -> 0
+main screen layer: 1920 x 1080, pixel format 0x00418c25
+  layer->CreateWindow(layer, &wd, &window)             -> 0
+layout IDirectFBWindow        needs 232 bytes, allocated 268: large enough
+slot IDirectFBWindow 0 value 0x1e868f8
+slot IDirectFBWindow 1 value 0xb15171d
+slot IDirectFBWindow 2 value (nil)
+slot IDirectFBWindow 3 offset 68911 dfb 
+slot IDirectFBWindow 4 offset 6c219 dfb 
+slot IDirectFBWindow 5 offset 687f1 dfb 
+slot IDirectFBWindow 6 offset 6bab5 dfb 
+slot IDirectFBWindow 7 offset 6b901 dfb 
+slot IDirectFBWindow 8 offset 68461 dfb 
+slot IDirectFBWindow 9 offset 69a05 dfb 
+slot IDirectFBWindow 10 offset 6b77d dfb 
+slot IDirectFBWindow 11 offset 69699 dfb 
+slot IDirectFBWindow 12 offset 6c0dd dfb 
+slot IDirectFBWindow 13 offset 6bfc5 dfb 
+slot IDirectFBWindow 14 offset 6bec9 dfb 
+slot IDirectFBWindow 15 offset 6bd95 dfb 
+slot IDirectFBWindow 16 offset 6bc61 dfb 
+slot IDirectFBWindow 17 offset 6b26d dfb 
+slot IDirectFBWindow 18 offset 686d1 dfb 
+slot IDirectFBWindow 19 offset 6b109 dfb 
+slot IDirectFBWindow 20 offset 6af69 dfb 
+slot IDirectFBWindow 21 offset 6ae39 dfb 
+slot IDirectFBWindow 22 offset 6abb1 dfb 
+slot IDirectFBWindow 23 offset 6acbd dfb 
+slot IDirectFBWindow 24 offset 685a9 dfb 
+slot IDirectFBWindow 25 offset 6aa51 dfb 
+slot IDirectFBWindow 26 offset 6a5d1 dfb 
+slot IDirectFBWindow 27 offset 6a4c1 dfb 
+slot IDirectFBWindow 28 offset 6a301 dfb 
+slot IDirectFBWindow 29 offset 698a9 dfb 
+slot IDirectFBWindow 30 offset 6a1cd dfb 
+slot IDirectFBWindow 31 offset 6a0c1 dfb 
+slot IDirectFBWindow 32 offset 69fb1 dfb 
+slot IDirectFBWindow 33 offset 69ea5 dfb 
+slot IDirectFBWindow 34 offset 69d99 dfb 
+slot IDirectFBWindow 35 offset 69c71 dfb 
+slot IDirectFBWindow 36 offset 69b45 dfb 
+slot IDirectFBWindow 37 offset 69561 dfb 
+slot IDirectFBWindow 38 offset 69439 dfb 
+slot IDirectFBWindow 39 offset 6a919 dfb 
+slot IDirectFBWindow 40 offset 691e1 dfb 
+slot IDirectFBWindow 41 offset 690d5 dfb 
+slot IDirectFBWindow 42 offset 68fc9 dfb 
+slot IDirectFBWindow 43 offset 68ebd dfb 
+slot IDirectFBWindow 44 offset 6a809 dfb 
+slot IDirectFBWindow 45 offset 6a6f9 dfb 
+slot IDirectFBWindow 46 offset 692ed dfb 
+slot IDirectFBWindow 47 offset 68db1 dfb 
+slot IDirectFBWindow 48 offset 68ca5 dfb 
+slot IDirectFBWindow 49 offset 682e9 dfb 
+slot IDirectFBWindow 50 offset 6816d dfb 
+slot IDirectFBWindow 51 offset 67ad1 dfb 
+slot IDirectFBWindow 52 offset 67c51 dfb 
+slot IDirectFBWindow 53 offset 6b635 dfb 
+slot IDirectFBWindow 54 offset 6b4f1 dfb 
+slot IDirectFBWindow 55 offset 6b3ad dfb 
+slot IDirectFBWindow 56 offset 68b8d dfb 
+slot IDirectFBWindow 57 offset 68a09 dfb 
+slot IDirectFBWindow 58 offset 68015 dfb 
+slot IDirectFBWindow 59 offset 67ef5 dfb 
+slot IDirectFBWindow 60 offset 67ec1 dfb 
+slot IDirectFBWindow 61 offset 67e39 dfb 
+slot IDirectFBWindow 62 offset 67d79 dfb 
+slot IDirectFBWindow 63 offset 67ced dfb 
+slot IDirectFBWindow 64 offset 67e05 dfb 
+slot IDirectFBWindow 65 offset 67bbd dfb 
+slot IDirectFBWindow 66 offset 67b25 dfb 
+[1;33mDestroy wrapper sys mutex successful. Pid:9013
+[0mdisconnected, exit 0

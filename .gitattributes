@@ -1,0 +1,9 @@
+# Scripts that run on the TV must keep Unix line endings, whatever system the repository is checked out on.
+*.sh text eol=lf
+*.cfg text eol=lf
+installer/tile.html text eol=lf
+vidaa-app-launcher/package/* text eol=lf
+vidaa-app-launcher/boot-service/* text eol=lf
+# The ready-built files are copied to the TV as they are and compared by checksum: never change a byte of them.
+prebuilt/** -text
+*.bat text eol=crlf

@@ -1,0 +1,132 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 95b67a2..44855a8 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -380,7 +380,7 @@ if( VPX_FOUND )
+ 	include_directories( SYSTEM "${VPX_INCLUDE_DIR}" )
+ 	set( PROJECT_LIBRARIES ${PROJECT_LIBRARIES} ${VPX_LIBRARIES} )
+ else()
+-	message( SEND_ERROR "Could not find libvpx" )
++	message( STATUS "TV build: no libvpx, VP8 film playback is left out" )
+ endif()
+ 
+ include_directories( SYSTEM "${BZIP2_INCLUDE_DIR}" "${LZMA_INCLUDE_DIR}" "${ZMUSIC_INCLUDE_DIR}" "${DRPC_INCLUDE_DIR}")
+@@ -1381,7 +1381,8 @@ if( MSVC )
+ 
+ endif()
+ 
+-if( NOT WIN32 AND NOT APPLE )
++# TV build: built on a Windows PC, where this shell step cannot run and is not needed
++if( NOT WIN32 AND NOT APPLE AND NOT CMAKE_HOST_WIN32 )
+ 	FILE( WRITE ${CMAKE_CURRENT_BINARY_DIR}/link-make "if [ ! -e ${ZDOOM_OUTPUT_DIR}/${ZDOOM_EXE_NAME} ]; then ln -sf ${CMAKE_CURRENT_BINARY_DIR}/${ZDOOM_EXE_NAME} ${ZDOOM_OUTPUT_DIR}/${ZDOOM_EXE_NAME}; fi" )
+ 	add_custom_command( TARGET zdoom POST_BUILD
+ 		COMMAND chmod +x ${CMAKE_CURRENT_BINARY_DIR}/link-make
+diff --git a/src/common/engine/i_interface.cpp b/src/common/engine/i_interface.cpp
+index dfedbe8..52575f6 100644
+--- a/src/common/engine/i_interface.cpp
++++ b/src/common/engine/i_interface.cpp
+@@ -6,7 +6,9 @@
+ #include "gstrings.h"
+ #include "version.h"
+ 
+-static_assert(sizeof(void*) == 8,
++// TV build: the TV's programs are 32-bit ARM, so this check is switched off. The warning it carries
++// stands: 32-bit builds are not supported by GZDoom's authors and have known visual glitches.
++static_assert(sizeof(void*) == 8 || sizeof(void*) == 4,
+ 	"Only LP64/LLP64 builds are officially supported. "
+ 	"Please do not attempt to build for other platforms; "
+ 	"even if the program succeeds in a MAP01 smoke test, "
+diff --git a/src/common/platform/posix/sdl/i_main.cpp b/src/common/platform/posix/sdl/i_main.cpp
+index 4f29bb7..9ac65b4 100644
+--- a/src/common/platform/posix/sdl/i_main.cpp
++++ b/src/common/platform/posix/sdl/i_main.cpp
+@@ -148,6 +148,26 @@ void I_StartupJoysticks();
+ 
+ int main (int argc, char **argv)
+ {
++	// TV build: the launcher starts programs with no environment of their own. Settings and saves go
++	// under TV_GZ_HOME (default /APPS/gzdoom), and everything printed goes to last-run.log there.
++	{
++		const char *home = getenv("TV_GZ_HOME");
++		if (!home) home = "/APPS/gzdoom";
++		setenv("HOME", home, 1);
++		// The screen layer stays at 1920x1080 (the TV scales it up): filling a 4K layer every frame
++		// held the GPU to about 52 frames a second whatever the scene. SDL_VIDAA_MODE=2160 asks for 4K.
++		setenv("SDL_VIDAA_MODE", "1080", 0);
++		// The game pad arrives as keyboard keys (see sdl2-vidaa); SDL_VIDAA_PAD_KEYS=0 hands it to
++		// SDL's joystick code instead, for use with the game's own controller menu.
++		setenv("SDL_VIDAA_PAD_KEYS", "1", 0);
++		if (!isatty(1))
++		{
++			char path[512];
++			snprintf(path, sizeof(path), "%s/last-run.log", home);
++			if (freopen(path, "w", stdout)) dup2(1, 2);
++		}
++		setvbuf(stdout, NULL, _IOLBF, 0);
++	}
+ #if !defined (__APPLE__)
+ 	{
+ 		int s[4] = { SIGSEGV, SIGILL, SIGFPE, SIGBUS };
+diff --git a/src/common/platform/posix/sdl/sdlglvideo.cpp b/src/common/platform/posix/sdl/sdlglvideo.cpp
+index 92bdb15..1e264e1 100644
+--- a/src/common/platform/posix/sdl/sdlglvideo.cpp
++++ b/src/common/platform/posix/sdl/sdlglvideo.cpp
+@@ -90,7 +90,7 @@ CUSTOM_CVAR(Bool, gl_debug, false, CVAR_ARCHIVE | CVAR_GLOBALCONFIG | CVAR_NOINI
+ {
+ 	Printf("This won't take effect until " GAMENAME " is restarted.\n");
+ }
+-CUSTOM_CVAR(Bool, gl_es, false, CVAR_ARCHIVE | CVAR_GLOBALCONFIG | CVAR_NOINITCALL)
++CUSTOM_CVAR(Bool, gl_es, true /* TV build: the TV's GPU only has OpenGL ES */, CVAR_ARCHIVE | CVAR_GLOBALCONFIG | CVAR_NOINITCALL)
+ {
+ 	Printf("This won't take effect until " GAMENAME " is restarted.\n");
+ }
+@@ -424,7 +424,10 @@ DFrameBuffer *SDLVideo::CreateFrameBuffer ()
+ 	if (fb == nullptr)
+ 	{
+ #ifdef HAVE_GLES2
+-		if (V_GetBackend() != 0)
++		// TV build: the TV's GPU only has OpenGL ES. Choosing "OpenGL" in the menu used to pick the
++		// desktop renderer here, which cannot start on it, and the saved choice then stopped the
++		// game from ever starting again. Every choice now gets the OpenGL ES renderer.
++		if (true || V_GetBackend() != 0)
+ 			fb = new OpenGLESRenderer::OpenGLFrameBuffer(0, vid_fullscreen);
+ 		else
+ #endif
+diff --git a/src/common/rendering/gles/gles_framebuffer.cpp b/src/common/rendering/gles/gles_framebuffer.cpp
+index bbade78..502db3e 100644
+--- a/src/common/rendering/gles/gles_framebuffer.cpp
++++ b/src/common/rendering/gles/gles_framebuffer.cpp
+@@ -392,6 +392,20 @@ TArray<uint8_t> OpenGLFrameBuffer::GetScreenshotBuffer(int &pitch, ESSType &colo
+ 	TArray<uint8_t> pixels;
+ 	pixels.Resize(viewport.width * viewport.height * 3);
+ 	glPixelStorei(GL_PACK_ALIGNMENT, 1);
++	if (gles.glesMode == GLES_MODE_GLES)
++	{
++		// TV build: OpenGL ES only promises RGBA for reading back; asking for RGB gave an all-black screenshot.
++		TArray<uint8_t> rgba;
++		rgba.Resize(viewport.width * viewport.height * 4);
++		glReadPixels(viewport.left, viewport.top, viewport.width, viewport.height, GL_RGBA, GL_UNSIGNED_BYTE, &rgba[0]);
++		for (int i = 0, n = viewport.width * viewport.height; i < n; i++)
++		{
++			pixels[i * 3] = rgba[i * 4];
++			pixels[i * 3 + 1] = rgba[i * 4 + 1];
++			pixels[i * 3 + 2] = rgba[i * 4 + 2];
++		}
++	}
++	else
+ 	glReadPixels(viewport.left, viewport.top, viewport.width, viewport.height, GL_RGB, GL_UNSIGNED_BYTE, &pixels[0]);
+ 	glPixelStorei(GL_PACK_ALIGNMENT, 4);
+ 
+diff --git a/src/common/rendering/gles/gles_system.cpp b/src/common/rendering/gles/gles_system.cpp
+index d9bedaf..1fee41a 100644
+--- a/src/common/rendering/gles/gles_system.cpp
++++ b/src/common/rendering/gles/gles_system.cpp
+@@ -167,7 +167,7 @@ namespace OpenGLESRenderer
+ 
+ 		gles.flags = RFL_NO_CLIP_PLANES;
+ 
+-		gles.useMappedBuffers = gles_use_mapped_buffer;
++		gles.useMappedBuffers = gles_use_mapped_buffer || getenv("TV_GZ_MAPPED") != nullptr; // TV build: switchable for tests
+ 		gles.forceGLSLv100 = gles_force_glsl_v100;
+ 		gles.maxlights = gles_max_lights_per_surface;
+ 		gles.numlightvectors = (gles.maxlights * LIGHT_VEC4_NUM);

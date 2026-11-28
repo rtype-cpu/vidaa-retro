@@ -1,0 +1,336 @@
+/proc/26670/comm
+game: /APPS/doom/doom.wad, drawn at 1920x1200, threads 4
+filter: off
+skipped to frame 0 in 0.0 s
+sound: using tvavs
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=26670
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: Launcher-doom
+commandline read: /APPS/doom
+commandline read: 864000
+commandline read: play
+[1;33mInit wrapper sys mutex successful. Pid:26670
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 40, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+[DFB] IDirectFBDisplayLayer_SetConfiguration: layer 1, width=3840, height=2160, buffermode=-1 (pid=26670)
+[DFB] _mstarSetLayerlevel, start layer setting!
+[DFB] _mstarSetLayerlevel, finish layer setting!
+4K mode: on, layer is 3840x2160 (result 0)
+input 0 "MTK Smart TV IR Receiver": left alone
+input 1 "MTK TV KEYPAD": left alone
+input 2 "6B controller": gamepad, taken over
+input 3 "VOC_OWL_INPUT_DEV": left alone
+input 4 "ST LSM6DS3 Accelerometer Sensor": left alone
+input 5 "ST LSM6DS3 Gyroscope Sensor": left alone
+input 6 "ST LSM6DS3 Significant Motion Sensor": left alone
+input 7 "ST LSM6DS3 Step Counter Sensor": left alone
+input 8 "ST LSM6DS3 Step Detector Sensor": left alone
+input 9 "ST LSM6DS3 Tilt Sensor": left alone
+input 10 "uinput-custom-dev": left alone
+your turn
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 1920x1200 -> 2880x2160 at 480,0: whole, game lines 0 to 1199, 1 screen lines each
+key 288 down
+key 288 up
+key 289 down
+key 289 up
+key 293 down
+game 60.0 frames a second, shown 59.4, skipped 6 | per frame: game+sound 16.7 ms, draw 4.7 ms, present 0.0 ms | GPU 9.1 ms (no filter) | sound gaps 0
+   the game's own work: 6.5 ms a frame, slowest 41.6 ms, 3 of 600 frames over 16.7 ms
+key 293 up
+key 292 down
+key 292 up
+key 288 down
+key 288 up
+key 292 down
+key 292 up
+key 288 down
+key 288 up
+key 291 down
+key 291 up
+key 290 down
+key 290 up
+key 289 down
+key 289 up
+key 293 down
+key 293 up
+key 296 down
+key 296 up
+key 296 down
+key 296 up
+key 297 down
+key 297 up
+key 297 down
+key 297 up
+key 294 down
+key 294 up
+key 296 down
+key 294 down
+key 296 up
+key 294 up
+key 295 down
+key 295 up
+key 294 down
+key 294 up
+key 295 down
+key 294 down
+key 295 up
+key 294 up
+key 294 down
+key 294 up
+key 294 down
+key 294 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 60.0 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 4.8 ms, present 0.0 ms | GPU 7.7 ms (no filter) | sound gaps 0
+   the game's own work: 10.5 ms a frame, slowest 18.4 ms, 1 of 600 frames over 16.7 ms
+key 290 down
+key 290 up
+key 289 down
+key 289 up
+key 293 down
+key 293 up
+key 289 down
+key 289 up
+key 290 down
+key 290 up
+game 59.9 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 4.7 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 0
+   the game's own work: 10.1 ms a frame, slowest 15.1 ms, 0 of 600 frames over 16.7 ms
+key 296 down
+key 296 up
+key 297 down
+key 297 up
+key 293 down
+key 293 up
+key 297 down
+key 297 up
+key 297 down
+key 297 up
+key 297 down
+key 297 up
+key 297 down
+key 297 up
+key 289 down
+key 289 up
+game 60.0 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 5.0 ms, present 0.0 ms | GPU 7.6 ms (no filter) | sound gaps 0
+   the game's own work: 12.7 ms a frame, slowest 18.6 ms, 9 of 600 frames over 16.7 ms
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 290 down
+key 290 up
+key 293 down
+key 293 up
+key 289 down
+key 289 up
+key 288 down
+key 288 up
+game 60.0 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.7 ms, draw 4.8 ms, present 0.0 ms | GPU 10.1 ms (no filter) | sound gaps 0
+   the game's own work: 11.2 ms a frame, slowest 29.4 ms, 7 of 600 frames over 16.7 ms
+key 288 down
+key 288 up
+key 291 down
+key 291 up
+key 291 down
+key 291 up
+key 292 down
+key 292 up
+key 292 down
+key 292 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 293 down
+key 293 up
+key 289 down
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 4.7 ms, present 0.0 ms | GPU 7.7 ms (no filter) | sound gaps 0
+   the game's own work: 9.6 ms a frame, slowest 14.7 ms, 0 of 600 frames over 16.7 ms
+key 289 up
+key 295 down
+key 295 up
+key 295 down
+key 295 up
+key 294 down
+key 294 up
+key 295 down
+key 295 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 297 down
+key 297 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 4.8 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 0
+   the game's own work: 10.0 ms a frame, slowest 24.3 ms, 13 of 600 frames over 16.7 ms
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 4.6 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 0
+   the game's own work: 8.6 ms a frame, slowest 19.6 ms, 8 of 600 frames over 16.7 ms
+key 290 down
+key 290 up
+key 289 down
+key 289 up
+key 293 down
+key 293 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 4.6 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 0
+   the game's own work: 8.2 ms a frame, slowest 20.6 ms, 7 of 600 frames over 16.7 ms
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 62.1 frames a second, shown 62.0, skipped 0 | per frame: game+sound 16.1 ms, draw 4.7 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 0
+   the game's own work: 8.9 ms a frame, slowest 20.2 ms, 10 of 600 frames over 16.7 ms
+key 297 down
+key 297 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+game 71.4 frames a second, shown 71.4, skipped 0 | per frame: game+sound 14.0 ms, draw 5.7 ms, present 0.0 ms | GPU 8.6 ms (no filter) | sound gaps 26
+   the game's own work: 13.5 ms a frame, slowest 23.3 ms, 32 of 600 frames over 16.7 ms
+key 297 down
+key 297 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 94.8 frames a second, shown 94.5, skipped 2 | per frame: game+sound 10.5 ms, draw 6.1 ms, present 0.0 ms | GPU 8.0 ms (no filter) | sound gaps 31
+   the game's own work: 9.0 ms a frame, slowest 18.6 ms, 5 of 600 frames over 16.7 ms
+key 289 down
+key 289 up
+key 297 down
+key 297 up
+key 290 down
+game 80.5 frames a second, shown 80.6, skipped 0 | per frame: game+sound 12.4 ms, draw 5.7 ms, present 0.0 ms | GPU 8.5 ms (no filter) | sound gaps 31
+   the game's own work: 10.6 ms a frame, slowest 29.5 ms, 7 of 600 frames over 16.7 ms
+key 290 up
+key 293 down
+key 293 up
+key 294 down
+key 294 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+game 69.5 frames a second, shown 69.4, skipped 0 | per frame: game+sound 14.4 ms, draw 5.3 ms, present 0.0 ms | GPU 7.9 ms (no filter) | sound gaps 32
+   the game's own work: 12.6 ms a frame, slowest 21.1 ms, 9 of 600 frames over 16.7 ms
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+key 290 down
+key 290 up
+game 67.9 frames a second, shown 68.0, skipped 0 | per frame: game+sound 14.7 ms, draw 5.3 ms, present 0.0 ms | GPU 7.7 ms (no filter) | sound gaps 36
+   the game's own work: 11.0 ms a frame, slowest 21.7 ms, 28 of 600 frames over 16.7 ms
+game 60.9 frames a second, shown 60.9, skipped 0 | per frame: game+sound 16.4 ms, draw 4.8 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 36
+   the game's own work: 8.4 ms a frame, slowest 17.9 ms, 1 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 4.7 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 36
+   the game's own work: 8.4 ms a frame, slowest 10.3 ms, 0 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 4.7 ms, present 0.0 ms | GPU 8.5 ms (no filter) | sound gaps 36
+   the game's own work: 8.5 ms a frame, slowest 11.9 ms, 0 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 4.6 ms, present 0.0 ms | GPU 7.5 ms (no filter) | sound gaps 36
+   the game's own work: 8.4 ms a frame, slowest 10.9 ms, 0 of 600 frames over 16.7 ms
+picture 2560x1200 -> 2880x2160 at 480,0: whole, game lines 0 to 1199, 1 screen lines each
+game 59.1 frames a second, shown 59.1, skipped 0 | per frame: game+sound 16.9 ms, draw 5.8 ms, present 0.0 ms | GPU 8.1 ms (no filter) | sound gaps 38
+   the game's own work: 12.1 ms a frame, slowest 41.6 ms, 95 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.7 ms, present 0.0 ms | GPU 8.3 ms (no filter) | sound gaps 38
+   the game's own work: 12.2 ms a frame, slowest 25.2 ms, 64 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 6.6 ms, present 0.0 ms | GPU 7.9 ms (no filter) | sound gaps 38
+   the game's own work: 11.9 ms a frame, slowest 29.4 ms, 17 of 600 frames over 16.7 ms
+SC55: no complete ROM set, playing Adlib instead.  ROM files are recognised by content, whatever they are called, in these folders (and subfolders named sc55, roland or nuked):
+SC55:   /APPS/doom
+SC55:   /APPS/doom/prboom
+SC55:   /APPS/doom
+SC55: none of the files there is a known SC-55 ROM.
+SC88: no complete ROM set, playing Adlib instead.  ROM files are recognised by content, whatever they are called, in these folders (and subfolders named sc88, roland, 88emu or gearmulator):
+SC88:   /APPS/doom
+SC88:   /APPS/doom/prboom
+SC88:   /APPS/doom
+SC88: none of the files there is a known SC-88 ROM.
+I_RegisterSong: couldn't load music song.
+game 60.0 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.6 ms, present 0.0 ms | GPU 8.5 ms (no filter) | sound gaps 38
+   the game's own work: 11.6 ms a frame, slowest 24.5 ms, 15 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.7 ms, present 0.0 ms | GPU 8.0 ms (no filter) | sound gaps 38
+   the game's own work: 11.6 ms a frame, slowest 26.5 ms, 16 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 6.6 ms, present 0.0 ms | GPU 8.7 ms (no filter) | sound gaps 38
+   the game's own work: 11.5 ms a frame, slowest 23.8 ms, 26 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.5 ms, present 0.0 ms | GPU 8.3 ms (no filter) | sound gaps 38
+   the game's own work: 11.3 ms a frame, slowest 27.4 ms, 17 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 6.7 ms, present 0.0 ms | GPU 8.3 ms (no filter) | sound gaps 38
+   the game's own work: 11.7 ms a frame, slowest 23.8 ms, 13 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 6.8 ms, present 0.0 ms | GPU 7.8 ms (no filter) | sound gaps 38
+   the game's own work: 12.3 ms a frame, slowest 27.4 ms, 20 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.8, skipped 0 | per frame: game+sound 16.7 ms, draw 6.3 ms, present 0.0 ms | GPU 8.0 ms (no filter) | sound gaps 38
+   the game's own work: 9.3 ms a frame, slowest 23.3 ms, 16 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.7 ms, draw 6.2 ms, present 0.0 ms | GPU 8.6 ms (no filter) | sound gaps 38
+   the game's own work: 9.4 ms a frame, slowest 23.6 ms, 18 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.2 ms, present 0.0 ms | GPU 8.4 ms (no filter) | sound gaps 38
+   the game's own work: 9.1 ms a frame, slowest 23.0 ms, 6 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 59.8, skipped 0 | per frame: game+sound 16.7 ms, draw 6.1 ms, present 0.0 ms | GPU 8.3 ms (no filter) | sound gaps 38
+   the game's own work: 9.1 ms a frame, slowest 22.4 ms, 15 of 600 frames over 16.7 ms
+game 58.7 frames a second, shown 58.7, skipped 0 | per frame: game+sound 17.0 ms, draw 6.9 ms, present 0.0 ms | GPU 8.3 ms (no filter) | sound gaps 41
+   the game's own work: 15.2 ms a frame, slowest 23.4 ms, 187 of 600 frames over 16.7 ms
+game 58.2 frames a second, shown 58.2, skipped 0 | per frame: game+sound 17.2 ms, draw 6.8 ms, present 0.0 ms | GPU 10.5 ms (no filter) | sound gaps 45
+   the game's own work: 13.8 ms a frame, slowest 24.6 ms, 99 of 600 frames over 16.7 ms
+game 59.9 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 6.5 ms, present 0.0 ms | GPU 7.5 ms (no filter) | sound gaps 45
+   the game's own work: 12.2 ms a frame, slowest 19.0 ms, 6 of 600 frames over 16.7 ms
+game 60.0 frames a second, shown 59.9, skipped 0 | per frame: game+sound 16.7 ms, draw 6.4 ms, present 0.0 ms | GPU 7.9 ms (no filter) | sound gaps 45
+   the game's own work: 12.0 ms a frame, slowest 21.0 ms, 7 of 600 frames over 16.7 ms

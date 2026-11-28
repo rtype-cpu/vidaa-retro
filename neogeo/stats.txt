@@ -1,0 +1,166 @@
+Received 2026-11-27 00:48:19
+== info
+{"audioTarget":3053,"loadMs":961,"memoryMB":162}
+== errors
+
+== latest performance
+game speed 100%
+pictures 59.9 /s
+emulator 14.2 ms a frame
+drawing 0.2 ms
+worst 18.8 ms
+longest gap 17 ms
+sound AudioWorklet
+buffer 26 ms
+device 131 ms
+gaps in sound 8, skips 4
+== history
+175 | state 0 | 101% | 58 pics | 14.0 ms | worst 31 | gaps 2
+177 | state 0 | 100% | 60 pics | 14.0 ms | worst 28 | gaps 2
+179 | state 0 | 99% | 58 pics | 14.1 ms | worst 32 | gaps 2
+181 | state 0 | 101% | 60 pics | 14.1 ms | worst 27 | gaps 2
+183 | state 0 | 100% | 59 pics | 14.3 ms | worst 33 | gaps 2
+185 | state 0 | 100% | 60 pics | 12.7 ms | worst 17 | gaps 2
+187 | state 0 | 100% | 60 pics | 10.5 ms | worst 13 | gaps 2
+189 | state 0 | 99% | 56 pics | 11.7 ms | worst 33 | gaps 2
+191 | state 0 | 100% | 55 pics | 13.5 ms | worst 34 | gaps 2
+193 | state 0 | 100% | 51 pics | 13.5 ms | worst 35 | gaps 2
+195 | state 0 | 99% | 44 pics | 14.2 ms | worst 37 | gaps 2
+197 | state 0 | 102% | 55 pics | 13.1 ms | worst 34 | gaps 2
+199 | state 0 | 100% | 60 pics | 12.6 ms | worst 17 | gaps 2
+201 | state 0 | 100% | 60 pics | 13.0 ms | worst 30 | gaps 2
+203 | state 0 | 100% | 60 pics | 13.6 ms | worst 26 | gaps 2
+205 | state 0 | 100% | 58 pics | 13.9 ms | worst 33 | gaps 2
+207 | state 0 | 99% | 60 pics | 14.4 ms | worst 19 | gaps 2
+209 | state 0 | 100% | 56 pics | 14.8 ms | worst 33 | gaps 2
+211 | state 0 | 100% | 55 pics | 14.5 ms | worst 31 | gaps 2
+213 | state 0 | 100% | 60 pics | 14.3 ms | worst 19 | gaps 2
+215 | state 0 | 100% | 57 pics | 14.4 ms | worst 31 | gaps 2
+217 | state 0 | 100% | 56 pics | 14.6 ms | worst 32 | gaps 2
+219 | state 0 | 100% | 57 pics | 14.6 ms | worst 34 | gaps 2
+221 | state 0 | 100% | 56 pics | 14.3 ms | worst 32 | gaps 2
+223 | state 0 | 100% | 54 pics | 14.6 ms | worst 36 | gaps 2
+225 | state 0 | 99% | 58 pics | 14.8 ms | worst 31 | gaps 2
+227 | state 0 | 98% | 53 pics | 14.9 ms | worst 47 | gaps 2
+229 | state 0 | 102% | 54 pics | 14.6 ms | worst 45 | gaps 3
+231 | state 0 | 99% | 60 pics | 15.0 ms | worst 19 | gaps 3
+233 | state 0 | 100% | 47 pics | 15.0 ms | worst 35 | gaps 3
+235 | state 0 | 100% | 55 pics | 14.8 ms | worst 33 | gaps 4
+237 | state 0 | 100% | 54 pics | 15.0 ms | worst 33 | gaps 4
+239 | state 0 | 101% | 58 pics | 14.6 ms | worst 30 | gaps 4
+241 | state 0 | 100% | 60 pics | 13.6 ms | worst 17 | gaps 4
+243 | state 0 | 100% | 58 pics | 13.9 ms | worst 31 | gaps 4
+245 | state 0 | 100% | 60 pics | 11.9 ms | worst 20 | gaps 4
+247 | state 0 | 100% | 60 pics | 10.0 ms | worst 16 | gaps 4
+249 | state 0 | 99% | 60 pics | 12.8 ms | worst 18 | gaps 4
+251 | state 0 | 100% | 50 pics | 13.4 ms | worst 34 | gaps 4
+253 | state 0 | 100% | 50 pics | 13.6 ms | worst 36 | gaps 4
+255 | state 0 | 101% | 55 pics | 13.7 ms | worst 50 | gaps 6
+257 | state 0 | 100% | 60 pics | 11.7 ms | worst 17 | gaps 6
+259 | state 0 | 100% | 60 pics | 12.8 ms | worst 17 | gaps 6
+261 | state 0 | 100% | 60 pics | 12.9 ms | worst 16 | gaps 6
+263 | state 0 | 100% | 60 pics | 12.8 ms | worst 23 | gaps 6
+265 | state 0 | 100% | 60 pics | 11.8 ms | worst 16 | gaps 6
+267 | state 0 | 100% | 60 pics | 12.1 ms | worst 23 | gaps 6
+269 | state 0 | 100% | 60 pics | 13.2 ms | worst 17 | gaps 6
+271 | state 0 | 100% | 60 pics | 14.1 ms | worst 27 | gaps 6
+273 | state 0 | 100% | 60 pics | 13.9 ms | worst 18 | gaps 6
+275 | state 0 | 100% | 59 pics | 13.4 ms | worst 30 | gaps 6
+277 | state 0 | 100% | 60 pics | 13.2 ms | worst 19 | gaps 6
+279 | state 0 | 100% | 60 pics | 14.0 ms | worst 18 | gaps 6
+281 | state 0 | 100% | 59 pics | 14.4 ms | worst 29 | gaps 6
+283 | state 0 | 100% | 57 pics | 14.5 ms | worst 32 | gaps 6
+285 | state 0 | 100% | 60 pics | 13.7 ms | worst 17 | gaps 6
+287 | state 0 | 100% | 60 pics | 14.0 ms | worst 20 | gaps 6
+289 | state 0 | 99% | 57 pics | 14.4 ms | worst 32 | gaps 6
+291 | state 0 | 100% | 59 pics | 14.0 ms | worst 27 | gaps 6
+293 | state 0 | 100% | 56 pics | 14.3 ms | worst 33 | gaps 6
+295 | state 0 | 100% | 60 pics | 13.5 ms | worst 18 | gaps 6
+297 | state 0 | 100% | 60 pics | 13.6 ms | worst 23 | gaps 6
+299 | state 0 | 100% | 59 pics | 14.3 ms | worst 29 | gaps 6
+301 | state 0 | 100% | 60 pics | 13.6 ms | worst 18 | gaps 6
+303 | state 0 | 100% | 60 pics | 13.4 ms | worst 19 | gaps 6
+305 | state 0 | 100% | 60 pics | 11.2 ms | worst 17 | gaps 6
+307 | state 0 | 100% | 60 pics | 10.4 ms | worst 19 | gaps 6
+309 | state 0 | 99% | 60 pics | 13.1 ms | worst 20 | gaps 6
+311 | state 0 | 101% | 56 pics | 13.0 ms | worst 33 | gaps 6
+313 | state 0 | 99% | 43 pics | 14.1 ms | worst 47 | gaps 7
+315 | state 0 | 101% | 59 pics | 13.4 ms | worst 32 | gaps 8
+317 | state 0 | 100% | 60 pics | 11.7 ms | worst 20 | gaps 8
+319 | state 0 | 100% | 60 pics | 12.5 ms | worst 17 | gaps 8
+321 | state 0 | 100% | 60 pics | 12.5 ms | worst 16 | gaps 8
+323 | state 0 | 100% | 60 pics | 12.3 ms | worst 17 | gaps 8
+325 | state 0 | 100% | 60 pics | 14.4 ms | worst 18 | gaps 8
+327 | state 0 | 100% | 58 pics | 14.6 ms | worst 32 | gaps 8
+329 | state 0 | 100% | 51 pics | 14.9 ms | worst 34 | gaps 8
+331 | state 0 | 100% | 55 pics | 14.6 ms | worst 30 | gaps 8
+333 | state 0 | 100% | 59 pics | 14.1 ms | worst 27 | gaps 8
+335 | state 0 | 100% | 59 pics | 14.5 ms | worst 30 | gaps 8
+337 | state 0 | 100% | 58 pics | 14.5 ms | worst 32 | gaps 8
+339 | state 0 | 100% | 59 pics | 14.1 ms | worst 30 | gaps 8
+341 | state 0 | 100% | 56 pics | 14.4 ms | worst 31 | gaps 8
+343 | state 0 | 99% | 54 pics | 14.8 ms | worst 32 | gaps 8
+345 | state 0 | 100% | 50 pics | 15.0 ms | worst 33 | gaps 8
+347 | state 0 | 100% | 56 pics | 14.8 ms | worst 31 | gaps 8
+349 | state 0 | 100% | 50 pics | 15.0 ms | worst 33 | gaps 8
+351 | state 0 | 100% | 48 pics | 15.0 ms | worst 34 | gaps 8
+353 | state 0 | 100% | 53 pics | 14.9 ms | worst 33 | gaps 8
+355 | state 0 | 100% | 47 pics | 15.2 ms | worst 34 | gaps 8
+357 | state 0 | 99% | 42 pics | 15.2 ms | worst 36 | gaps 8
+359 | state 0 | 101% | 54 pics | 14.3 ms | worst 32 | gaps 8
+361 | state 0 | 100% | 60 pics | 13.6 ms | worst 18 | gaps 8
+363 | state 0 | 101% | 59 pics | 13.5 ms | worst 29 | gaps 8
+365 | state 0 | 100% | 60 pics | 10.5 ms | worst 16 | gaps 8
+367 | state 0 | 100% | 60 pics | 10.2 ms | worst 13 | gaps 8
+369 | state 0 | 100% | 57 pics | 14.1 ms | worst 32 | gaps 8
+371 | state 0 | 100% | 60 pics | 12.8 ms | worst 17 | gaps 8
+373 | state 0 | 100% | 48 pics | 14.3 ms | worst 36 | gaps 8
+375 | state 0 | 100% | 55 pics | 14.0 ms | worst 34 | gaps 8
+377 | state 0 | 100% | 60 pics | 12.3 ms | worst 17 | gaps 8
+379 | state 0 | 100% | 60 pics | 13.1 ms | worst 19 | gaps 8
+381 | state 1 | 100% | 60 pics | 12.5 ms | worst 21 | gaps 8
+383 | state 1 | 99% | 59 pics | 12.3 ms | worst 28 | gaps 8
+385 | state 1 | 100% | 59 pics | 13.2 ms | worst 29 | gaps 8
+387 | state 1 | 100% | 60 pics | 13.2 ms | worst 24 | gaps 8
+389 | state 1 | 100% | 60 pics | 13.0 ms | worst 18 | gaps 8
+391 | state 1 | 100% | 60 pics | 13.4 ms | worst 20 | gaps 8
+393 | state 1 | 100% | 60 pics | 13.9 ms | worst 20 | gaps 8
+395 | state 1 | 100% | 59 pics | 13.6 ms | worst 28 | gaps 8
+397 | state 1 | 100% | 60 pics | 13.8 ms | worst 20 | gaps 8
+399 | state 1 | 99% | 58 pics | 14.1 ms | worst 31 | gaps 8
+401 | state 1 | 101% | 59 pics | 13.8 ms | worst 28 | gaps 8
+403 | state 1 | 100% | 60 pics | 14.0 ms | worst 27 | gaps 8
+405 | state 1 | 100% | 60 pics | 14.1 ms | worst 28 | gaps 8
+407 | state 1 | 100% | 60 pics | 13.8 ms | worst 23 | gaps 8
+409 | state 1 | 99% | 60 pics | 13.8 ms | worst 22 | gaps 8
+411 | state 1 | 101% | 59 pics | 14.2 ms | worst 30 | gaps 8
+413 | state 1 | 100% | 60 pics | 14.2 ms | worst 19 | gaps 8
+== keys
+381.12s down 13
+381.22s up 13 after 93 ms
+387.27s down 39
+388.46s up 39 after 1198 ms
+388.80s down 39
+388.95s up 39 after 151 ms
+389.55s down 39
+393.86s up 39 after 4313 ms
+394.18s down 13
+394.38s up 13 after 201 ms
+394.59s down 39
+396.23s up 39 after 1642 ms
+396.43s down 37
+396.86s up 37 after 432 ms
+397.01s down 39
+400.21s up 39 after 3200 ms
+400.48s down 38
+401.08s up 38 after 599 ms
+401.38s down 39
+402.35s up 39 after 978 ms
+402.57s down 13
+402.80s up 13 after 230 ms
+402.83s down 39
+403.51s up 39 after 684 ms
+403.83s down 37
+404.45s up 37 after 615 ms
+404.78s down 39
+410.82s up 39 after 6033 ms

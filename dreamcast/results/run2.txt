@@ -1,0 +1,17 @@
+exit code 0
+t=  5s  speed 154.9%  new pictures  46.9/s  run calls  54.1/s  (640x480)
+t= 10s  speed 227.1%  new pictures 105.2/s  run calls 107.6/s  (640x480)
+t= 15s  speed 225.8%  new pictures  99.7/s  run calls 102.5/s  (640x480)
+t= 20s  speed 235.8%  new pictures 141.4/s  run calls 141.4/s  (640x480)
+t= 25s  speed 232.1%  new pictures 139.1/s  run calls 139.1/s  (640x480)
+t= 30s  speed 235.5%  new pictures 138.5/s  run calls 138.7/s  (640x480)
+t= 35s  speed 192.2%  new pictures  98.8/s  run calls 100.2/s  (640x480)
+t= 40s  speed 180.6%  new pictures 108.3/s  run calls 108.3/s  (640x480)
+t= 45s  speed 182.6%  new pictures 109.4/s  run calls 109.4/s  (640x480)
+t= 50s  speed 184.8%  new pictures 110.7/s  run calls 110.7/s  (640x480)
+t= 55s  speed 184.9%  new pictures 110.9/s  run calls 110.9/s  (640x480)
+t= 60s  speed 193.0%  new pictures 115.7/s  run calls 115.7/s  (640x480)
+t= 65s  speed 188.6%  new pictures 113.1/s  run calls 113.1/s  (640x480)
+t= 71s  speed 187.9%  new pictures 112.7/s  run calls 112.7/s  (640x480)
+t= 76s  speed 193.9%  new pictures 116.2/s  run calls 116.2/s  (640x480)
+total: 80.0 s, sound for 158.5 s of game time, 8838 new pictures, 71 repeats

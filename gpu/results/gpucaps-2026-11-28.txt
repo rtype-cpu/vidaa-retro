@@ -1,0 +1,59 @@
+running games: snes[16765] psx[]
+exit code 137
+OpenGL ES 3 context: yes
+renderer: Mali-G57
+version: OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+shading language: OpenGL ES GLSL ES 3.20
+limit: largest texture                      16383
+limit: largest render buffer                16383
+limit: largest 3D texture                   16383
+limit: array texture layers                 2048
+limit: draw buffers at once                 8
+limit: colour attachments                   8
+limit: multisample samples                  4
+limit: texture units in a fragment shader   64
+limit: texture units in total               384
+limit: vertex attributes                    32
+limit: vertex uniform vectors               4096
+limit: fragment uniform vectors             4096
+limit: uniform block bytes                  65536
+extensions: 104 in all
+extension: GL_EXT_texture_compression_s3tc                  no
+extension: GL_KHR_texture_compression_astc_ldr              yes
+extension: GL_OES_compressed_ETC1_RGB8_texture              yes
+extension: GL_EXT_shader_framebuffer_fetch                  yes
+extension: GL_ARM_shader_framebuffer_fetch                  yes
+extension: GL_ARM_shader_framebuffer_fetch_depth_stencil    yes
+extension: GL_EXT_shader_pixel_local_storage                yes
+extension: GL_OES_depth24                                   yes
+extension: GL_OES_packed_depth_stencil                      yes
+extension: GL_EXT_buffer_storage                            yes
+extension: GL_EXT_texture_filter_anisotropic                yes
+extension: GL_EXT_geometry_shader                           yes
+extension: GL_EXT_tessellation_shader                       yes
+extension: GL_OES_texture_float                             yes
+extension: GL_EXT_color_buffer_float                        yes
+extension: GL_EXT_disjoint_timer_query                      yes
+extension: GL_KHR_debug                                     yes
+extension: GL_EXT_multisampled_render_to_texture            yes
+extension: GL_OES_EGL_image_external                        yes
+extension: GL_EXT_depth_clamp                               no
+extension: GL_OES_texture_stencil8                          yes
+extension: GL_EXT_clip_cull_distance                        no
+extension: GL_EXT_shadow_samplers                           yes
+all extensions: GL_ARM_rgba8 GL_ARM_mali_shader_binary GL_OES_depth24 GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_OES_packed_depth_stencil GL_OES_rgb8_rgba8 GL_EXT_read_format_bgra GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_standard_derivatives GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_EGL_sync GL_OES_texture_npot GL_OES_vertex_half_float GL_OES_required_internalformat GL_OES_vertex_array_object GL_OES_mapbuffer GL_EXT_texture_format_BGRA8888 GL_EXT_texture_rg GL_EXT_texture_type_2_10_10_10_REV GL_OES_fbo_render_mipmap GL_OES_element_index_uint GL_EXT_shadow_samplers GL_OES_texture_compression_astc GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_hdr GL_KHR_texture_compression_astc_sliced_3d GL_EXT_texture_compression_astc_decode_mode GL_EXT_texture_compression_astc_decode_mode_rgb9e5 GL_KHR_debug GL_EXT_occlusion_query_boolean GL_EXT_disjoint_timer_query GL_EXT_blend_minmax GL_EXT_discard_framebuffer GL_OES_get_program_binary GL_OES_texture_3D GL_EXT_texture_storage GL_EXT_multisampled_render_to_texture GL_EXT_multisampled_render_to_texture2 GL_OES_surfaceless_context GL_OES_texture_stencil8 GL_EXT_shader_pixel_local_storage GL_ARM_shader_framebuffer_fetch GL_ARM_shader_framebuffer_fetch_depth_stencil GL_ARM_mali_program_binary GL_EXT_sRGB GL_EXT_sRGB_write_control GL_EXT_texture_sRGB_decode GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OES_texture_storage_multisample_2d_array GL_OES_shader_image_atomic GL_EXT_robustness GL_EXT_draw_buffers_indexed GL_OES_draw_buffers_indexed GL_EXT_texture_border_clamp GL_OES_texture_border_clamp GL_EXT_texture_cube_map_array GL_OES_texture_cube_map_array GL_OES_sample_variables GL_OES_sample_shading GL_OES_shader_multisample_interpolation GL_EXT_shader_io_blocks GL_OES_shader_io_blocks GL_EXT_tessellation_shader GL_OES_tessellation_shader GL_EXT_primitive_bounding_box GL_OES_primitive_bounding_box GL_EXT_geometry_shader GL_OES_geometry_shader GL_ANDROID_extension_pack_es31a GL_EXT_gpu_shader5 GL_OES_gpu_shader5 GL_EXT_texture_buffer GL_OES_texture_buffer GL_EXT_copy_image GL_OES_copy_image GL_EXT_shader_non_constant_global_initializers GL_EXT_color_buffer_half_float GL_EXT_unpack_subimage GL_EXT_color_buffer_float GL_EXT_float_blend GL_EXT_YUV_target GL_OVR_multiview GL_OVR_multiview2 GL_OVR_multiview_multisampled_render_to_texture GL_KHR_robustness GL_KHR_robust_buffer_access_behavior GL_EXT_draw_elements_base_vertex GL_OES_draw_elements_base_vertex GL_EXT_buffer_storage GL_EXT_clear_texture GL_EXT_texture_filter_anisotropic GL_OES_texture_float_linear GL_ARM_texture_unnormalized_coordinates GL_EXT_shader_framebuffer_fetch GL_EXT_clip_control GL_EXT_polygon_offset_clamp 
+compute shaders (ES 3.1): compile
+geometry shaders (ES 3.2): compile
+Vulkan entry point in the driver: absent
+OpenCL: platforms 1 (result 0)
+OpenCL platform version: OpenCL 3.0 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+OpenCL device: Mali-G57 r0p1
+OpenCL device version: OpenCL 3.0 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+
+3D-style drawing (depth test, textured, last third blended), milliseconds a frame:
+  640x480,   1,000 draw calls x  8 triangles of ~24 px:   17.15 ms
+  640x480,   3,000 draw calls x  8 triangles of ~24 px:   50.91 ms
+  640x480,   3,000 draw calls x 16 triangles of ~48 px:  130.72 ms
+  1280x960,  3,000 draw calls x  8 triangles of ~48 px:  215.56 ms
+  1280x960,  3,000 draw calls x 16 triangles of ~96 px:  491.15 ms
+  1920x1440, 3,000 draw calls x 16 triangles of ~144 px: 1156.96 ms

@@ -1,0 +1,19 @@
+starting, recompiler enabled
+CAN_DUPE reports false
+non memcard1 config?non memcard2 config?loaded; running 9000 frames
+frames     0-  600: 1251.4 fps = 2086% of full speed |   0.8 ms a frame | cpu   0.9 ms a frame | 256x240, 600 pictures
+frames   600- 1200:  869.2 fps = 1449% of full speed |   1.2 ms a frame | cpu   1.1 ms a frame | 320x240, 600 pictures
+frames  1200- 1800:  789.6 fps = 1316% of full speed |   1.3 ms a frame | cpu   1.3 ms a frame | 256x240, 600 pictures
+frames  1800- 2400:  622.7 fps = 1038% of full speed |   1.6 ms a frame | cpu   1.6 ms a frame | 364x240, 600 pictures
+frames  2400- 3000:  557.3 fps =  929% of full speed |   1.8 ms a frame | cpu   1.8 ms a frame | 364x240, 600 pictures
+frames  3000- 3600:  537.8 fps =  896% of full speed |   1.9 ms a frame | cpu   1.8 ms a frame | 364x240, 600 pictures
+frames  3600- 4200: 1636.6 fps = 2728% of full speed |   0.6 ms a frame | cpu   0.6 ms a frame | 320x240, 600 pictures
+frames  4200- 4800:  934.9 fps = 1558% of full speed |   1.1 ms a frame | cpu   1.1 ms a frame | 256x240, 600 pictures
+frames  4800- 5400:  626.8 fps = 1045% of full speed |   1.6 ms a frame | cpu   1.6 ms a frame | 256x240, 600 pictures
+frames  5400- 6000:  597.0 fps =  995% of full speed |   1.7 ms a frame | cpu   1.7 ms a frame | 256x240, 600 pictures
+frames  6000- 6600:  647.4 fps = 1079% of full speed |   1.5 ms a frame | cpu   1.5 ms a frame | 256x240, 600 pictures
+frames  6600- 7200:  572.4 fps =  954% of full speed |   1.7 ms a frame | cpu   1.7 ms a frame | 256x240, 600 pictures
+frames  7200- 7800:  580.9 fps =  968% of full speed |   1.7 ms a frame | cpu   1.7 ms a frame | 256x240, 600 pictures
+frames  7800- 8400:  543.8 fps =  906% of full speed |   1.8 ms a frame | cpu   1.8 ms a frame | 256x240, 600 pictures
+frames  8400- 9000:  566.9 fps =  945% of full speed |   1.8 ms a frame | cpu   1.7 ms a frame | 256x240, 600 pictures
+total 13.2 s, 6620816 audio frames

@@ -1,0 +1,22 @@
+# Never publish: games, BIOS files, keys, downloaded sources, build output
+*.nes
+*.sfc
+*.smc
+*.fds
+*.chd
+*.gdi
+*.wad
+!prebuilt/doom/prboom.wad
+*.zip
+*.iso
+*.cue
+scph*.bin
+dc_boot.bin
+disksys.rom
+tv_root_key*
+*.pem
+**/vendor/src/
+**/build*/
+**/obj/
+__pycache__/
+*.ppm

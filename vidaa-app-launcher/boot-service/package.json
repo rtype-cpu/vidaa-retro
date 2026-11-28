@@ -1,0 +1,1 @@
+{ "name": "vidaa_app_launcher", "version": "1.0.0", "description": "vidaa_app_launcher", "main": "index.js", "type": "commonjs", "selfStart": true, "permission": { "required": {}, "provided": {} }, "author": "alvidaa" }

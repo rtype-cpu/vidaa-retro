@@ -1,0 +1,196 @@
+Received 2026-11-27 01:04:55
+== info
+{"audioTarget":2532,"loadMs":759,"gameFps":60,"picture":"256x240","memoryMB":142}
+== errors
+
+== emulator log
+CAN_DUPE reports false
+
+non memcard1 config?
+
+non memcard2 config?
+
+== latest performance
+GAME SPEED 50%
+pictures 10.0 /s
+emulator 32.9 ms a frame
+(full speed needs
+ under 16.7 ms)
+disc reads 0, 0 ms
+sound AudioWorklet
+buffer 57 ms
+device 131 ms
+gaps in sound 799, skips 0
+== history
+5 | 640x480 | 100% | 21 pics | 32.1 ms | worst 101 | disc 0/0ms | gaps 14
+7 | 640x480 | 50% | 10 pics | 32.2 ms | worst 127 | disc 0/0ms | gaps 19
+9 | 640x480 | 53% | 11 pics | 31.3 ms | worst 116 | disc 0/0ms | gaps 27
+11 | 640x480 | 55% | 11 pics | 29.4 ms | worst 91 | disc 0/0ms | gaps 34
+13 | 640x480 | 55% | 11 pics | 29.5 ms | worst 92 | disc 0/0ms | gaps 43
+15 | 640x480 | 52% | 10 pics | 29.6 ms | worst 94 | disc 0/0ms | gaps 49
+17 | 256x240 | 53% | 11 pics | 31.5 ms | worst 137 | disc 1/47ms | gaps 57
+19 | 256x240 | 57% | 12 pics | 28.8 ms | worst 88 | disc 0/0ms | gaps 65
+21 | 256x240 | 55% | 11 pics | 29.6 ms | worst 134 | disc 1/45ms | gaps 73
+23 | 256x240 | 55% | 11 pics | 28.9 ms | worst 98 | disc 0/0ms | gaps 79
+25 | 320x240 | 55% | 11 pics | 30.1 ms | worst 96 | disc 0/0ms | gaps 87
+27 | 320x240 | 55% | 11 pics | 30.3 ms | worst 95 | disc 0/0ms | gaps 95
+29 | 320x240 | 53% | 11 pics | 30.3 ms | worst 98 | disc 0/0ms | gaps 103
+31 | 320x240 | 55% | 11 pics | 30.4 ms | worst 96 | disc 0/0ms | gaps 108
+33 | 320x240 | 52% | 10 pics | 30.3 ms | worst 102 | disc 0/0ms | gaps 116
+35 | 320x240 | 55% | 11 pics | 30.1 ms | worst 97 | disc 0/0ms | gaps 124
+37 | 320x240 | 55% | 11 pics | 29.7 ms | worst 95 | disc 0/0ms | gaps 132
+39 | 320x240 | 57% | 12 pics | 29.0 ms | worst 91 | disc 0/0ms | gaps 139
+41 | 512x240 | 53% | 11 pics | 30.7 ms | worst 110 | disc 0/0ms | gaps 147
+43 | 512x240 | 47% | 9 pics | 33.9 ms | worst 107 | disc 0/0ms | gaps 156
+45 | 512x240 | 48% | 10 pics | 34.1 ms | worst 110 | disc 0/0ms | gaps 165
+47 | 512x240 | 50% | 10 pics | 33.8 ms | worst 104 | disc 0/0ms | gaps 171
+49 | 512x240 | 48% | 10 pics | 33.4 ms | worst 102 | disc 0/0ms | gaps 180
+51 | 512x240 | 50% | 10 pics | 33.4 ms | worst 102 | disc 0/0ms | gaps 188
+53 | 512x240 | 48% | 10 pics | 33.7 ms | worst 111 | disc 0/0ms | gaps 196
+55 | 256x240 | 55% | 11 pics | 30.7 ms | worst 103 | disc 0/0ms | gaps 202
+57 | 256x240 | 55% | 11 pics | 29.8 ms | worst 99 | disc 0/0ms | gaps 211
+59 | 256x240 | 58% | 12 pics | 27.7 ms | worst 85 | disc 0/0ms | gaps 219
+61 | 364x240 | 48% | 10 pics | 34.8 ms | worst 154 | disc 1/51ms | gaps 228
+63 | 364x240 | 48% | 10 pics | 34.4 ms | worst 143 | disc 1/43ms | gaps 234
+65 | 364x240 | 47% | 9 pics | 33.7 ms | worst 105 | disc 0/0ms | gaps 242
+67 | 364x240 | 50% | 10 pics | 34.0 ms | worst 107 | disc 0/0ms | gaps 251
+69 | 364x240 | 48% | 10 pics | 34.3 ms | worst 111 | disc 0/0ms | gaps 260
+71 | 320x240 | 50% | 10 pics | 32.0 ms | worst 142 | disc 1/52ms | gaps 266
+73 | 320x240 | 55% | 11 pics | 30.1 ms | worst 93 | disc 0/0ms | gaps 274
+75 | 320x240 | 55% | 11 pics | 30.0 ms | worst 95 | disc 0/0ms | gaps 282
+77 | 320x240 | 53% | 11 pics | 30.1 ms | worst 92 | disc 0/0ms | gaps 290
+79 | 320x240 | 55% | 11 pics | 30.2 ms | worst 98 | disc 0/0ms | gaps 296
+81 | 320x240 | 55% | 11 pics | 30.1 ms | worst 96 | disc 0/0ms | gaps 304
+83 | 320x240 | 53% | 11 pics | 30.1 ms | worst 91 | disc 0/0ms | gaps 312
+85 | 320x240 | 55% | 11 pics | 30.0 ms | worst 96 | disc 0/0ms | gaps 320
+87 | 320x240 | 55% | 11 pics | 30.1 ms | worst 94 | disc 0/0ms | gaps 326
+89 | 320x240 | 55% | 11 pics | 30.1 ms | worst 93 | disc 0/0ms | gaps 334
+91 | 320x240 | 53% | 11 pics | 30.5 ms | worst 98 | disc 0/0ms | gaps 342
+93 | 320x240 | 52% | 10 pics | 31.2 ms | worst 143 | disc 1/50ms | gaps 350
+95 | 320x240 | 55% | 11 pics | 30.2 ms | worst 96 | disc 0/0ms | gaps 355
+97 | 320x240 | 53% | 11 pics | 30.4 ms | worst 97 | disc 0/0ms | gaps 363
+99 | 320x240 | 55% | 11 pics | 29.8 ms | worst 93 | disc 0/0ms | gaps 372
+101 | 320x240 | 55% | 11 pics | 30.3 ms | worst 98 | disc 0/0ms | gaps 381
+103 | 320x240 | 55% | 11 pics | 29.9 ms | worst 95 | disc 0/0ms | gaps 387
+105 | 320x240 | 53% | 11 pics | 29.9 ms | worst 94 | disc 0/0ms | gaps 395
+107 | 320x240 | 55% | 11 pics | 29.7 ms | worst 92 | disc 0/0ms | gaps 404
+109 | 320x240 | 55% | 11 pics | 29.8 ms | worst 95 | disc 0/0ms | gaps 412
+111 | 320x240 | 57% | 12 pics | 29.4 ms | worst 92 | disc 0/0ms | gaps 418
+113 | 320x240 | 55% | 11 pics | 29.8 ms | worst 93 | disc 0/0ms | gaps 426
+115 | 320x240 | 55% | 11 pics | 29.8 ms | worst 94 | disc 0/0ms | gaps 435
+117 | 320x240 | 52% | 10 pics | 29.8 ms | worst 98 | disc 0/0ms | gaps 443
+119 | 320x240 | 55% | 11 pics | 30.0 ms | worst 94 | disc 0/0ms | gaps 449
+121 | 320x240 | 55% | 11 pics | 29.9 ms | worst 95 | disc 0/0ms | gaps 457
+123 | 320x240 | 55% | 11 pics | 30.2 ms | worst 99 | disc 0/0ms | gaps 465
+125 | 320x240 | 53% | 11 pics | 30.6 ms | worst 145 | disc 1/52ms | gaps 473
+127 | 320x240 | 55% | 11 pics | 29.9 ms | worst 94 | disc 0/0ms | gaps 479
+129 | 320x240 | 55% | 11 pics | 29.8 ms | worst 97 | disc 0/0ms | gaps 487
+131 | 320x240 | 55% | 11 pics | 29.9 ms | worst 94 | disc 0/0ms | gaps 495
+133 | 320x240 | 55% | 11 pics | 29.8 ms | worst 94 | disc 0/0ms | gaps 503
+135 | 320x240 | 53% | 11 pics | 30.2 ms | worst 97 | disc 0/0ms | gaps 510
+137 | 320x240 | 57% | 12 pics | 29.4 ms | worst 92 | disc 0/0ms | gaps 518
+139 | 320x240 | 53% | 11 pics | 30.2 ms | worst 103 | disc 0/0ms | gaps 526
+141 | 320x240 | 55% | 11 pics | 30.0 ms | worst 94 | disc 0/0ms | gaps 534
+143 | 256x240 | 55% | 11 pics | 29.6 ms | worst 96 | disc 0/0ms | gaps 540
+145 | 256x240 | 57% | 12 pics | 28.8 ms | worst 91 | disc 0/0ms | gaps 549
+147 | 256x240 | 55% | 11 pics | 29.8 ms | worst 96 | disc 0/0ms | gaps 557
+149 | 256x240 | 55% | 11 pics | 30.3 ms | worst 141 | disc 1/51ms | gaps 565
+151 | 256x240 | 55% | 11 pics | 29.4 ms | worst 97 | disc 0/0ms | gaps 571
+153 | 256x240 | 55% | 11 pics | 30.1 ms | worst 101 | disc 0/0ms | gaps 579
+155 | 256x240 | 47% | 9 pics | 33.8 ms | worst 152 | disc 1/53ms | gaps 586
+157 | 256x240 | 50% | 10 pics | 33.0 ms | worst 101 | disc 0/0ms | gaps 594
+159 | 256x240 | 50% | 10 pics | 32.9 ms | worst 107 | disc 0/0ms | gaps 600
+161 | 256x240 | 50% | 10 pics | 32.5 ms | worst 100 | disc 0/0ms | gaps 607
+163 | 256x240 | 50% | 10 pics | 32.4 ms | worst 100 | disc 0/0ms | gaps 614
+165 | 256x240 | 50% | 10 pics | 32.4 ms | worst 99 | disc 0/0ms | gaps 621
+167 | 256x240 | 50% | 10 pics | 32.8 ms | worst 106 | disc 0/0ms | gaps 627
+169 | 256x240 | 50% | 10 pics | 32.5 ms | worst 99 | disc 0/0ms | gaps 634
+171 | 256x240 | 50% | 10 pics | 33.5 ms | worst 145 | disc 1/48ms | gaps 641
+173 | 256x240 | 50% | 10 pics | 33.0 ms | worst 107 | disc 0/0ms | gaps 648
+175 | 256x240 | 47% | 9 pics | 33.1 ms | worst 102 | disc 0/0ms | gaps 654
+177 | 256x240 | 50% | 10 pics | 32.9 ms | worst 102 | disc 0/0ms | gaps 662
+179 | 256x240 | 50% | 10 pics | 32.7 ms | worst 106 | disc 0/0ms | gaps 669
+181 | 256x240 | 50% | 10 pics | 33.2 ms | worst 103 | disc 0/0ms | gaps 677
+183 | 256x240 | 50% | 10 pics | 33.0 ms | worst 100 | disc 0/0ms | gaps 683
+185 | 256x240 | 50% | 10 pics | 33.1 ms | worst 106 | disc 0/0ms | gaps 690
+187 | 256x240 | 50% | 10 pics | 33.3 ms | worst 106 | disc 0/0ms | gaps 698
+189 | 256x240 | 45% | 9 pics | 35.0 ms | worst 141 | disc 0/0ms | gaps 706
+191 | 256x240 | 43% | 9 pics | 38.5 ms | worst 146 | disc 0/0ms | gaps 712
+193 | 256x240 | 48% | 10 pics | 34.6 ms | worst 111 | disc 0/0ms | gaps 721
+195 | 256x240 | 48% | 10 pics | 34.3 ms | worst 135 | disc 0/0ms | gaps 730
+197 | 256x240 | 50% | 10 pics | 32.5 ms | worst 105 | disc 0/0ms | gaps 737
+199 | 256x240 | 50% | 10 pics | 33.2 ms | worst 102 | disc 0/0ms | gaps 743
+201 | 256x240 | 50% | 10 pics | 32.7 ms | worst 104 | disc 0/0ms | gaps 750
+203 | 256x240 | 50% | 10 pics | 33.3 ms | worst 106 | disc 0/0ms | gaps 758
+205 | 256x240 | 48% | 10 pics | 33.6 ms | worst 142 | disc 1/43ms | gaps 765
+207 | 256x240 | 50% | 10 pics | 32.6 ms | worst 102 | disc 0/0ms | gaps 771
+209 | 256x240 | 50% | 10 pics | 32.5 ms | worst 99 | disc 0/0ms | gaps 778
+211 | 256x240 | 53% | 11 pics | 32.6 ms | worst 100 | disc 0/0ms | gaps 785
+213 | 256x240 | 47% | 9 pics | 33.1 ms | worst 106 | disc 0/0ms | gaps 793
+215 | 256x240 | 50% | 10 pics | 32.9 ms | worst 102 | disc 0/0ms | gaps 799
+== keys
+48.33s down 13
+48.52s up 13 after 187 ms
+53.21s down 13
+53.35s up 13 after 139 ms
+53.41s start
+53.41s down 13
+53.56s up 13 after 151 ms
+61.33s down 13
+61.46s up 13 after 131 ms
+62.84s down 13
+62.99s up 13 after 150 ms
+64.50s down 13
+64.65s up 13 after 149 ms
+64.73s start
+64.73s down 13
+64.86s up 13 after 130 ms
+66.35s down 39
+66.50s up 39 after 149 ms
+68.78s down 13
+68.93s up 13 after 151 ms
+68.99s start
+68.99s down 13
+69.12s up 13 after 128 ms
+141.40s down 13
+141.54s up 13 after 146 ms
+141.61s start
+141.61s down 13
+141.75s up 13 after 144 ms
+160.58s down 37
+161.71s up 37 after 1124 ms
+180.26s down 37
+180.95s up 37 after 692 ms
+181.19s down 37
+182.58s up 37 after 1386 ms
+183.25s down 38
+183.86s up 38 after 608 ms
+184.33s down 13
+184.54s up 13 after 207 ms
+185.46s down 37
+188.98s up 37 after 3523 ms
+189.62s down 37
+197.70s up 37 after 8077 ms
+199.88s down 39
+200.49s up 39 after 609 ms
+200.87s down 37
+202.93s up 37 after 2058 ms
+203.26s down 13
+203.87s up 13 after 608 ms
+204.09s start
+204.09s down 13
+204.28s up 13 after 190 ms
+204.48s down 39
+204.97s up 39 after 490 ms
+205.74s down 13
+206.19s up 13 after 454 ms
+206.70s down 13
+207.39s up 13 after 689 ms
+207.49s start
+207.49s down 13
+207.62s up 13 after 126 ms
+207.68s start
+207.68s down 13
+207.81s up 13 after 128 ms
+208.32s down 37
+213.11s up 37 after 4790 ms

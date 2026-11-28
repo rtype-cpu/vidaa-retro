@@ -1,0 +1,8 @@
+Package: re.vidaa-app-launcher
+Version: 1.0.0
+Architecture: mtk9655
+AppId: re.vidaa-app-launcher
+AppName: re.vidaa-app-launcher
+Maintainer: alvidaa-root
+Description: root loopback webservice: web tiles request app launches
+Installed-Size: 1330

@@ -1,0 +1,57 @@
+=== PlayStation, first game: ended after 25 s
+list: 2 games
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 720x540 -> 2880x2160 at 480,0: whole, game lines 0 to 539, 4 screen lines each, exact across
+layer put back to 1920x1080: result 0
+game from the list: /APPS/psx/games/Castlevania - Symphony of the Night.chd
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 512x240 -> 2880x2160 at 480,0: zoomed, game lines 0 to 239, 9 screen lines each
+game 60.3 frames a second, shown 59.4, skipped 8 | per frame: game+sound 16.6 ms, draw 2.1 ms, present 0.0 ms | GPU 14.8 ms (CRT) | sound gaps 0
+game 60.0 frames a second, shown 60.0, skipped 0 | per frame: game+sound 16.7 ms, draw 2.0 ms, present 0.0 ms | GPU 14.9 ms (CRT) | sound gaps 0
+showed 1194 frames in 20.0 s; skipped 8; refused 0; sound frames 884204, gaps 0; ended by the time limit
+layer put back to 1920x1080: result 0
+=== Dreamcast disc: ended after 24 s
+list: 2 games
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 720x540 -> 2880x2160 at 480,0: whole, game lines 0 to 539, 4 screen lines each, exact across
+layer put back to 1920x1080: result 0
+game from the list: /APPS/dreamcast/dreamcast/Marvel vs. Capcom 2/game.gdi
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+game 39.9 frames a second, shown 38.5, skipped 0 | per frame: game+sound 25.1 ms, draw 1.4 ms, present 0.2 ms | GPU 0.0 ms (CRT) | sound gaps 19
+showed 844 frames in 20.0 s; skipped 0; refused 0; sound frames 844222, gaps 21; ended by the time limit
+layer put back to 1920x1080: result 0
+=== Naomi arcade: ended after 24 s
+list: 2 games
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 720x540 -> 2880x2160 at 480,0: whole, game lines 0 to 539, 4 screen lines each, exact across
+layer put back to 1920x1080: result 0
+game from the list: /APPS/dreamcast/dreamcast/Marvel vs. Capcom 2/game.gdi
+4K mode: on, layer is 3840x2160 (result 0)
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+game 40.3 frames a second, shown 38.8, skipped 0 | per frame: game+sound 24.8 ms, draw 1.5 ms, present 0.1 ms | GPU 0.0 ms (CRT) | sound gaps 19
+showed 853 frames in 20.0 s; skipped 0; refused 0; sound frames 833308, gaps 21; ended by the time limit
+layer put back to 1920x1080: result 0
+--- first speed lines of the old single-game Dreamcast and Naomi logs, for comparison:
+dreamcast old: 40.0 frames a second, | gaps 19
+dreamcast old: 57.0 frames a second, | gaps 21
+dreamcast old: 58.4 frames a second, | gaps 22
+naomi old: 40.7 frames a second, | gaps 11
+naomi old: 55.1 frames a second, | gaps 14
+naomi old: 56.4 frames a second, | gaps 15
+dreamcast/Marvel vs. Capcom 2/game.gdi
+=== Naomi arcade (row 2), 40 s: ended after 46 s
+game: /APPS/dreamcast/game/game.gdi
+list: 2 games
+layer put back to 1920x1080: result 0
+game: /APPS/dreamcast/game/game.gdi
+game from the list: /APPS/dreamcast/naomi/mvsc2.zip
+game 40.6 frames a second, shown 38.3, skipped 0 | per frame: game+sound 24.6 ms, draw 1.5 ms, present 0.1 ms | GPU 0.0 ms (CRT) | sound gaps 11
+game 55.1 frames a second, shown 54.9, skipped 0 | per frame: game+sound 18.1 ms, draw 1.4 ms, present 0.2 ms | GPU 0.0 ms (CRT) | sound gaps 14
+game 56.4 frames a second, shown 56.4, skipped 0 | per frame: game+sound 17.7 ms, draw 1.5 ms, present 0.2 ms | GPU 0.0 ms (CRT) | sound gaps 15
+showed 1984 frames in 40.0 s; skipped 0; refused 0; sound frames 1640234, gaps 15; ended by the time limit
+layer put back to 1920x1080: result 0

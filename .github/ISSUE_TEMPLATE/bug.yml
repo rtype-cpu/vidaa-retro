@@ -1,0 +1,42 @@
+name: Something does not work
+description: A program, the installer or a tile misbehaves on a TV where the checks passed
+title: "<what goes wrong>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when the checks passed on your TV and something then went wrong.
+        If the checks said STOP or DIFF, or you just want to say how it went on your model, use the "TV compatibility report" form instead.
+        TROUBLESHOOTING.md covers the common cases: please look there first.
+  - type: input
+    id: model
+    attributes:
+      label: TV model and firmware version
+      placeholder: 100U7SAU, V02.09.50U.Q0311
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Which program or step
+      placeholder: the installer, NES, GZDoom, a Home tile, Controller setup ...
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: The last lines of the program's last-run.log (in its folder under /APPS), of /var/local/vidaa-app-launcher.log for a tile, or what the installer printed. Read it before pasting. Never paste your key or the launcher token.
+      render: text
+  - type: input
+    id: controller
+    attributes:
+      label: Controller used
+      placeholder: 8BitDo M30 2.4G, Xbox pad, ...

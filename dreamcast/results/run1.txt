@@ -1,0 +1,64 @@
+exit code 0
+GPU: Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd2f90000 RAM(16 MB) 0xdef90000 VRAM64(8 MB) 0xd6f90000 ARAM(2 MB) 0xf2f90000
+loading /APPS/dreamcast/game/mvc2.gdi (resolution 640x480, threaded drawing enabled, sorting per-triangle (normal))
+[BOOT] retro_load_game: /APPS/dreamcast/game/mvc2.gdi
+File extension is: .gdi
+emulator asks for GPU context type 2, version 0.0, depth 1, stencil 1, bottom-left 1
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd2f90000 RAM(16 MB) 0xdef90000 VRAM64(8 MB) 0xd6f90000 ARAM(2 MB) 0xf2f90000
+[BOOT] Game ID is [T1212N]
+[BOOT] Game ID is [T1212N]
+emulator reports 640x480 (max 853x853), 59.83 frames a second, sound 44100 Hz
+frame buffer 853x853: complete
+[RENDERER] OpenGL ES version 3.2
+[RENDERER] Vendor 'ARM' Renderer 'Mali-G57' Version 'OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19'
+[RENDERER] glBlitFramebuffer test successful
+picture saved: /APPS/dreamcast/shot-0.ppm (853x853)
+emulator sets picture 640x480 (max 853x853)
+picture saved: /APPS/dreamcast/shot-1.ppm (640x480)
+t=  5s  speed 227.4%  new pictures 108.3/s  run calls 112.3/s  (640x480)
+picture saved: /APPS/dreamcast/shot-2.ppm (640x480)
+picture saved: /APPS/dreamcast/shot-3.ppm (640x480)
+t= 10s  speed 198.5%  new pictures  86.7/s  run calls  91.1/s  (640x480)
+picture saved: /APPS/dreamcast/shot-4.ppm (640x480)
+picture saved: /APPS/dreamcast/shot-5.ppm (640x480)
+t= 15s  speed 284.8%  new pictures 170.7/s  run calls 170.7/s  (640x480)
+picture saved: /APPS/dreamcast/shot-6.ppm (640x480)
+t= 20s  speed 282.6%  new pictures 169.4/s  run calls 169.4/s  (640x480)
+picture saved: /APPS/dreamcast/shot-7.ppm (640x480)
+picture saved: /APPS/dreamcast/shot-8.ppm (640x480)
+t= 25s  speed 285.2%  new pictures 170.9/s  run calls 170.9/s  (640x480)
+picture saved: /APPS/dreamcast/shot-9.ppm (640x480)
+picture saved: /APPS/dreamcast/shot-10.ppm (640x480)
+t= 30s  speed 278.2%  new pictures 166.8/s  run calls 166.8/s  (640x480)
+picture saved: /APPS/dreamcast/shot-11.ppm (640x480)
+t= 35s  speed 283.8%  new pictures 170.1/s  run calls 170.1/s  (640x480)
+total: 40.0 s, sound for 105.7 s of game time, 6035 new pictures, 42 repeats
+requests the emulator made that this test does not answer: 65581 52 16 69 35 18 65582 28 12 57 13 23 8388610 8388612 55 1 65585
+GL error at end: 0x0
+done
+/APPS/dreamcast:
+total 39592
+-rwxr-xr-x 1 root root    15828 2026-11-28 03:39 dctest
+-rw-r--r-- 1 root root 28142004 2026-11-28 03:39 flycast_libretro.so
+drwxr-xr-x 2 root root     4096 2026-11-28 03:39 game
+-rw-r--r-- 1 root root     2369 2026-11-28 03:42 out.txt
+drwxr-xr-x 2 root root     4096 2026-11-28 03:39 save
+-rw-r--r-- 1 root root  2182842 2026-11-28 03:41 shot-0.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-1.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-10.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-11.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-2.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-3.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-4.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-5.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-6.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-7.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-8.ppm
+-rw-r--r-- 1 root root   921615 2026-11-28 03:42 shot-9.ppm
+drwxr-xr-x 3 root root     4096 2026-11-28 03:39 system
+
+/APPS/dreamcast/save:
+total 0

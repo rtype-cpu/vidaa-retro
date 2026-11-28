@@ -1,0 +1,3 @@
+exit code 0
+t=  0s  speed   inf%  new pictures   nan/s  run calls   inf/s  (0x0)
+total: 2596.5 s, sound for inf s of game time, 0 new pictures, 1 repeats

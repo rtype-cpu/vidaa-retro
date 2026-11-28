@@ -1,0 +1,18 @@
+exit code 0
+emulator reports 640x480 (max 2560x2560), 59.83 frames a second, sound 44100 Hz
+t=  5s  speed 134.0%  new pictures  45.0/s  run calls  50.1/s  (640x480)
+t= 10s  speed 124.7%  new pictures  44.3/s  run calls  47.6/s  (1920x1440)
+t= 16s  speed  94.3%  new pictures  32.7/s  run calls  34.7/s  (1920x1440)
+t= 21s  speed 106.5%  new pictures  40.4/s  run calls  42.2/s  (1920x1440)
+t= 26s  speed  75.0%  new pictures  45.0/s  run calls  45.0/s  (1920x1440)
+t= 31s  speed  74.4%  new pictures  44.6/s  run calls  44.6/s  (1920x1440)
+t= 37s  speed  74.6%  new pictures  44.7/s  run calls  44.7/s  (1920x1440)
+t= 43s  speed  78.1%  new pictures  44.4/s  run calls  44.6/s  (1920x1440)
+t= 48s  speed  90.4%  new pictures  47.4/s  run calls  48.0/s  (1920x1440)
+t= 53s  speed  59.1%  new pictures  25.8/s  run calls  26.6/s  (1920x1440)
+t= 59s  speed  46.1%  new pictures  27.6/s  run calls  27.6/s  (1920x1440)
+t= 64s  speed  45.4%  new pictures  27.2/s  run calls  27.2/s  (1920x1440)
+t= 71s  speed  39.1%  new pictures  23.5/s  run calls  23.5/s  (1920x1440)
+t= 76s  speed  45.2%  new pictures  26.9/s  run calls  26.9/s  (1920x1440)
+t= 82s  speed  43.3%  new pictures  26.0/s  run calls  26.0/s  (1920x1440)
+total: 85.0 s, sound for 58.6 s of game time, 2846 new pictures, 70 repeats

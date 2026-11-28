@@ -1,0 +1,19 @@
+Dreamcast game running at the same time
+exit code 0
+t=  5s  speed 158.0%  new pictures  41.3/s  run calls  44.5/s  (640x480)
+t= 10s  speed  86.2%  new pictures  35.3/s  run calls  39.4/s  (640x480)
+t= 15s  speed 114.5%  new pictures  41.9/s  run calls  45.1/s  (640x480)
+t= 20s  speed 108.1%  new pictures  55.7/s  run calls  56.3/s  (640x480)
+t= 25s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 30s  speed 105.5%  new pictures  56.3/s  run calls  56.9/s  (640x480)
+t= 35s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 40s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 45s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 50s  speed 111.5%  new pictures  55.3/s  run calls  56.3/s  (640x480)
+t= 55s  speed 100.8%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 60s  speed 100.6%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 66s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 71s  speed 100.7%  new pictures  60.2/s  run calls  60.2/s  (640x480)
+t= 76s  speed 105.6%  new pictures  60.0/s  run calls  60.2/s  (640x480)
+t= 81s  speed 103.3%  new pictures  56.3/s  run calls  56.9/s  (640x480)
+total: 85.0 s, sound for 89.6 s of game time, 4695 new pictures, 69 repeats

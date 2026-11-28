@@ -1,0 +1,47 @@
+exit code 1
+GPU: Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd2da0000 RAM(16 MB) 0xdeda0000 VRAM64(8 MB) 0xd6da0000 ARAM(2 MB) 0xf2da0000
+loading /APPS/dreamcast/naomi/mvsc2.zip (resolution 640x480, threaded drawing enabled, sorting per-triangle (normal))
+[BOOT] retro_load_game: /APPS/dreamcast/naomi/mvsc2.zip
+File extension is: .zip
+emulator asks for GPU context type 2, version 0.0, depth 1, stencil 1, bottom-left 1
+[VMEM] Info: nvmem is enabled
+[VMEM] BASE 0xd2da0000 RAM(32 MB) 0xdeda0000 VRAM64(16 MB) 0xd6da0000 ARAM(8 MB) 0xf2da0000
+[NAOMI] naomi: Cannot open epr-21577h.ic27
+[NAOMI] naomi: Cannot open epr-21577g.ic27
+[NAOMI] Warning: Region 1 bios not found in naomi
+[NAOMI] naomi: Cannot open epr-21576h.ic27
+[NAOMI] naomi: Cannot open epr-21576g.ic27
+[NAOMI] naomi: Cannot open epr-21578h.ic27
+[NAOMI] naomi: Cannot open epr-21578g.ic27
+[NAOMI] naomi: Cannot open epr-21577h.ic27
+[NAOMI] naomi: Cannot open epr-21577g.ic27
+[NAOMI] naomi: Cannot open epr-21579d.ic27
+[NAOMI] naomi: Cannot open epr-21576h_multi.ic27
+[BOOT] Error: cannot load BIOS naomi
+the emulator refused the game
+/APPS/dreamcast/naomitest:
+total 27496
+-rw-r--r-- 3 root root 28142004 2026-11-28 03:39 flycast_libretro.so
+-rw-r--r-- 1 root root     1157 2026-11-28 04:02 out.txt
+drwxr-xr-x 3 root root     4096 2026-11-28 04:02 save
+drwxr-xr-x 3 root root     4096 2026-11-28 04:02 system
+
+/APPS/dreamcast/naomitest/save:
+total 4
+drwxr-x--- 2 root root 4096 2026-11-28 04:02 reicast
+
+/APPS/dreamcast/naomitest/save/reicast:
+total 0
+
+/APPS/dreamcast/naomitest/system:
+total 4
+drwxr-xr-x 3 root root 4096 2026-11-28 04:02 dc
+
+/APPS/dreamcast/naomitest/system/dc:
+total 4
+drwxr-x--- 2 root root 4096 2026-11-28 04:02 data
+
+/APPS/dreamcast/naomitest/system/dc/data:
+total 0

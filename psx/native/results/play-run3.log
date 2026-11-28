@@ -1,0 +1,93 @@
+CAN_DUPE reports false
+non memcard1 config?non memcard2 config?skipped to frame 5000 in 6.7 s
+sound: using tvavs
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=19144
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: psxdfb
+commandline read: /var/local/psx-native
+commandline read: 45
+commandline read: play
+[1;33mInit wrapper sys mutex successful. Pid:19144
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 30, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+input 0 "MTK TV KEYPAD": left alone
+input 1 "MTK Smart TV IR Receiver": left alone
+input 2 "VOC_OWL_INPUT_DEV": left alone
+input 3 "ST LSM6DS3 Accelerometer Sensor": left alone
+input 4 "ST LSM6DS3 Gyroscope Sensor": left alone
+input 5 "ST LSM6DS3 Significant Motion Sensor": left alone
+input 6 "ST LSM6DS3 Step Counter Sensor": left alone
+input 7 "ST LSM6DS3 Step Detector Sensor": left alone
+input 8 "ST LSM6DS3 Tilt Sensor": left alone
+input 9 "uinput-custom-dev": left alone
+input 10 "Hisense Consumer Control": remote, taken over
+input 11 "Hisense Keypad": remote, taken over
+your turn
+[1;31m[GL_MakeCurrent][pid=19144][tid=19144]: eglDisplay is NO DISPLAY! call EGL_Init! [0m
+key 105 down
+key 105 up
+key 28 down
+key 28 up
+key 28 down
+key 28 up
+key 28 down
+key 28 up
+key 28 down
+key 28 up
+key 28 down
+key 28 up
+key 105 down
+key 105 up
+key 28 down
+59.7 frames a second | per frame: game+sound 9.4 ms, copy 1.5 ms, present 5.7 ms | sound gaps 0
+key 28 up
+auto-attack on
+key 105 down
+key 105 up
+key 105 down
+key 105 up
+key 105 down
+key 105 up
+key 105 down
+key 105 up
+key 105 down
+key 105 up
+key 28 down
+key 28 up
+auto-attack off
+key 105 down
+key 105 up
+key 105 down
+key 105 up
+key 106 down
+60.0 frames a second | per frame: game+sound 9.5 ms, copy 1.5 ms, present 5.7 ms | sound gaps 0
+key 106 up
+key 103 down
+key 103 up
+key 106 down
+key 106 up
+key 158 down
+last 273 frames: 59.9 a second | per frame: game+sound 9.4 ms, copy 1.5 ms, present 5.8 ms
+presented 1473 frames in 24.6 s; refused 0; sound frames 1082654, gaps 0; ended by the Back or Home button
+[1;33mDestroy wrapper sys mutex successful. Pid:19144
+[0mleft, exit 0

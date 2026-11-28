@@ -1,0 +1,20 @@
+=== 1080p layer, scale 1
+tv-sdl: screen: layer is 1920x1080
+tv-sdl: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+Too many errors... Give up read (null)
+tv-sdl: 47.7 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 82.5 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 88.3 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 82.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 88.2 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 81.6 frames a second; presenting takes 0.2 ms a frame
+=== 1080p layer, scale 0.6667
+tv-sdl: screen: layer is 1920x1080
+tv-sdl: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+Too many errors... Give up read (null)
+tv-sdl: 48.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 89.1 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 82.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 80.4 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 88.5 frames a second; presenting takes 0.2 ms a frame
+tv-sdl: 81.4 frames a second; presenting takes 0.2 ms a frame

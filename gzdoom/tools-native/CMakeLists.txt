@@ -1,0 +1,18 @@
+# GZDoom's helper tools (lemon, re2c, zipdir) built for this PC. A cross build of GZDoom needs them
+# and expects a file that says where they are (ImportExecutables.cmake, written here).
+cmake_minimum_required(VERSION 3.16)
+project(gzdoom_tools C CXX)
+set(GZ "${CMAKE_CURRENT_SOURCE_DIR}/../vendor/gzdoom")
+set(CMAKE_CXX_STANDARD 17)
+macro(make_release_only)
+endmacro()
+macro(use_fast_math)
+endmacro()
+set(BZIP2_INCLUDE_DIR "${GZ}/libraries/bzip2")
+set(BZIP2_LIBRARIES bz2)
+set(LZMA_INCLUDE_DIR "${GZ}/libraries/lzma/C")
+add_subdirectory("${GZ}/libraries/bzip2" bzip2)
+add_subdirectory("${GZ}/libraries/lzma" lzma)
+add_subdirectory("${GZ}/libraries/miniz" miniz)
+add_subdirectory("${GZ}/tools" tools)
+export(TARGETS lemon re2c zipdir FILE "${CMAKE_BINARY_DIR}/ImportExecutables.cmake")

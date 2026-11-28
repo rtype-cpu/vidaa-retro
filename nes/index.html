@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>NES</title>
+<style>
+  html, body { margin:0; padding:0; width:100%; height:100%; background:#000; overflow:hidden;
+               font-family: Arial, Helvetica, sans-serif; color:#8a93a6; }
+  #screen { position:absolute; top:0; image-rendering:pixelated; }
+  .side { position:absolute; top:40px; font-size:20px; line-height:1.5; white-space:pre-wrap; }
+  #help { left:16px; }
+  #stats { right:16px; font-size:17px; }
+  #msg { position:absolute; top:45%; width:100%; text-align:center; font-size:40px; color:#ffd166; }
+</style>
+</head>
+<body>
+<canvas id="screen" width="256" height="240"></canvas>
+<div class="side" id="help"></div>
+<div class="side" id="stats"></div>
+<div id="msg">Loading...</div>
+<script>
+// NES player for the TV. Emulator core: binjnes by Ben Smith (MIT licence, see vendor/LICENSE).
+// The WebGL palette renderer below is adapted from binjnes docs/simple.js.
+(function () {
+  "use strict";
+  var ROM_FILE = "smb.nes";
+  var REPORT_URL = "http://127.0.0.1:8765/nes";   // only answers while the PC link is open
+  var NES_FPS = 60.0988;
+  var AUDIO_CHUNK = 512;
+  var EVENT_NEW_FRAME = 1, EVENT_AUDIO_FULL = 2, EVENT_UNTIL = 4;
+
+  var DOUBLE_TAP_MS = 300;   // tap a direction twice to run
+  var LATCH_WINDOW_MS = 400; // a direction released this recently still counts when OK is pressed
+  var LATCH_MIN_MS = 600;    // how long a jump keeps that direction, at least
+  var LONG_OK_MS = 2000;     // hold OK this long for Start (pause)
+
+  function $(id) { return document.getElementById(id); }
+  function now() { return performance.now(); }
+
+  var errors = [], keyLog = [], info = {};
+  function fail(what) {
+    errors.push(String(what));
+    $("msg").textContent = "Problem: " + what;
+    $("msg").style.display = "block";
+    send();
+  }
+  window.onerror = function (m, src, line) { fail(m + " (line " + line + ")"); };
+
+  // ---------- screen layout: full height, NES pixel shape (8:7) ----------
+  var canvas = $("screen");
+  (function () {
+    var h = window.innerHeight, w = Math.round(h * 256 / 240 * 8 / 7);
+    w = Math.min(w, window.innerWidth);
+    canvas.style.height = h + "px";
+    canvas.style.width = w + "px";
+    canvas.style.left = Math.round((window.innerWidth - w) / 2) + "px";
+    var side = Math.max(200, (window.innerWidth - w) / 2 - 32);
+    $("help").style.width = side + "px";
+    $("stats").style.width = side + "px";
+  })();
+  $("help").textContent =
+    "TV REMOTE\n\n" +
+    "OK\nStart the game, then jump\n\n" +
+    "Arrows\nMove\n\n" +
+    "Run\nTap a direction twice and hold the second tap\n\n" +
+    "Running jump\nHold a direction, then press OK straight away\n\n" +
+    "Hold OK 2 seconds\nStart / pause\n\n" +
+    "Back\nLeave";
+
+  // ---------- input ----------
+  var NAMES = ["up", "down", "left", "right", "A", "B", "start", "select"];
+  var DIR_KEYS = { 38: "up", 40: "down", 37: "left", 39: "right" };
+  // Extra buttons, used only if the remote sends them.
+  var EXTRA_KEYS = { 403: "B", 404: "run", 405: "select", 406: "start", 415: "start", 19: "start",
+                     179: "start", 10252: "start", 88: "A", 90: "B", 83: "start", 65: "select" };
+  var held = {}, lastUp = {}, pulseUntil = {};
+  var started = false, runDir = null, runToggle = false, latch = null, longTimer = null;
+  var frameNo = 0, minHold = {};
+  var keyDownAt = {};
+
+  function pulse(name, frames) { pulseUntil[name] = frameNo + (frames || 6); }
+
+  function press(name) { held[name] = true; minHold[name] = frameNo + 2; }
+  function release(name) { held[name] = false; }
+
+  function recentDirection(t) {
+    var best = null, bestAge = LATCH_WINDOW_MS;
+    ["left", "right"].forEach(function (d) {
+      if (held[d]) { best = d; bestAge = -1; }
+      else if (bestAge >= 0 && lastUp[d] !== undefined && t - lastUp[d] < bestAge) { best = d; bestAge = t - lastUp[d]; }
+    });
+    return best;
+  }
+
+  function onDown(e) {
+    var code = e.keyCode, t = now();
+    if (audio.ctx && audio.ctx.state === "suspended") { audio.ctx.resume(); }
+    if (keyDownAt[code] !== undefined) { e.preventDefault(); return; }   // auto-repeat
+    keyDownAt[code] = t;
+    var dir = DIR_KEYS[code];
+    if (dir) {
+      if (lastUp[dir] !== undefined && t - lastUp[dir] < DOUBLE_TAP_MS && (dir === "left" || dir === "right")) {
+        runDir = dir;
+      } else if (runDir && runDir !== dir) {
+        runDir = null;
+      }
+      if (latch && latch.dir !== dir) { latch = null; }
+      press(dir);
+    } else if (code === 13) {
+      if (!started) {
+        started = true; pulse("start");
+      } else {
+        var d = recentDirection(t);
+        if (d) { latch = { dir: d, until: t + LATCH_MIN_MS, run: runDir === d }; }
+        press("A");
+      }
+      clearTimeout(longTimer);
+      longTimer = setTimeout(function () { release("A"); latch = null; pulse("start"); }, LONG_OK_MS);
+    } else if (EXTRA_KEYS[code]) {
+      if (EXTRA_KEYS[code] === "run") { runToggle = !runToggle; }
+      else { if (EXTRA_KEYS[code] === "start") { started = true; } press(EXTRA_KEYS[code]); }
+    } else {
+      note("unused key " + code + (e.key ? " " + e.key : ""));
+      return;
+    }
+    note("down " + code);
+    e.preventDefault();
+  }
+
+  function onUp(e) {
+    var code = e.keyCode, t = now();
+    var since = keyDownAt[code] === undefined ? "?" : Math.round(t - keyDownAt[code]);
+    delete keyDownAt[code];
+    var dir = DIR_KEYS[code];
+    if (dir) { release(dir); lastUp[dir] = t; }
+    else if (code === 13) { clearTimeout(longTimer); release("A"); }
+    else if (EXTRA_KEYS[code] && EXTRA_KEYS[code] !== "run") { release(EXTRA_KEYS[code]); }
+    else { return; }
+    note("up " + code + " after " + since + " ms");
+    e.preventDefault();
+  }
+  document.addEventListener("keydown", onDown, false);
+  document.addEventListener("keyup", onUp, false);
+
+  function note(s) {
+    keyLog.push((now() / 1000).toFixed(2) + "s " + s);
+    if (keyLog.length > 150) { keyLog.shift(); }
+  }
+
+  function gamepadState(out) {
+    var pads = navigator.getGamepads ? navigator.getGamepads() : [];
+    for (var i = 0; i < pads.length; i++) {
+      var p = pads[i];
+      if (!p) { continue; }
+      info.gamepad = p.id;
+      var b = function (n) { return !!(p.buttons[n] && p.buttons[n].pressed); };
+      out.up = out.up || b(12) || p.axes[1] < -0.5;
+      out.down = out.down || b(13) || p.axes[1] > 0.5;
+      out.left = out.left || b(14) || p.axes[0] < -0.5;
+      out.right = out.right || b(15) || p.axes[0] > 0.5;
+      out.A = out.A || b(0);
+      out.B = out.B || b(2) || b(1);
+      out.select = out.select || b(8);
+      out.start = out.start || b(9);
+      if (b(9)) { started = true; }
+    }
+  }
+
+  // Called immediately before every emulated frame, so the newest input is used.
+  function applyInput() {
+    var t = now(), s = {};
+    NAMES.forEach(function (n) {
+      s[n] = !!held[n] || frameNo < (minHold[n] || 0) || frameNo < (pulseUntil[n] || 0);
+    });
+    if (latch) {
+      if (t < latch.until || held.A) { s[latch.dir] = true; }
+      else { latch = null; }
+    }
+    if (runDir) {
+      var active = s[runDir];
+      if (active) { s.B = true; }
+      else if (t - (lastUp[runDir] || 0) > LATCH_WINDOW_MS) { runDir = null; }
+    }
+    if (runToggle && (s.left || s.right)) { s.B = true; }
+    gamepadState(s);
+    for (var i = 0; i < NAMES.length; i++) { M["_set_joyp_" + NAMES[i]](emu, 0, !!s[NAMES[i]]); }
+  }
+
+  // ---------- sound: a small buffer that gently speeds up or slows down to stay filled ----------
+  function RingPlayer(target) {
+    var ring = new Float32Array(32768), r = 0, w = 0, frac = 0, waiting = true, last = 0;
+    var self = this;
+    self.underruns = 0; self.drops = 0; self.target = target;
+    function fill() { return (w - r) & 32767; }
+    self.fill = fill;
+    self.push = function (chunk) {
+      for (var i = 0; i < chunk.length; i++) { ring[w] = chunk[i]; w = (w + 1) & 32767; }
+      if (fill() > self.target * 2 + 2048) { r = (w - self.target) & 32767; self.drops++; }
+    };
+    self.pull = function (out) {
+      if (waiting && fill() >= self.target) { waiting = false; }
+      var error = (fill() - self.target) / self.target;
+      var step = 1 + Math.max(-0.005, Math.min(0.005, error * 0.005));
+      for (var i = 0; i < out.length; i++) {
+        if (!waiting && fill() < 2) { waiting = true; self.underruns++; }
+        if (waiting) { last *= 0.995; out[i] = last; continue; }
+        var a = ring[r], b = ring[(r + 1) & 32767];
+        last = a + (b - a) * frac; out[i] = last;
+        frac += step;
+        while (frac >= 1) { frac -= 1; r = (r + 1) & 32767; }
+      }
+    };
+  }
+
+  var audio = { ctx: null, node: null, player: null, mode: "none", stats: { fill: 0, underruns: 0, drops: 0 } };
+  function startAudio() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { return Promise.resolve(); }
+    var ctx = audio.ctx = new AC({ latencyHint: 0 });
+    var target = Math.round((ctx.baseLatency || 0.02) * ctx.sampleRate) + 900;
+    info.audioTarget = target;
+    ctx.resume();
+    function useScript() {
+      var player = audio.player = new RingPlayer(target + 1024);
+      var node = ctx.createScriptProcessor(1024, 0, 1);
+      node.onaudioprocess = function (ev) { player.pull(ev.outputBuffer.getChannelData(0)); };
+      node.connect(ctx.destination);
+      audio.node = node; audio.mode = "ScriptProcessor";
+    }
+    if (!ctx.audioWorklet) { useScript(); return Promise.resolve(); }
+    var code = RingPlayer.toString() +
+      "\nclass P extends AudioWorkletProcessor {" +
+      " constructor(o) { super(); this.p = new RingPlayer(o.processorOptions.target); this.n = 0;" +
+      "   this.port.onmessage = (e) => this.p.push(e.data); }" +
+      " process(i, o) { this.p.pull(o[0][0]);" +
+      "   if (++this.n % 200 === 0) this.port.postMessage({fill: this.p.fill(), underruns: this.p.underruns, drops: this.p.drops});" +
+      "   return true; } }" +
+      "\nregisterProcessor('ring', P);";
+    function connect() {
+      var node = new AudioWorkletNode(ctx, "ring",
+        { numberOfInputs: 0, outputChannelCount: [1], processorOptions: { target: target } });
+      node.port.onmessage = function (e) { audio.stats = e.data; };
+      node.connect(ctx.destination);
+      audio.node = node; audio.mode = "AudioWorklet";
+    }
+    var blobUrl = URL.createObjectURL(new Blob([code], { type: "application/javascript" }));
+    return ctx.audioWorklet.addModule(blobUrl).then(connect).catch(function () {
+      return ctx.audioWorklet.addModule("data:application/javascript," + encodeURIComponent(code)).then(connect);
+    }).catch(function (e) { info.workletError = String(e); useScript(); });
+  }
+
+  var dcIn = 0, dcOut = 0;
+  function pushAudio() {
+    if (!audio.node) { return; }
+    var chunk = new Float32Array(AUDIO_CHUNK);
+    for (var i = 0; i < AUDIO_CHUNK; i++) {
+      var x = audioBuf[i];
+      dcOut = x - dcIn + 0.996 * dcOut; dcIn = x;     // remove the constant offset
+      chunk[i] = dcOut * 0.6;
+    }
+    if (audio.mode === "AudioWorklet") { audio.node.port.postMessage(chunk, [chunk.buffer]); }
+    else { audio.player.push(chunk); }
+  }
+
+  // ---------- picture ----------
+  var gl;
+  function initVideo(palette) {
+    // Add ?lowlatency to try Chrome's "desynchronized" drawing; on the test PC it showed stale frames.
+    gl = canvas.getContext("webgl2", { alpha: false, antialias: false, depth: false,
+                                       desynchronized: location.search.indexOf("lowlatency") >= 0 });
+    if (!gl) { throw new Error("WebGL 2 is not available"); }
+    info.desynchronized = !!gl.getContextAttributes().desynchronized;
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(
+      [-1, -1, 0, 240 / 256,  1, -1, 1, 240 / 256,  -1, 1, 0, 0,  1, 1, 1, 0]), gl.STATIC_DRAW);
+    gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.R16UI, 256, 256, 0, gl.RED_INTEGER, gl.UNSIGNED_SHORT, null);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    function shader(type, src) {
+      var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { throw new Error(gl.getShaderInfoLog(s)); }
+      return s;
+    }
+    var p = gl.createProgram();
+    gl.attachShader(p, shader(gl.VERTEX_SHADER,
+      "#version 300 es\nin vec2 aPos; in vec2 aTex; out vec2 vTex;" +
+      "void main(){ gl_Position=vec4(aPos,0.0,1.0); vTex=aTex; }"));
+    gl.attachShader(p, shader(gl.FRAGMENT_SHADER,
+      // Integers must be declared highp: the TV's graphics chip otherwise keeps only 16 bits,
+      // which silently drops the blue part of each colour. PC graphics chips hide this.
+      "#version 300 es\nprecision highp float; precision highp int; in vec2 vTex; out vec4 o;" +
+      "uniform highp usampler2D s; uniform highp uint pal[512];" +
+      "void main(){ highp uint c=pal[texture(s,vTex).r & 511u];" +
+      "o=vec4(float(c & 0xffu),float((c>>8)&0xffu),float((c>>16)&0xffu),255.0)/255.0; }"));
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) { throw new Error(gl.getProgramInfoLog(p)); }
+    gl.useProgram(p);
+    var a = gl.getAttribLocation(p, "aPos"), b = gl.getAttribLocation(p, "aTex");
+    gl.enableVertexAttribArray(a); gl.enableVertexAttribArray(b);
+    gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 16, 0);
+    gl.vertexAttribPointer(b, 2, gl.FLOAT, false, 16, 8);
+    gl.uniform1uiv(gl.getUniformLocation(p, "pal"), palette);
+    colours = palette;
+    info.mediumIntBits = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.MEDIUM_INT).rangeMax + 1;
+  }
+  function draw() {
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, 256, 240, gl.RED_INTEGER, gl.UNSIGNED_SHORT, videoBuf);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    if (!colourChecked && frameNo >= 200) { checkColours(); }
+  }
+
+  // Once, compare what the graphics chip drew with what the emulator asked for.
+  var colours, colourChecked = false;
+  function checkColours() {
+    colourChecked = true;
+    var wrong = [], px = new Uint8Array(4), points = [], x, y;
+    for (y = 12; y < 240; y += 24) { for (x = 12; x < 256; x += 24) { points.push([x, y]); } }
+    points.forEach(function (pt) {
+      var c = colours[videoBuf[pt[1] * 256 + pt[0]] & 511];
+      var want = [c & 255, (c >>> 8) & 255, (c >>> 16) & 255];
+      gl.readPixels(pt[0], 239 - pt[1], 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+      if (Math.abs(px[0] - want[0]) > 2 || Math.abs(px[1] - want[1]) > 2 || Math.abs(px[2] - want[2]) > 2) {
+        wrong.push("wanted " + want.join(",") + " drew " + px[0] + "," + px[1] + "," + px[2]);
+      }
+    });
+    info.colourCheck = (points.length - wrong.length) + " of " + points.length + " points correct";
+    if (wrong.length) { info.colourWrong = wrong.slice(0, 4); }
+    var sky = colours[videoBuf[40 * 256 + 8] & 511];
+    info.skyColour = [sky & 255, (sky >>> 8) & 255, (sky >>> 16) & 255].join(",");
+    send();
+  }
+
+  // ---------- emulator ----------
+  var M, emu, videoBuf, audioBuf;
+  function loadFile(name) {
+    return new Promise(function (resolve, reject) {
+      var x = new XMLHttpRequest();   // works for files stored on the TV
+      x.open("GET", name, true);
+      x.responseType = "arraybuffer";
+      x.onload = function () {
+        if (x.response && x.response.byteLength && (x.status === 200 || x.status === 0)) { resolve(x.response); }
+        else { reject(new Error("could not read " + name)); }
+      };
+      x.onerror = function () { reject(new Error("could not read " + name)); };
+      x.send();
+    });
+  }
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = src; s.onload = resolve;
+      s.onerror = function () { reject(new Error("could not load " + src)); };
+      document.body.appendChild(s);
+    });
+  }
+  function loadCore(base, factory) {
+    return loadScript("vendor/" + base + ".js").then(function () {
+      return loadFile("vendor/" + base + ".wasm");
+    }).then(function (bin) {
+      info.core = base;
+      return window[factory]({ wasmBinary: bin });
+    });
+  }
+
+  function runFrame() {
+    var until = M._emulator_get_secs(emu) + 1;
+    for (var guard = 0; guard < 100; guard++) {
+      var ev = M._emulator_run_until_secs(emu, until);
+      if (ev & EVENT_AUDIO_FULL) { pushAudio(); }
+      if (ev & (EVENT_NEW_FRAME | EVENT_UNTIL)) { break; }
+    }
+    frameNo++;
+  }
+
+  var lastTs = 0, owed = 0, manual = false;
+  var win = { t: 0, raf: 0, frames: 0, work: 0, worst: 0, gap: 0 };
+
+  // ?debug lets the PC test step the game frame by frame.
+  if (location.search.indexOf("debug") >= 0) {
+    window.nesDebug = {
+      step: function (n) {
+        manual = true;
+        for (var i = 0; i < n; i++) { applyInput(); runFrame(); }
+        draw();
+        return { frame: frameNo, picture: canvas.toDataURL() };
+      }
+    };
+  }
+
+  function loop(ts) {
+    requestAnimationFrame(loop);
+    if (manual) { return; }
+    var dt = lastTs ? (ts - lastTs) / 1000 : 1 / NES_FPS;
+    lastTs = ts;
+    if (dt > 0.25) { dt = 1 / NES_FPS; }
+    owed += dt * NES_FPS;
+    var n = Math.floor(owed + 0.5);
+    if (n > 3) { n = 3; owed = 0; } else { owed -= n; }
+    var t0 = now();
+    for (var i = 0; i < n; i++) { applyInput(); runFrame(); }
+    if (n > 0) { draw(); }
+    var work = now() - t0;
+    win.raf++; win.frames += n; win.work += work;
+    win.worst = Math.max(win.worst, work); win.gap = Math.max(win.gap, dt * 1000);
+  }
+
+  var perf = "";
+  function showStats() {
+    var t = now(), secs = (t - win.t) / 1000;
+    if (win.t && secs > 0 && win.raf) {
+      var st = audio.mode === "ScriptProcessor"
+        ? { fill: audio.player.fill(), underruns: audio.player.underruns, drops: audio.player.drops } : audio.stats;
+      var ctx = audio.ctx || {};
+      perf = [
+        "screen " + (win.raf / secs).toFixed(1) + " /s",
+        "game " + (win.frames / secs).toFixed(1) + " /s",
+        "work " + (win.frames ? win.work / win.frames : 0).toFixed(1) + " ms a frame",
+        "worst " + win.worst.toFixed(1) + " ms",
+        "longest gap " + win.gap.toFixed(0) + " ms",
+        "sound " + audio.mode,
+        "state " + (ctx.state || "-"),
+        "buffer " + (ctx.sampleRate ? (st.fill / ctx.sampleRate * 1000).toFixed(0) : "-") + " ms",
+        "device " + (((ctx.baseLatency || 0) + (ctx.outputLatency || 0)) * 1000).toFixed(0) + " ms",
+        "gaps in sound " + st.underruns + ", skips " + st.drops
+      ].join("\n");
+    }
+    var last = keyLog.length ? keyLog[keyLog.length - 1].replace(/^\S+ /, "") : "none";
+    $("stats").textContent = perf + "\n\nlast key\n" + last;
+    win = { t: t, raf: 0, frames: 0, work: 0, worst: 0, gap: 0 };
+    send();
+  }
+
+  function send() {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("POST", REPORT_URL, true);
+      x.setRequestHeader("Content-Type", "text/plain");
+      x.send("== info\n" + JSON.stringify(info) + "\n== errors\n" + errors.join("\n") +
+             "\n== latest performance\n" + perf + "\n== keys\n" + keyLog.join("\n"));
+    } catch (e) {}
+  }
+
+  Promise.resolve().then(function () {
+    return loadCore("binjnes-simd", "BinjnesSimd").catch(function (e) {
+      info.simdError = String(e);
+      return loadCore("binjnes", "Binjnes");
+    });
+  }).then(function (mod) {
+    M = mod;
+    return startAudio().then(function () { return loadFile(ROM_FILE); });
+  }).then(function (rom) {
+    var size = (rom.byteLength + 0x7fff) & ~0x7fff;
+    var ptr = M._malloc(size);
+    var mem = new Uint8Array(M.HEAP8.buffer, ptr, size);
+    mem.fill(0); mem.set(new Uint8Array(rom));
+    var rate = audio.ctx ? audio.ctx.sampleRate : 48000;
+    emu = M._emulator_new_simple(ptr, size, rate, AUDIO_CHUNK);
+    if (!emu) { throw new Error("the game file was not accepted"); }
+    M._joypad_new_simple(emu);
+    videoBuf = new Uint16Array(M.HEAP8.buffer, M._get_frame_buffer_ptr(emu), M._get_frame_buffer_size(emu) >> 1);
+    audioBuf = new Float32Array(M.HEAP8.buffer, M._get_audio_buffer_ptr(emu), AUDIO_CHUNK);
+    initVideo(new Uint32Array(M.HEAP8.buffer, M._get_palette_ptr(emu), M._get_palette_size(emu) >> 2));
+    $("msg").style.display = "none";
+    requestAnimationFrame(loop);
+    setInterval(showStats, 2000);
+  }).catch(function (e) { fail(e && e.message ? e.message : e); });
+
+  document.addEventListener("visibilitychange", function () {
+    if (!audio.ctx) { return; }
+    if (document.hidden) { audio.ctx.suspend(); } else { audio.ctx.resume(); }
+  }, false);
+})();
+</script>
+</body>
+</html>

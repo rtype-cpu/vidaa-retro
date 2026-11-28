@@ -1,0 +1,34 @@
+#!/bin/sh
+# Runs as root when the TV's package installer installs re.vidaa-app-launcher (at every boot, through
+# the boot service). Copies the daemon, the allowlist and any Launcher-* programs that were put in the
+# package into /APPS/launcher, then starts the daemon. Programs too large for the package can instead
+# be copied to /APPS/launcher/bin by hand once: they stay there across boots.
+exec > /var/local/vidaa_app_launcher_log 2>&1
+set -x
+echo "=== re.vidaa-app-launcher postinst $(date) ==="
+D=/APPS/pkgs/APPS/launcher-pkg
+T=/APPS/launcher
+mkdir -p $T/bin
+pid=$(pidof vidaa-app-launcher)
+if [ -n "$pid" ]; then kill $pid; sleep 1; fi
+cp $D/vidaa-app-launcher $T/vidaa-app-launcher.new
+chmod 755 $T/vidaa-app-launcher.new
+mv $T/vidaa-app-launcher.new $T/vidaa-app-launcher
+# The list of programs and the token belong to this TV and live in /APPS/launcher: the package's
+# list is only put there if the TV has none yet, so a restart never undoes a tile that was added.
+if [ ! -e $T/allowlist ]; then
+  cp $D/allowlist $T/allowlist.new
+  chmod 644 $T/allowlist.new
+  mv $T/allowlist.new $T/allowlist
+fi
+for f in $D/Launcher-*; do
+  [ -f "$f" ] || continue
+  b=${f##*/}
+  cp "$f" $T/bin/$b.new
+  chmod 755 $T/bin/$b.new
+  mv $T/bin/$b.new $T/bin/$b
+done
+$T/vidaa-app-launcher
+echo "rc=$?"
+echo "=== end ==="
+exit 0

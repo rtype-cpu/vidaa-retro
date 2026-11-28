@@ -1,0 +1,1639 @@
+Panic#1 Part1
+<5>[  328.504148][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  328.504152][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  328.504155][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  330.212218][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  333.284161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  333.508061][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  333.508078][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  333.508084][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  333.508088][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  333.508090][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  336.356170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  338.512128][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  338.512167][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  338.512174][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  338.512178][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  338.512181][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  339.428159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  342.500169][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  343.516095][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  343.516111][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  343.516117][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  343.516121][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  343.516123][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  345.572155][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  348.520097][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  348.520114][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  348.520119][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  348.520123][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  348.520126][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  348.644159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  351.716166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  353.524094][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  353.524110][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  353.524116][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  353.524120][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  353.524122][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  354.788157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  357.860159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  358.528069][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  358.528086][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  358.528091][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  358.528095][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  358.528098][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  360.932181][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  363.530940][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  363.530956][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  363.530961][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  363.530966][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  363.530968][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  364.004161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  367.076154][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  368.535708][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  368.535725][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  368.535730][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  368.535734][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  368.535736][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  370.148160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  373.220169][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  373.537400][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  373.537417][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  373.537422][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  373.537426][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  373.537429][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  376.292158][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  378.540127][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  378.540160][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  378.540166][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  378.540170][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  378.540173][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  379.364167][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  382.436153][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  383.544596][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  383.544613][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  383.544619][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  383.544622][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  383.544625][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  385.508168][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  388.547658][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  388.547673][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  388.547679][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  388.547684][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  388.547686][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  388.580163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  391.652162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  393.551376][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  393.551393][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  393.551398][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  393.551402][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  393.551404][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  394.724157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  397.796159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  398.555388][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  398.555404][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  398.555409][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  398.555413][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  398.555416][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  400.868162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  403.559319][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  403.559336][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  403.559342][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  403.559346][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  403.559349][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  403.940157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  407.012162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  408.564116][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  408.564132][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  408.564150][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  408.564154][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  408.564157][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  410.084161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  413.156151][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  413.567294][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  413.567310][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  413.567317][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  413.567321][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  413.567323][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  416.228151][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  418.572113][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  418.572130][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  418.572159][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  418.572164][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  418.572167][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  419.300177][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  422.376158][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  423.580237][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  423.580253][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  423.580259][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  423.580263][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  423.580265][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  425.444166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  428.516165][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  428.584055][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  428.584071][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  428.584077][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  428.584081][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  428.584084][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  431.592161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  433.587350][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  433.587367][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  433.587373][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  433.587377][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  433.587380][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  434.660158][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  437.732164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  438.592095][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  438.592112][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  438.592118][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  438.592121][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  438.592124][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  440.804162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  443.593782][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  443.593804][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  443.593808][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  443.593812][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  443.593815][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  443.876156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  446.948157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  448.595306][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  448.595323][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  448.595329][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  448.595333][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  448.595335][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  450.024162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<3>[  452.874848][ T5123] [MDrv_Queue_Init][782] Already inited.
+<6>[  452.874938][ T5123] irq_open
+<4>[  452.876112][ T5123] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  452.876117][ T5123] pstInitParams 0000000074dc60b9, _bDoInit 1
+<4>[  452.876123][ T5123] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  452.876262][ T5123] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  452.876450][ T5123] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  452.876475][ T5123] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  452.876551][ T5123] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:29
+<6>[  452.876556][ T5123] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  452.876689][ T5123] <PRINT>: MI_CEC already Inited !
+<6>[  452.881626][ T5123] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  452.881658][ T5123] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  452.881741][ T5123] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  452.881755][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  452.882579][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  452.882592][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  452.891746][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  452.891758][ T5123] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  452.891762][ T5123] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  452.891794][ T5123] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  452.891797][ T5123] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  452.891801][ T5123] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<3>[  452.899975][ T5123] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  452.900026][ T5123] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  452.900036][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  452.900043][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  452.900047][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  452.900064][ T5123] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  452.900067][ T5123] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  452.900110][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  452.900114][ T5123] [FBDEV] surface id = 1 phyaddr2Flip = 0x21cdf8000
+<6>[  452.900125][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21cdf8000,surfacehandle=80003 gSurfacecnt=7
+<6>[  452.900127][ T5123] [FBDEV] surface id = 2 phyaddr2Flip = 0x21ef13000
+<6>[  452.900166][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21ef13000,surfacehandle=80005 gSurfacecnt=8
+<6>[  452.916452][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  452.924926][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  452.925058][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  452.925070][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  452.925079][ T5123] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,3840,2160] x , y , w, h
+<6>[  452.933342][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21ef13000, buffer_count=3, cursor_enable = 1
+<6>[  452.950184][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  452.950375][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  452.950382][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<3>[  452.950407][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 1, current ratio = 2
+<3>[  452.950518][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  452.950540][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 3840, h = 2160, aisren = 1, ratio = 1, ml_en = 1
+<3>[  452.950556][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 HSP En = 0, dst = 3840, ctx_src = 3840, ctx_dst = 3840
+<3>[  452.950565][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 VSP En = 0, dst = 2160, ctx_src = 2160, ctx_dst = 2160
+<3>[  452.950578][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 3840, ctx_src = 1920, ctx_dst = 3840
+<3>[  452.950586][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 2160, ctx_src = 1080, ctx_dst = 2160
+<3>[  452.950592][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 1
+<3>[  452.950787][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  452.950901][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  452.956888][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  453.025620][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 53
+<6>[  453.025634][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 53, iova: 0x22102f000
+<6>[  453.025638][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 53, iova: 0x22102f000
+<6>[  453.070729][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 54
+<6>[  453.070744][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 54, iova: 0x222fd4000
+<6>[  453.070748][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 54, iova: 0x222fd4000
+<6>[  453.092175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  453.596565][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  453.596584][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  453.596592][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  453.596596][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  453.596600][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  456.164162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  458.599785][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  458.599813][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  458.599821][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  458.599826][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  458.599829][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  459.240164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  462.308187][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  463.058238][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  463.058256][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<3>[  463.058291][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 2, current ratio = 1
+<3>[  463.058413][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  463.058437][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 1920, h = 1080, aisren = 1, ratio = 2, ml_en = 1
+<3>[  463.058452][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 1920, ctx_src = 1920, ctx_dst = 3840
+<3>[  463.058463][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 1080, ctx_src = 1080, ctx_dst = 2160
+<3>[  463.058472][ T5123] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 2
+<3>[  463.058648][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  463.058761][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  463.065219][ T5123] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  463.065368][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  463.065374][ T5123] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  463.065378][ T5123] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  463.065403][ T5123] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  463.065406][ T5123] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  463.065411][ T5123] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  463.065440][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x222fd4000, db_id: 54
+<3>[  463.074570][ T5123] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  463.074619][ T5123] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  463.074629][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  463.074632][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  463.074639][ T5123] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  463.074655][ T5123] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  463.074658][ T5123] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  463.074702][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  463.074706][ T5123] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  463.074716][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  463.074719][ T5123] [FBDEV] surface id = 2 phyaddr2Flip = 0x21be26000
+<6>[  463.074728][ T5123] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21be26000,surfacehandle=80005 gSurfacecnt=8
+<6>[  463.092055][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  463.092259][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x22102f000, db_id: 53
+<6>[  463.099525][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  463.099637][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  463.099649][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  463.099659][ T5123] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,1920,1080] x , y , w, h
+<6>[  463.107870][ T5123] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21b581800, buffer_count=3, cursor_enable = 1
+<6>[  463.116388][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21be26000, buffer_count=3, cursor_enable = 1
+<6>[  463.116567][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  463.116574][ T5123] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  463.147354][ T5132] irq_release
+<5>[  463.603857][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  463.603873][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  463.603879][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  463.603883][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  463.603886][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<3>[  464.226318][ T8308] [MDrv_Queue_Init][782] Already inited.
+<6>[  464.226413][ T8308] irq_open
+<4>[  464.227601][ T8308] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  464.227608][ T8308] pstInitParams 00000000b9af6159, _bDoInit 1
+<4>[  464.227613][ T8308] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  464.227670][ T8308] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  464.227834][ T8308] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  464.227858][ T8308] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  464.227932][ T8308] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:30
+<6>[  464.227937][ T8308] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  464.228048][ T8308] <PRINT>: MI_CEC already Inited !
+<6>[  464.233243][ T8308] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  464.233274][ T8308] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  464.233336][ T8308] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  464.233345][ T8308] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  464.236323][ T8316] irq_release
+<6>[  465.384172][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  468.452162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  468.608098][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  468.608114][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  468.608120][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  468.608124][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  468.608126][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  471.524181][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  473.612098][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  473.612116][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  473.612122][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  473.612127][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  473.612130][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  474.596175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  477.668181][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  478.615273][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  478.615289][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  478.615295][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  478.615299][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  478.615301][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  480.740167][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  483.620132][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  483.620180][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  483.620186][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  483.620190][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  483.620193][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  483.812173][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  486.884160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  488.622071][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  488.622087][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  488.622092][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  488.622096][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  488.622099][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  489.956166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  493.028169][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  493.627246][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  493.627262][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  493.627268][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  493.627272][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  493.627279][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  496.100180][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  498.632126][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  498.632163][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  498.632170][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  498.632173][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  498.632176][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  499.172161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  502.244161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  503.636113][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  503.636128][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  503.636184][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  503.636189][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  503.636191][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  505.316166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  508.388153][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  508.644156][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  508.644172][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  508.644178][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  508.644182][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  508.644185][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  511.460159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  513.648093][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  513.648109][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  513.648115][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  513.648119][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  513.648121][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  514.532175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  517.604148][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  518.651789][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  518.651804][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  518.651809][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  518.651813][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  518.651816][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  520.676163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  523.660077][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  523.660093][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  523.660099][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  523.660103][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  523.660105][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  523.752170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  526.820161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  528.664169][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  528.664185][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  528.664191][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  528.664194][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  528.664197][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  529.892168][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  532.964164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  533.668050][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  533.668065][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  533.668071][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  533.668076][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  533.668079][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  536.036168][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  538.671853][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  538.671869][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  538.671875][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  538.671879][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  538.671881][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  539.108179][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  542.180177][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  543.676081][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  543.676097][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  543.676102][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  543.676106][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  543.676109][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  545.252177][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  548.324157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  548.679327][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  548.679343][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  548.679350][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  548.679354][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  548.679356][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  551.396152][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  553.684115][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  553.684131][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  553.684162][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  553.684166][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  553.684169][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  554.468175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  557.540166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  558.687309][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  558.687325][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  558.687330][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  558.687334][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  558.687337][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  560.612161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  563.688171][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  563.692105][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  563.692116][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  563.692122][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  563.692126][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  563.692128][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  566.756160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  568.696062][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  568.696078][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  568.696085][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  568.696089][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  568.696091][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  569.828221][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  572.900162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  573.703509][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  573.703524][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  573.703530][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  573.703534][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  573.703537][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  575.972184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  578.707694][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  578.707710][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  578.707715][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  578.707719][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  578.707722][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  579.044156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  582.116160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  583.711728][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  583.711744][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  583.711750][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  583.711754][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  583.711756][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  585.192175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  588.260186][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  588.720059][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  588.720075][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  588.720082][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  588.720086][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  588.720089][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  591.332162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  593.720469][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  593.720484][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  593.720490][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  593.720493][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  593.720496][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  594.404167][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  597.476164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  598.723635][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  598.723651][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  598.723658][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  598.723662][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  598.723664][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  600.548167][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  603.620157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  603.728145][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  603.728162][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  603.728167][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  603.728170][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  603.728173][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  606.692173][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  608.732036][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  608.732052][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  608.732058][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  608.732062][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  608.732064][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  609.764170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  612.836202][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  613.736454][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  613.736470][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  613.736476][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  613.736480][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  613.736482][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  615.908160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  618.740125][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  618.740157][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  618.740163][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  618.740167][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  618.740169][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  618.980176][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  622.052163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  623.742877][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  623.742893][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  623.742899][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  623.742903][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  623.742906][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  625.124162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  628.196157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  628.747733][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  628.747749][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  628.747755][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  628.747758][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  628.747761][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  631.268178][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  633.751801][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  633.751821][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  633.751827][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  633.751833][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  633.751836][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  634.340188][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  637.412184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  638.755736][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  638.755752][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  638.755758][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  638.755761][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  638.755764][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  640.484168][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  643.556160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  643.759222][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  643.759238][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  643.759244][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  643.759248][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  643.759250][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  646.632161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  648.764229][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  648.764246][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  648.764252][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  648.764256][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  648.764259][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  649.700158][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  652.772173][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  653.768109][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  653.768125][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  653.768131][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  653.768152][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  653.768156][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  655.848179][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  658.771676][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  658.771693][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  658.771699][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  658.771703][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  658.771705][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  658.916157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  661.988171][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  663.775254][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  663.775271][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  663.775276][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  663.775280][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  663.775283][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  665.060176][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  668.132164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  668.780416][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  668.780431][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  668.780438][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  668.780441][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  668.780444][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  671.204159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  673.783257][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  673.783274][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  673.783280][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  673.783284][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  673.783286][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  674.276161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  677.348165][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  678.791259][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  678.791274][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  678.791280][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  678.791284][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  678.791287][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  680.420164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  683.492169][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  683.795686][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  683.795702][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  683.795708][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  683.795712][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  683.795714][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  686.564162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  688.800166][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  688.800182][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  688.800187][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  688.800191][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  688.800194][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  689.636159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  692.708163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  693.804104][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  693.804123][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  693.804130][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  693.804146][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  693.804149][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  695.780156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  698.808186][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  698.808202][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  698.808208][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  698.808213][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  698.808215][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  698.852164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  701.924180][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  703.816181][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  703.816198][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  703.816204][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  703.816208][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  703.816211][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  704.996165][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  708.068166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<3>[  708.754707][T28958] [MDrv_Queue_Init][782] Already inited.
+<6>[  708.754798][T28958] irq_open
+<4>[  708.756000][T28958] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  708.756011][T28958] pstInitParams 000000000cfda0b0, _bDoInit 1
+<4>[  708.756015][T28958] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  708.756069][T28958] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  708.756489][T28958] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  708.756515][T28958] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  708.756592][T28958] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:31
+<6>[  708.756597][T28958] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  708.756734][T28958] <PRINT>: MI_CEC already Inited !
+<6>[  708.761940][T28958] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  708.761974][T28958] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  708.762048][T28958] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  708.762057][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  708.762750][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  708.762759][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  708.766904][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  708.766917][T28958] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  708.766921][T28958] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  708.766985][T28958] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  708.766988][T28958] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  708.766993][T28958] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<3>[  708.775140][T28958] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  708.775189][T28958] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  708.775196][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  708.775203][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  708.775210][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  708.775226][T28958] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  708.775229][T28958] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  708.775272][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  708.775276][T28958] [FBDEV] surface id = 1 phyaddr2Flip = 0x21cdf8000
+<6>[  708.775287][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21cdf8000,surfacehandle=80003 gSurfacecnt=7
+<6>[  708.775290][T28958] [FBDEV] surface id = 2 phyaddr2Flip = 0x21ef13000
+<6>[  708.775299][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21ef13000,surfacehandle=80005 gSurfacecnt=8
+<6>[  708.791585][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  708.800053][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  708.800241][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  708.800256][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  708.800266][T28958] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,3840,2160] x , y , w, h
+<6>[  708.808473][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<5>[  708.819748][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  708.819761][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  708.819767][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  708.819771][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  708.819773][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  708.825206][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21cdf8000, buffer_count=3, cursor_enable = 1
+<6>[  708.825376][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  708.825384][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<3>[  708.825407][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 1, current ratio = 2
+<3>[  708.825517][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  708.825541][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 3840, h = 2160, aisren = 1, ratio = 1, ml_en = 1
+<3>[  708.825557][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 HSP En = 0, dst = 3840, ctx_src = 3840, ctx_dst = 3840
+<3>[  708.825567][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 VSP En = 0, dst = 2160, ctx_src = 2160, ctx_dst = 2160
+<3>[  708.825582][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 3840, ctx_src = 1920, ctx_dst = 3840
+<3>[  708.825592][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 2160, ctx_src = 1080, ctx_dst = 2160
+<3>[  708.825599][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 1
+<3>[  708.825784][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  708.825895][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  708.831888][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  708.902445][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 55
+<6>[  708.902461][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 55, iova: 0x22102f000
+<6>[  708.902467][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 55, iova: 0x22102f000
+<6>[  708.939096][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 56
+<6>[  708.939113][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 56, iova: 0x222fd4000
+<6>[  708.939118][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 56, iova: 0x222fd4000
+<6>[  711.140184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  713.824616][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  713.824636][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  713.824643][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  713.824647][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  713.824649][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  714.212178][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  715.008227][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  715.008245][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<3>[  715.008285][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 2, current ratio = 1
+<3>[  715.008410][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  715.008435][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 1920, h = 1080, aisren = 1, ratio = 2, ml_en = 1
+<3>[  715.008453][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 1920, ctx_src = 1920, ctx_dst = 3840
+<3>[  715.008463][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 1080, ctx_src = 1080, ctx_dst = 2160
+<3>[  715.008471][T28958] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 2
+<3>[  715.008656][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  715.008769][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  715.015224][T28958] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  715.015380][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  715.015385][T28958] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  715.015388][T28958] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  715.015415][T28958] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  715.015418][T28958] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  715.015423][T28958] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  715.015458][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x222fd4000, db_id: 56
+<3>[  715.024600][T28958] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  715.024650][T28958] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  715.024660][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  715.024667][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  715.024671][T28958] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  715.024687][T28958] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  715.024690][T28958] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  715.024736][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  715.024739][T28958] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  715.024750][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  715.024753][T28958] [FBDEV] surface id = 2 phyaddr2Flip = 0x21be26000
+<6>[  715.024763][T28958] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21be26000,surfacehandle=80005 gSurfacecnt=8
+<6>[  715.042052][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  715.042229][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x22102f000, db_id: 55
+<6>[  715.049561][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  715.049672][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  715.049683][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  715.049692][T28958] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,1920,1080] x , y , w, h
+<6>[  715.057908][T28958] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21be26000, buffer_count=3, cursor_enable = 1
+<6>[  715.066399][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  715.066578][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  715.066585][T28958] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  715.097331][T28970] irq_release
+<3>[  715.117453][T30328] [MDrv_Queue_Init][782] Already inited.
+<6>[  715.117542][T30328] irq_open
+<4>[  715.118723][T30328] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  715.118729][T30328] pstInitParams 000000009760dc43, _bDoInit 1
+<4>[  715.118733][T30328] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  715.118788][T30328] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  715.118950][T30328] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  715.118976][T30328] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  715.119048][T30328] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:32
+<6>[  715.119053][T30328] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  715.119177][T30328] <PRINT>: MI_CEC already Inited !
+<6>[  715.124563][T30328] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  715.124596][T30328] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  715.124667][T30328] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  715.124676][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  715.125374][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  715.125381][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  715.133541][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  715.133554][T30328] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  715.133558][T30328] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  715.133594][T30328] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  715.133597][T30328] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  715.133602][T30328] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<3>[  715.141741][T30328] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  715.141792][T30328] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  715.141799][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  715.141803][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  715.141809][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  715.141826][T30328] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  715.141829][T30328] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  715.141874][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  715.141878][T30328] [FBDEV] surface id = 1 phyaddr2Flip = 0x21cdf8000
+<6>[  715.141889][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21cdf8000,surfacehandle=80003 gSurfacecnt=7
+<6>[  715.141892][T30328] [FBDEV] surface id = 2 phyaddr2Flip = 0x21ef13000
+<6>[  715.141901][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21ef13000,surfacehandle=80005 gSurfacecnt=8
+<6>[  715.158203][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  715.166632][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  715.166775][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  715.166788][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  715.166796][T30328] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,3840,2160] x , y , w, h
+<6>[  715.174999][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  715.191679][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21cdf8000, buffer_count=3, cursor_enable = 1
+<6>[  715.191853][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  715.191860][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<3>[  715.191884][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 1, current ratio = 2
+<3>[  715.191991][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  715.192014][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 3840, h = 2160, aisren = 1, ratio = 1, ml_en = 1
+<3>[  715.192030][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 HSP En = 0, dst = 3840, ctx_src = 3840, ctx_dst = 3840
+<3>[  715.192040][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 VSP En = 0, dst = 2160, ctx_src = 2160, ctx_dst = 2160
+<3>[  715.192053][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 3840, ctx_src = 1920, ctx_dst = 3840
+<3>[  715.192062][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 2160, ctx_src = 1080, ctx_dst = 2160
+<3>[  715.192068][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 1
+<3>[  715.192290][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  715.192409][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  715.198551][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  715.249370][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 57
+<6>[  715.249386][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 57, iova: 0x22102f000
+<6>[  715.249391][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 57, iova: 0x22102f000
+<6>[  715.283300][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 58
+<6>[  715.283312][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 58, iova: 0x222fd4000
+<6>[  715.283318][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 58, iova: 0x222fd4000
+<6>[  717.284171][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  718.827388][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  718.827420][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  718.827428][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  718.827433][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  718.827435][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  720.356170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  721.353336][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  721.353354][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<3>[  721.353398][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 2, current ratio = 1
+<3>[  721.353513][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  721.353537][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 1920, h = 1080, aisren = 1, ratio = 2, ml_en = 1
+<3>[  721.353551][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 1920, ctx_src = 1920, ctx_dst = 3840
+<3>[  721.353563][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 1080, ctx_src = 1080, ctx_dst = 2160
+<3>[  721.353570][T30328] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 2
+<3>[  721.353740][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  721.353855][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  721.356897][T30328] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  721.357039][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  721.357044][T30328] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  721.357048][T30328] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  721.357073][T30328] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  721.357076][T30328] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  721.357080][T30328] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  721.357102][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x222fd4000, db_id: 58
+<3>[  721.366243][T30328] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  721.366293][T30328] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  721.366303][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  721.366307][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  721.366313][T30328] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  721.366330][T30328] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  721.366333][T30328] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  721.366377][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  721.366380][T30328] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  721.366391][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  721.366394][T30328] [FBDEV] surface id = 2 phyaddr2Flip = 0x21be26000
+<6>[  721.366403][T30328] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21be26000,surfacehandle=80005 gSurfacecnt=8
+<6>[  721.383674][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  721.383853][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x22102f000, db_id: 57
+<6>[  721.391251][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  721.391363][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  721.391375][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  721.391384][T30328] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,1920,1080] x , y , w, h
+<6>[  721.399583][T30328] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21b581800, buffer_count=3, cursor_enable = 1
+<6>[  721.408723][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21be26000, buffer_count=3, cursor_enable = 1
+<6>[  721.408896][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  721.408903][T30328] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  721.440020][T30337] irq_release
+<3>[  721.460499][T31695] [MDrv_Queue_Init][782] Already inited.
+<6>[  721.460589][T31695] irq_open
+<4>[  721.461862][T31695] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  721.461869][T31695] pstInitParams 000000006232457d, _bDoInit 1
+<4>[  721.461874][T31695] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  721.461929][T31695] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  721.462091][T31695] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  721.462116][T31695] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  721.462214][T31695] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:33
+<6>[  721.462219][T31695] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  721.462351][T31695] <PRINT>: MI_CEC already Inited !
+<6>[  721.467337][T31695] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  721.467371][T31695] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  721.467440][T31695] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  721.467449][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  721.468121][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  721.468129][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  721.475304][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  721.475314][T31695] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  721.475318][T31695] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  721.475350][T31695] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  721.475353][T31695] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  721.475357][T31695] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<3>[  721.483513][T31695] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  721.483563][T31695] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  721.483574][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  721.483581][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  721.483584][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  721.483601][T31695] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  721.483604][T31695] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  721.483647][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  721.483651][T31695] [FBDEV] surface id = 1 phyaddr2Flip = 0x21cdf8000
+<6>[  721.483661][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21cdf8000,surfacehandle=80003 gSurfacecnt=7
+<6>[  721.483664][T31695] [FBDEV] surface id = 2 phyaddr2Flip = 0x21ef13000
+<6>[  721.483674][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21ef13000,surfacehandle=80005 gSurfacecnt=8
+<6>[  721.499963][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  721.508450][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  721.508578][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  721.508590][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  721.508599][T31695] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,3840,2160] x , y , w, h
+<6>[  721.516803][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21ef13000, buffer_count=3, cursor_enable = 1
+<6>[  721.533072][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  721.533250][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  721.533258][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<3>[  721.533283][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 1, current ratio = 2
+<3>[  721.533392][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  721.533416][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 3840, h = 2160, aisren = 1, ratio = 1, ml_en = 1
+<3>[  721.533434][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 HSP En = 0, dst = 3840, ctx_src = 3840, ctx_dst = 3840
+<3>[  721.533443][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 VSP En = 0, dst = 2160, ctx_src = 2160, ctx_dst = 2160
+<3>[  721.533458][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 3840, ctx_src = 1920, ctx_dst = 3840
+<3>[  721.533466][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 2160, ctx_src = 1080, ctx_dst = 2160
+<3>[  721.533473][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 1
+<3>[  721.533647][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  721.533757][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  721.540237][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  721.591786][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 59
+<6>[  721.591801][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 59, iova: 0x22102f000
+<6>[  721.591806][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 59, iova: 0x22102f000
+<6>[  721.625868][ T1363] [MMA_MIX_K][__mma_alloc_cb][627]: db_id: 60
+<6>[  721.625880][ T1363] [MMA_MIX_K][mma_buf_update_iova_info][303]: (update_iova) db_id: 60, iova: 0x222fd4000
+<6>[  721.625885][ T1363] [MMA_MIX_K][__mma_map_iova_cb][644]: db_id: 60, iova: 0x222fd4000
+<6>[  723.432165][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  723.836083][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  723.836109][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  723.836119][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  723.836123][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  723.836126][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  726.500183][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  727.679821][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  727.679839][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<3>[  727.679944][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 2, current ratio = 1
+<3>[  727.680062][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  727.680087][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 1920, h = 1080, aisren = 1, ratio = 2, ml_en = 1
+<3>[  727.680102][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 1920, ctx_src = 1920, ctx_dst = 3840
+<3>[  727.680112][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 1080, ctx_src = 1080, ctx_dst = 2160
+<3>[  727.680120][T31695] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 2
+<3>[  727.680330][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  727.680445][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  727.681888][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] fire ml and v diff:     1ms
+<3>[  727.690225][T31695] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<6>[  727.690399][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  727.690405][T31695] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  727.690409][T31695] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  727.690435][T31695] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  727.690438][T31695] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  727.690443][T31695] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  727.690472][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x222fd4000, db_id: 60
+<3>[  727.699618][T31695] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  727.699672][T31695] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  727.699682][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  727.699687][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  727.699693][T31695] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  727.699711][T31695] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  727.699714][T31695] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  727.699762][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  727.699766][T31695] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  727.699781][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  727.699784][T31695] [FBDEV] surface id = 2 phyaddr2Flip = 0x21be26000
+<6>[  727.699794][T31695] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21be26000,surfacehandle=80005 gSurfacecnt=8
+<6>[  727.717075][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  727.717261][ T1365] [MMA_MIX_K][mma_buf_remove][376]: pa: 0x22102f000, db_id: 59
+<6>[  727.724416][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  727.724527][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  727.724539][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_LAYER_ATTR enter
+<6>[  727.724548][T31695] [FBDEV] SET E_MI_FB_ATTR_TYPE_AFBC_CROP - layer[20000] Enable[1] Crop[0,0,1920,1080] x , y , w, h
+<6>[  727.733761][T31695] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21b581800, buffer_count=3, cursor_enable = 1
+<6>[  727.741879][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21be26000, buffer_count=3, cursor_enable = 1
+<6>[  727.742054][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  727.742061][T31695] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  727.772418][T31705] irq_release
+<5>[  728.840070][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  728.840086][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  728.840092][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  728.840096][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  728.840099][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<3>[  728.863392][ T2001] [MDrv_Queue_Init][782] Already inited.
+<6>[  728.863531][ T2001] irq_open
+<4>[  728.864733][ T2001] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  728.864739][ T2001] pstInitParams 0000000015a45042, _bDoInit 1
+<4>[  728.864744][ T2001] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  728.864799][ T2001] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  728.865566][ T2001] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  728.865594][ T2001] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  728.865671][ T2001] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:34
+<6>[  728.865676][ T2001] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  728.865794][ T2001] <PRINT>: MI_CEC already Inited !
+<6>[  728.870716][ T2001] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  728.870747][ T2001] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  728.870811][ T2001] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  728.870820][ T2001] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  728.873811][ T2017] irq_release
+<6>[  729.576174][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  732.648157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  733.847708][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  733.847724][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  733.847731][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  733.847735][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  733.847737][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  735.716157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  738.788159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  738.852113][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  738.852129][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  738.852161][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  738.852166][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  738.852168][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  741.860160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  743.855306][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  743.855322][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  743.855329][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  743.855332][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  743.855335][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  744.932184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  748.004173][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  748.860494][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  748.860510][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  748.860515][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  748.860520][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  748.860522][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  751.076171][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  753.868196][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  753.868212][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  753.868218][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  753.868222][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  753.868224][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  754.148163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  757.220170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  758.872071][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  758.872088][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  758.872094][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  758.872098][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  758.872101][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  760.292159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  763.364162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  763.876069][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  763.876086][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  763.876092][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  763.876096][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  763.876098][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  766.436153][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  768.878699][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  768.878716][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  768.878722][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  768.878726][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  768.878729][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  769.508166][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  772.580161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  773.884496][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  773.884513][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  773.884520][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  773.884523][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  773.884526][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  775.652155][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  778.724168][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  778.888073][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  778.888089][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  778.888094][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  778.888098][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  778.888101][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  781.796155][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  783.892095][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  783.892111][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  783.892117][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  783.892121][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  783.892124][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  784.868159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  787.944184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  788.896108][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  788.896124][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  788.896184][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  788.896188][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  788.896191][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  791.012163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  793.900078][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  793.900095][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  793.900101][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  793.900105][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  793.900107][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  794.084157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  797.156159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  798.904077][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  798.904094][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  798.904100][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  798.904104][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  798.904107][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  800.228153][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  803.300163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  803.908048][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  803.908065][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  803.908071][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  803.908075][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  803.908077][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  806.372160][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  808.912128][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  808.912171][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  808.912179][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  808.912183][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  808.912186][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  809.444157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  812.516159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  813.916083][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  813.916099][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  813.916105][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  813.916109][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  813.916112][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  815.588155][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  818.660156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  818.924128][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  818.924154][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  818.924161][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  818.924165][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  818.924168][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  821.732172][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  823.927776][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  823.927793][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  823.927799][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  823.927803][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  823.927805][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  824.804159][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  827.876154][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  828.932117][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  828.932170][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  828.932176][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  828.932180][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  828.932183][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  830.948156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  833.935724][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  833.935740][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  833.935746][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  833.935750][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  833.935752][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  834.024178][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  837.092180][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  838.940148][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  838.940165][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  838.940171][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  838.940175][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  838.940177][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  840.164164][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  843.236167][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  843.942949][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  843.942964][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  843.942970][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  843.942974][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  843.942977][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  846.308161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  848.948275][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  848.948291][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  848.948297][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  848.948300][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  848.948303][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  849.380162][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  852.456161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  853.952112][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  853.952129][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  853.952169][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  853.952173][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  853.952176][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  855.524161][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  858.596153][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  858.956179][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  858.956195][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  858.956201][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  858.956205][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  858.956208][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  861.668158][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  863.960066][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  863.960082][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  863.960087][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  863.960091][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  863.960094][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  864.740184][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<3>[  866.428822][T31974] [MDrv_Queue_Init][782] Already inited.
+<6>[  866.428916][T31974] irq_open
+<4>[  866.430121][T31974] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  866.430130][T31974] pstInitParams 00000000a53183d7, _bDoInit 1
+<4>[  866.430134][T31974] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  866.430190][T31974] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  866.430355][T31974] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  866.430382][T31974] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  866.430454][T31974] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:35
+<6>[  866.430458][T31974] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  866.430579][T31974] <PRINT>: MI_CEC already Inited !
+<6>[  866.436089][T31974] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  866.436125][T31974] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  866.436245][T31974] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  866.436255][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  866.436994][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  866.436999][T31974] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  866.437007][T31974] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  866.437353][T31974] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  866.437356][T31974] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:3 UseBlockMemory:0 
+<6>[  866.437360][T31974] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:8 SurfaceCount:2 UseBlockMemory:0 
+<3>[  866.441501][T31974] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  866.441546][T31974] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  866.441555][T31974] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=7
+<6>[  866.441562][T31974] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=6
+<6>[  866.441566][T31974] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80005 gSurfacecnt=5
+<6>[  866.441582][T31974] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  866.441585][T31974] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  866.441629][T31974] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  866.441632][T31974] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  866.441644][T31974] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  866.467142][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  866.467156][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  866.475292][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  866.475305][T31974] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  866.475308][T31974] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  866.475333][T31974] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  866.475336][T31974] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:8 SurfaceCount:2 UseBlockMemory:0 
+<6>[  866.475340][T31974] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:2 UseBlockMemory:0 
+<3>[  866.483479][T31974] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  866.483527][T31974] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  866.483534][T31974] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=6
+<6>[  866.483538][T31974] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=5
+<6>[  866.483555][T31974] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  866.483557][T31974] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  866.483602][T31974] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  866.483605][T31974] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  866.483616][T31974] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  866.499901][T31974] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=1, cursor_enable = 1
+<6>[  866.508363][T31974] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  866.508503][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  866.508510][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  866.516819][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  866.516834][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  866.524967][T31974] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  866.524979][T31974] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  866.524983][T31974] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  866.527695][T31983] irq_release
+<6>[  866.576826][ T1365] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  866.576844][ T1365] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  866.576852][ T1365] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  866.576863][ T1365] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SCREEN_LOCATION, x = 0 y = 0, w = 3840 h = 2160
+<6>[  866.583104][ T1365] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=3, cursor_enable = 1
+<6>[  867.812169][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  868.963671][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  868.963687][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  868.963693][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  868.963697][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  868.963699][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<3>[  870.434954][  T391] [MDrv_Queue_Init][782] Already inited.
+<6>[  870.435044][  T391] irq_open
+<4>[  870.436315][  T391] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  870.436322][  T391] pstInitParams 000000004edd5894, _bDoInit 1
+<4>[  870.436326][  T391] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  870.436382][  T391] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  870.436547][  T391] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  870.436572][  T391] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  870.436647][  T391] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:36
+<6>[  870.436651][  T391] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  870.436770][  T391] <PRINT>: MI_CEC already Inited !
+<6>[  870.441560][  T391] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  870.441591][  T391] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  870.441655][  T391] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  870.441664][  T391] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  870.444495][  T391] irq_release
+<6>[  870.884196][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<3>[  871.521694][ T1529] [MDrv_Queue_Init][782] Already inited.
+<6>[  871.521787][ T1529] irq_open
+<4>[  871.522933][ T1529] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  871.522942][ T1529] pstInitParams 00000000a564ae2f, _bDoInit 1
+<4>[  871.522946][ T1529] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  871.523000][ T1529] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  871.523164][ T1529] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  871.523188][ T1529] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  871.523259][ T1529] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:37
+<6>[  871.523263][ T1529] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  871.523375][ T1529] <PRINT>: MI_CEC already Inited !
+<6>[  871.528469][ T1529] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  871.528500][ T1529] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  871.528564][ T1529] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  871.528573][ T1529] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  871.531514][ T1558] irq_release
+<6>[  873.956170][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  873.968206][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  873.968221][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  873.968227][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  873.968231][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  873.968233][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  877.028180][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  878.968100][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  878.968116][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  878.968121][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  878.968125][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  878.968127][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  880.100171][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  883.172156][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<3>[  883.951626][ T5214] [MDrv_Queue_Init][782] Already inited.
+<6>[  883.951871][ T5214] irq_open
+<4>[  883.953227][ T5214] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  883.953241][ T5214] pstInitParams 00000000521bdd23, _bDoInit 1
+<4>[  883.953246][ T5214] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  883.953305][ T5214] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  883.953477][ T5214] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  883.953503][ T5214] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  883.953580][ T5214] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:38
+<6>[  883.953584][ T5214] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  883.953701][ T5214] <PRINT>: MI_CEC already Inited !
+<6>[  883.959633][ T5214] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  883.959670][ T5214] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  883.959765][ T5214] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  883.959775][ T5214] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  883.965036][ T5227] irq_release
+<5>[  883.971782][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  883.971799][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  883.971804][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  883.971808][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  883.971811][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<3>[  883.984950][ T5233] [MDrv_Queue_Init][782] Already inited.
+<6>[  883.985048][ T5233] irq_open
+<4>[  883.986252][ T5233] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  883.986263][ T5233] pstInitParams 00000000971f5ee7, _bDoInit 1
+<4>[  883.986268][ T5233] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  883.986325][ T5233] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  883.986490][ T5233] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  883.986517][ T5233] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  883.986629][ T5233] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:39
+<6>[  883.986634][ T5233] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  883.986753][ T5233] <PRINT>: MI_CEC already Inited !
+<6>[  883.992014][ T5233] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  883.992047][ T5233] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  883.992110][ T5233] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  883.992119][ T5233] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  884.002520][ T5236] irq_release
+<3>[  886.022743][ T5674] [MDrv_Queue_Init][782] Already inited.
+<6>[  886.022833][ T5674] irq_open
+<4>[  886.024078][ T5674] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  886.024092][ T5674] pstInitParams 00000000cfe063e5, _bDoInit 1
+<4>[  886.024097][ T5674] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  886.024197][ T5674] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  886.024385][ T5674] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  886.024411][ T5674] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  886.024486][ T5674] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:40
+<6>[  886.024491][ T5674] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  886.024607][ T5674] <PRINT>: MI_CEC already Inited !
+<6>[  886.029653][ T5674] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  886.029685][ T5674] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  886.029750][ T5674] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  886.029758][ T5674] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  886.033028][ T5682] irq_release
+<6>[  886.244157][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  888.976108][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  888.976126][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  888.976132][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  888.976156][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  888.976159][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  889.316179][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  892.392163][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  893.979849][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  893.979866][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  893.979872][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  893.979875][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  893.979878][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<6>[  895.460175][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<6>[  895.900083][ T1469] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21b581800, buffer_count=3, cursor_enable = 1
+<6>[  898.532202][  T570] [VCP]R2 PPC 0x2c43 NPC 0x0
+<5>[  898.984074][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Status : [SIG_DETECT]
+<5>[  898.984090][ T1236] [wlan][1236]nicEventAntSwDivSwitch:(NIC STATE) Current RSSI(-42)
+<5>[  898.984096][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) cur RSSI: -42, last RSSI: -42, diff: 0
+<5>[  898.984101][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) Max RSSI: -42
+<5>[  898.984104][ T1236] [wlan][1236]kalAntSwDivDynamicSwitch:(SW4 WARN) AntSwDivProbed = 0,  ucNeedSwitch = 0
+<3>[  901.369468][ T9179] [MDrv_Queue_Init][782] Already inited.
+<6>[  901.369568][ T9179] irq_open
+<4>[  901.370759][ T9179] [MI][MI_DISP_Init][20791]:wait _bDispInited 
+<4>[  901.370765][ T9179] pstInitParams 00000000b599cbd3, _bDoInit 1
+<4>[  901.370770][ T9179] [MI][MI_DISP_Init][20797]:return MI_HAS_INITED 
+<6>[  901.370832][ T9179] <MI3_INFO>MI_DEV_IOC_TUNER_INIT
+<6>[  901.371005][ T9179] <SUBHAL_VIDEO><FOUT><<<MI_VIDEO_Init[11060]Re-Inited!!
+<3>[  901.371030][ T9179] <MI3_ERR>MI_VMON_Init[5375]: Re-Inited!
+<6>[  901.371103][ T9179] <MI3_INFO>[MI_AEXTIN_Init:3315]AextinInitCnt:41
+<6>[  901.371108][ T9179] <MI3_INFO>[MI_AEXTIN_Init:3399]eErrCode:0x2
+<3>[  901.371235][ T9179] <PRINT>: MI_CEC already Inited !
+<6>[  901.376869][ T9179] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  901.376903][ T9179] [FBDEV] fb0 layerhandle = 20001, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  901.376973][ T9179] [FBDEV] open OTAModePath:/mslib/ota_demo.txt no exist !
+<6>[  901.376982][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DFB_RESERVED dfbreserved=1
+<6>[  901.377693][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  901.377698][ T9179] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  901.377704][ T9179] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  901.378040][ T9179] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  901.378043][ T9179] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:2 UseBlockMemory:0 
+<6>[  901.378048][ T9179] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:8 SurfaceCount:2 UseBlockMemory:0 
+<3>[  901.383214][ T9179] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  901.383261][ T9179] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  901.383271][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=6
+<6>[  901.383275][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=5
+<6>[  901.383292][ T9179] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  901.383295][ T9179] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  901.383340][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  901.383344][ T9179] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  901.383355][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  901.399724][ T9179] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=1, cursor_enable = 1
+<6>[  901.399867][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  901.399871][ T9179] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  901.399875][ T9179] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  901.399898][ T9179] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  901.399900][ T9179] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:8 SurfaceCount:2 UseBlockMemory:0 
+<6>[  901.399904][ T9179] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:2 UseBlockMemory:0 
+<3>[  901.408061][ T9179] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  901.408110][ T9179] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  901.408117][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=6
+<6>[  901.408121][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=5
+<6>[  901.408184][ T9179] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  901.408188][ T9179] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  901.408236][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  901.408240][ T9179] [FBDEV] surface id = 1 phyaddr2Flip = 0x21b581800
+<6>[  901.408250][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21b581800,surfacehandle=80003 gSurfacecnt=7
+<6>[  901.424540][ T9179] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=1, cursor_enable = 1
+<6>[  901.432947][ T9179] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  901.433088][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  901.433096][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<6>[  901.441402][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  901.441416][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 0
+<6>[  901.449555][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_DISP_TIMING enter
+<3>[  901.449568][ T9179] [FBDEV] mstar_FB_GetGopDst enter
+<3>[  901.449572][ T9179] [FBDEV] fb1 FBIOGET_DISP_TIMING, eGopDst = 0
+<6>[  901.449596][ T9179] [FBDEV] fb1  layerhandle:20000 AFBC status change:0 
+<6>[  901.449600][ T9179] [FBDEV] fb1  layerhandle:20000 Original LayerWidth:1920 LayerHeight:1080 colorformat:7 SurfaceCount:2 UseBlockMemory:0 
+<6>[  901.449604][ T9179] [FBDEV] fb1  layerhandle:20000 Current  LayerWidth:3840 LayerHeight:2160 colorformat:7 SurfaceCount:2 UseBlockMemory:0 
+<3>[  901.458757][ T9179] [FBDEV] MI_OSD_LayerSetCustomSize return value is 0
+<6>[  901.458805][ T9179] [FBDEV] mstar_FB_WindowDestroy windowHandle:40001 ret=0
+<6>[  901.458812][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80002 gSurfacecnt=6
+<6>[  901.458816][ T9179] [FBDEV] mstar_FB_SurfaceDestroy surfacehandle:80003 gSurfacecnt=5
+<6>[  901.458834][ T9179] [FBDEV] mstar_FB_WindowCreate ret=0,WindowHandle=40001
+<6>[  901.458837][ T9179] [FBDEV] surface id = 0 phyaddr2Flip = 0x21acdd000
+<6>[  901.458880][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21acdd000,surfacehandle=80002 gSurfacecnt=6
+<6>[  901.458884][ T9179] [FBDEV] surface id = 1 phyaddr2Flip = 0x21cdf8000
+<6>[  901.458895][ T9179] [FBDEV] mstar_FB_SurfaceCreate ret=0 physicaladdr=0x21cdf8000,surfacehandle=80003 gSurfacecnt=7
+<6>[  901.475194][ T9179] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=1, cursor_enable = 1
+<6>[  901.483495][ T9179] [FBDEV] mstar_fb_pan_display fb:1 skip show buffer size is 32 or u32ErrorType = 0 bUser_Control_Enable = 1, addr= 0x21acdd000, buffer_count=2, cursor_enable = 1
+<6>[  901.483628][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOGET_SHOW enter
+<6>[  901.483635][ T9179] [FBDEV] fb1 layerhandle = 20000, FBIOSET_SHOW show = 1
+<3>[  901.483658][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set_host = 0, CalcRatio = 1, current ratio = 2
+<3>[  901.483777][ T9179] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHal_GOP_GetAisrOutputSize] Get AISR output size w = 3840, h = 2160
+<3>[  901.483805][ T9179] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [MHAL_GOP_SetMixer4Size] Set mixer size w = 3840, h = 2160, aisren = 1, ratio = 1, ml_en = 1
+<3>[  901.483820][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 HSP En = 0, dst = 3840, ctx_src = 3840, ctx_dst = 3840
+<3>[  901.483830][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP0 VSP En = 0, dst = 2160, ctx_src = 2160, ctx_dst = 2160
+<3>[  901.483843][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 HSP En = 1, dst = 3840, ctx_src = 1920, ctx_dst = 3840
+<3>[  901.483854][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] Set GOP1 VSP En = 1, dst = 2160, ctx_src = 1080, ctx_dst = 2160
+<3>[  901.483861][ T9179] <UTPA_WARN>[Utopia][GOP DRV: GOPAISR]: [MDrv_GOP_AISR_SetCtrl] set in ctx -> enAisrHost = 0, enAisrStatus = 1, u32AisrRatio = 1
+<3>[  901.484048][ T9179] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank
+<3>[  901.484193][ T9179] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] Call MApi_XC_WriteAndFireReginVsyncBlank done
+<3>[  901.490215][ T9179] <UTPA_WARN>[Utopia][GOP HAL: GOPAISR]: [_HAL_GOP_MLoad_Fire] wait event success
+<0>[  901.492192][    C0] [MIUP][HIT][CID:0x6508 read address: 0xC57CBEE0 - 0xC57CBEFF block:24
+<0>[  901.492255][    C0] CID:0x6508_smi:0_port:5:0x8
+<0>[  901.492284][    C0] [MIUP][Debug]offset:0 value:1083
+<0>[  901.492314][    C0] [MIUP][Debug]offset:4 value:1000
+<0>[  901.492343][    C0] [MIUP][Debug]offset:8 value:0
+<0>[  901.492372][    C0] [MIUP][Debug]offset:12 value:10FF
+<0>[  901.492402][    C0] [MIUP][Debug]offset:16 value:0
+<0>[  901.492430][    C0] [MIUP][Debug]offset:20 value:FFFF
+<0>[  901.492460][    C0] [MIUP][Debug]offset:24 value:0
+<0>[  901.492488][    C0] [MIUP][Debug]offset:28 value:0
+<0>[  901.492516][    C0] [MIUP][Debug]offset:32 value:0
+<0>[  901.492544][    C0] [MIUP][Debug]offset:36 value:0
+<0>[  901.492573][    C0] [MIUP][Debug]offset:40 value:0
+<0>[  901.492601][    C0] [MIUP][Debug]offset:44 value:0
+<0>[  901.492629][    C0] [MIUP][Debug]offset:48 value:0
+<0>[  901.492657][    C0] [MIUP][Debug]offset:52 value:0
+<0>[  901.492685][    C0] [MIUP][Debug]offset:56 value:0
+<0>[  901.492714][    C0] [MIUP][Debug]offset:60 value:C
+<0>[  901.492742][    C0] [MIUP][Debug]offset:64 value:6000
+<0>[  901.492771][    C0] [MIUP][Debug]offset:68 value:0
+<0>[  901.492799][    C0] [MIUP][Debug]offset:72 value:0
+<0>[  901.492827][    C0] [MIUP][Debug]offset:76 value:4
+<0>[  901.492856][    C0] [MIUP][Debug]offset:80 value:B800
+<0>[  901.492885][    C0] [MIUP][Debug]offset:84 value:4
+<0>[  901.492913][    C0] [MIUP][Debug]offset:88 value:0
+<0>[  901.492941][    C0] [MIUP][Debug]offset:92 value:C
+<0>[  901.492970][    C0] [MIUP][Debug]offset:96 value:0
+<0>[  901.492998][    C0] [MIUP][Debug]offset:100 value:0
+<0>[  901.493026][    C0] [MIUP][Debug]offset:104 value:0
+<0>[  901.493055][    C0] [MIUP][Debug]offset:108 value:0
+<0>[  901.493083][    C0] [MIUP][Debug]offset:112 value:0
+<0>[  901.493112][    C0] [MIUP][Debug]offset:116 value:0
+<0>[  901.493141][    C0] [MIUP][Debug]offset:120 value:0
+<0>[  901.493169][    C0] [MIUP][Debug]offset:124 value:0
+<0>[  901.493198][    C0] [MIUP][Debug]offset:128 value:0
+<0>[  901.493226][    C0] [MIUP][Debug]offset:132 value:0
+<0>[  901.493255][    C0] [MIUP][Debug]offset:136 value:0
+<0>[  901.493284][    C0] [MIUP][Debug]offset:140 value:0
+<0>[  901.493312][    C0] [MIUP][Debug]offset:144 value:0
+<0>[  901.493341][    C0] [MIUP][Debug]offset:148 value:0
+<0>[  901.493369][    C0] [MIUP][Debug]offset:152 value:0
+<0>[  901.493398][    C0] [MIUP][Debug]offset:156 value:0
+<0>[  901.493426][    C0] [MIUP][Debug]offset:160 value:0
+<0>[  901.493455][    C0] [MIUP][Debug]offset:164 value:0
+<0>[  901.493483][    C0] [MIUP][Debug]offset:168 value:0
+<0>[  901.493512][    C0] [MIUP][Debug]offset:172 value:0
+<0>[  901.493541][    C0] [MIUP][Debug]offset:176 value:6010
+<0>[  901.493570][    C0] [MIUP][Debug]offset:180 value:0
+<0>[  901.493599][    C0] [MIUP][Debug]offset:184 value:75F0
+<0>[  901.493629][    C0] [MIUP][Debug]offset:188 value:0
+<0>[  901.493657][    C0] [MIUP][Debug]offset:192 value:3FFF
+<0>[  901.493687][    C0] [MIUP][Debug]offset:196 value:3FFF
+<0>[  901.493717][    C0] [MIUP][Debug]offset:200 value:0
+<0>[  901.493745][    C0] [MIUP][Debug]offset:204 value:0
+<0>[  901.493774][    C0] [MIUP][Debug]offset:208 value:0
+<0>[  901.493803][    C0] [MIUP][Debug]offset:212 value:0
+<0>[  901.493831][    C0] [MIUP][Debug]offset:216 value:0
+<0>[  901.493860][    C0] [MIUP][Debug]offset:220 value:1
+<0>[  901.493888][    C0] [MIUP][Debug]offset:224 value:0
+<0>[  901.493917][    C0] [MIUP][Debug]offset:228 value:0
+<0>[  901.493945][    C0] [MIUP][Debug]offset:232 value:1
+<0>[  901.493974][    C0] [MIUP][Debug]offset:236 value:0
+<0>[  901.494003][    C0] [MIUP][Debug]offset:240 value:0
+<0>[  901.494031][    C0] [MIUP][Debug]offset:244 value:0
+<0>[  901.494060][    C0] [MIUP][Debug]offset:248 value:0
+<0>[  901.494088][    C0] [MIUP][Debug]offset:252 value:0
+<0>[  901.494117][    C0] [MIUP][Debug]offset:256 value:0
+<0>[  901.494146][    C0] [MIUP][Debug]offset:260 value:E000
+<0>[  901.494176][    C0] [MIUP][Debug]offset:264 value:A200
+<0>[  901.494205][    C0] [MIUP][Debug]offset:268 value:A440
+<0>[  901.494236][    C0] [MIUP][Debug]offset:272 value:8080
+<0>[  901.494266][    C0] [MIUP][Debug]offset:276 value:8208
+<0>[  901.494296][    C0] [MIUP][Debug]offset:280 value:8210
+<0>[  901.494326][    C0] [MIUP][Debug]offset:284 value:8220
+<0>[  901.494356][    C0] [MIUP][Debug]offset:288 value:8230
+<0>[  901.494386][    C0] [MIUP][Debug]offset:292 value:8240
+<0>[  901.494416][    C0] [MIUP][Debug]offset:296 value:8250
+<0>[  901.494446][    C0] [MIUP][Debug]offset:300 value:8278
+<0>[  901.494475][    C0] [MIUP][Debug]offset:304 value:8280
+<0>[  901.494506][    C0] [MIUP][Debug]offset:308 value:A480
+<0>[  901.494536][    C0] [MIUP][Debug]offset:312 value:0
+<0>[  901.494565][    C0] [MIUP][Debug]offset:316 value:0
+<0>[  901.494594][    C0] [MIUP][Debug]offset:320 value:0
+<0>[  901.494622][    C0] [MIUP][Debug]offset:324 value:0
+<0>[  901.494651][    C0] [MIUP][Debug]offset:328 value:0
+<0>[  901.494680][    C0] [MIUP][Debug]offset:332 value:0
+<0>[  901.494708][    C0] [MIUP][Debug]offset:336 value:0
+<0>[  901.494737][    C0] [MIUP][Debug]offset:340 value:0
+<0>[  901.494766][    C0] [MIUP][Debug]offset:344 value:0
+<0>[  901.494794][    C0] [MIUP][Debug]offset:348 value:0
+<0>[  901.494823][    C0] [MIUP][Debug]offset:352 value:0
+<0>[  901.494851][    C0] [MIUP][Debug]offset:356 value:0
+<0>[  901.494880][    C0] [MIUP][Debug]offset:360 value:0
+<0>[  901.494909][    C0] [MIUP][Debug]offset:364 value:0
+<0>[  901.494937][    C0] [MIUP][Debug]offset:368 value:0
+<0>[  901.494966][    C0] [MIUP][Debug]offset:372 value:0
+<0>[  901.494995][    C0] [MIUP][Debug]offset:376 value:0
+<0>[  901.495023][    C0] [MIUP][Debug]offset:380 value:0
+<0>[  901.495052][    C0] [MIUP][Debug]offset:384 value:C000
+<0>[  901.495082][    C0] [MIUP][Debug]offset:388 value:E000
+<0>[  901.495112][    C0] [MIUP][Debug]offset:392 value:FF80
+<0>[  901.495142][    C0] [MIUP][Debug]offset:396 value:FFC0
+<0>[  901.495172][    C0] [MIUP][Debug]offset:400 value:FF80
+<0>[  901.495203][    C0] [MIUP][Debug]offset:404 value:FFF8
+<0>[  901.495232][    C0] [MIUP][Debug]offset:408 value:FFF0
+<0>[  901.495262][    C0] [MIUP][Debug]offset:412 value:FFF0
+<0>[  901.495292][    C0] [MIUP][Debug]offset:416 value:FFF8
+<0>[  901.495323][    C0] [MIUP][Debug]offset:420 value:FFF0
+<0>[  901.495353][    C0] [MIUP][Debug]offset:424 value:FFF8
+<0>[  901.495383][    C0] [MIUP][Debug]offset:428 value:FFF8
+<0>[  901.495413][    C0] [MIUP][Debug]offset:432 value:FFF0
+<0>[  901.495443][    C0] [MIUP][Debug]offset:436 value:FFC0
+<0>[  901.495473][    C0] [MIUP][Debug]offset:440 value:0
+<0>[  901.495502][    C0] [MIUP][Debug]offset:444 value:0
+<0>[  901.495530][    C0] [MIUP][Debug]offset:448 value:FFFF
+<0>[  901.495561][    C0] [MIUP][Debug]offset:452 value:FFFF
+<0>[  901.495591][    C0] [MIUP][Debug]offset:456 value:FFFF
+<0>[  901.495621][    C0] [MIUP][Debug]offset:460 value:FFFF
+<0>[  901.495650][    C0] [MIUP][Debug]offset:464 value:FFFF
+<0>[  901.495681][    C0] [MIUP][Debug]offset:468 value:FFFF
+<0>[  901.495710][    C0] [MIUP][Debug]offset:472 value:FFFF
+<0>[  901.495740][    C0] [MIUP][Debug]offset:476 value:FFFF
+<0>[  901.495770][    C0] [MIUP][Debug]offset:480 value:FFFF
+<0>[  901.495800][    C0] [MIUP][Debug]offset:484 value:FFFF
+<0>[  901.495830][    C0] [MIUP][Debug]offset:488 value:FFFF
+<0>[  901.495860][    C0] [MIUP][Debug]offset:492 value:FFFF
+<0>[  901.495890][    C0] [MIUP][Debug]offset:496 value:FFFF
+<0>[  901.495920][    C0] [MIUP][Debug]offset:500 value:FFFF
+<0>[  901.495949][    C0] [MIUP][Debug]offset:504 value:FFFF
+<0>[  901.495980][    C0] [MIUP][Debug]offset:508 value:FFFF
+<0>[  901.496012][    C0] Kernel panic - not syncing: MIUP hit panic[CID:0x6508_0 read address: 0xC57CBEE0 - 0xC57CBEFF block:24
+<4>[  901.496073][    C0] CPU: 0 PID: 72 Comm: flash_env_servi Tainted: P        W  O      5.15.180-g706d921a0f3b-dirty #1
+<4>[  901.496133][    C0] Hardware name: MediaTek MT5896 (DT)
+<4>[  901.496166][    C0] Call trace:
+<4>[  901.496187][    C0]  dump_backtrace+0xfc/0x11c
+<4>[  901.496228][    C0]  show_stack+0x20/0x38
+<4>[  901.496256][    C0]  dump_stack_lvl+0x60/0x78
+<4>[  901.496287][    C0]  dump_stack+0x18/0x38
+<4>[  901.496313][    C0]  panic+0x158/0x38c
+<4>[  901.496337][    C0]  mtk_miup_irq+0x2c0/0x518
+<4>[  901.496368][    C0]  __handle_irq_event_percpu+0xc8/0x280
+<4>[  901.496405][    C0]  handle_irq_event+0x68/0xf0
+<4>[  901.496434][    C0]  handle_fasteoi_irq+0x114/0x210
+<4>[  901.496465][    C0]  handle_domain_irq+0x78/0xe4
+<4>[  901.496495][    C0]  gic_handle_irq+0x58/0x114
+<4>[  901.496523][    C0]  call_on_irq_stack+0x38/0x54
+<4>[  901.496552][    C0]  do_interrupt_handler+0x44/0x58
+<4>[  901.496583][    C0]  el1_interrupt+0x30/0x58
+<4>[  901.496611][    C0]  el1h_64_irq_handler+0x18/0x24
+<4>[  901.496641][    C0]  el1h_64_irq+0x78/0x7c
+<4>[  901.496668][    C0]  __schedule+0x80/0x944
+<4>[  901.496697][    C0]  schedule+0xb0/0x118
+<4>[  901.496723][    C0]  schedule_timeout+0xac/0x198
+<4>[  901.496753][    C0]  msleep+0x34/0x48
+<4>[  901.496778][    C0]  flash_env_service_fn+0x3f4/0x514
+<4>[  901.496810][    C0]  kthread+0x158/0x21c
+<4>[  901.496838][    C0]  ret_from_fork+0x10/0x20
+<2>[  901.496867][    C0] SMP: stopping secondary CPUs
+<6>[  901.496900][    C0] IOMMU:          buf_tag       addr      size   pid  tgid  mpid             comm secure 2XIOVA v_cnt           vmap_ptr f_cnt is_inner
+<6>[  901.496980][    C0] IOMMU:       disp_fbdev  21acdd000   6351000  1363  1269     0          app_man      0      0     1           21f31c90     2        0
+<6>[  901.497060][    C0] IOMMU:       disp_fbdev  216aa6000   4236000  1363  1269     0          app_man      0      0     1           e3d3efd2     2        0
+<6>[  901.497137][    C0] IOMMU:         mdla_buf  203f94000    100000   558   558     0     apusys_mdla0      0      0     1           bd210bb6     1        0
+<6>[  901.497213][    C0] IOMMU:         mdla_buf  203f92000      2000  4290  4290     0       aiaq_audio      0      0     1           34a2ef9d     1        0
+<6>[  901.497288][    C0] IOMMU:         mdla_buf  203f7a000     18000  4290  4290     0       aiaq_audio      0      0     1           11ac44ee     1        0
+<6>[  901.497363][    C0] IOMMU:         mdla_buf  203f79000      1000  4290  4290     0       aiaq_audio      0      0     1           be8460f8     1        0
+<6>[  901.497438][    C0] IOMMU:         mdla_buf  203f69000     10000  4290  4290     0       aiaq_audio      0      0     1           c133bac4     1        0
+<6>[  901.497513][    C0] IOMMU:         mdla_buf  203f67000      2000  4290  4290     0       aiaq_audio      0      0     1           ec8a69c3     1        0
+<6>[  901.497588][    C0] IOMMU:         mdla_buf  203f07000     60000  4290  4290     0       aiaq_audio      0      0     1           775c2767     1        0
+<6>[  901.497662][    C0] IOMMU:         mdla_buf  203d87000    180000  4290  4290     0       aiaq_audio      0      0     1           92a3a74c     1        0
+<6>[  901.497737][    C0] IOMMU:         mdla_buf  203d81000      6000  4060  4060     0       aivs_audio      0      0     1           73895c74     1        0
+<6>[  901.497813][    C0] IOMMU:         mdla_buf  203d7e000      3000  4060  4060     0       aivs_audio      0      0     1           7bf6a76e     1        0
+<6>[  901.497888][    C0] IOMMU:         mdla_buf  203d7d000      1000  4060  4060     0       aivs_audio      0      0     1           a8379b89     1        0
+<6>[  901.497963][    C0] IOMMU:         mdla_buf  203d7c000      1000  4060  4060     0       aivs_audio      0      0     1           57226517     1        0
+<6>[  901.498037][    C0] IOMMU:         mdla_buf  203d7b000      1000  4060  4060     0       aivs_audio      0      0     1           4384fa57     1        0
+<6>[  901.498112][    C0] IOMMU:         mdla_buf  203d7a000      1000  4060  4060     0       aivs_audio      0      0     1           5fb4da76     1        0
+<6>[  901.498187][    C0] IOMMU:         mdla_buf  203d79000      1000  4060  4060     0       aivs_audio      0      0     1           c967e177     1        0
+<6>[  901.498261][    C0] IOMMU:         mdla_buf  203d74000      5000  4060  4060     0       aivs_audio      0      0     1           4483ef6a     1        0
+<6>[  901.498335][    C0] IOMMU:         mdla_buf  203d73000      1000  4060  4060     0       aivs_audio      0      0     1           78b4a924     1        0
+<6>[  901.498410][    C0] IOMMU:         mdla_buf  202fb1000    dc2000  4060  4060     0       aivs_audio      0      0     1           67356877     1        0
+<6>[  901.498485][    C0] IOMMU:         mdla_buf  202fab000      6000  4060  4060     0       aivs_audio      0      0     1            d9d117e     1        0
+<6>[  901.498560][    C0] IOMMU:    disp_directfb  2162bc000    7e9000  1363  1269  1363          app_man      0      0     0                  0     3        0
+<6>[  901.498635][    C0] IOMMU:    disp_directfb  215ad2000    7e9000  1363  1269  1680          app_man      0      0     0                  0     2        0
+<6>[  901.498711][    C0] IOMMU:    disp_directfb  2152e8000    7e9000  1363  1269  1363          app_man      0      0     0                  0     3        0
+<6>[  901.498785][    C0] IOMMU:    disp_directfb  212b78000    7e9000  1363  1269  1363          app_man      0      0     0                  0     2        0
+<6>[  901.498860][    C0] IOMMU:         mdla_buf  202e92000    119000  1414   426     0  posix_thread.ip      0      0     1           c7824c6c     1        0
+<6>[  901.498935][    C0] IOMMU:         mdla_buf  202d7b000    117000  1414   426     0  posix_thread.ip      0      0     1           9bd5251d     1        0
+<6>[  901.499010][    C0] IOMMU:         mdla_buf  202a5b000    320000  1414   426     0  posix_thread.ip      0      0     1           7ac8ab24     1        0
+<6>[  901.499085][    C0] IOMMU:         mdla_buf  2028db000    180000  1414   426     0  posix_thread.ip      0      0     1           14770d1b     1        0
+<6>[  901.499160][    C0] IOMMU:         mdla_buf  2025be000    31d000  1414   426     0  posix_thread.ip      0      0     1           c5b727b7     1        0
+<6>[  901.499234][    C0] IOMMU:         mdla_buf  20249a000    124000  1414   426     0  posix_thread.ip      0      0     1           3a05d0a7     1        0
+<6>[  901.499309][    C0] IOMMU:         mdla_buf  202491000      9000  1414   426     0  posix_thread.ip      0      0     1           528d0f59     1        0
+<6>[  901.499384][    C0] IOMMU:         mdla_buf  20247c000     15000  1414   426     0  posix_thread.ip      0      0     1           c44d77c0     1        0
+<6>[  901.499459][    C0] IOMMU:         mdla_buf  20246c000     10000  1414   426     0  posix_thread.ip      0      0     1           6355be76     1        0
+<6>[  901.499534][    C0] IOMMU:         mdla_buf  20245c000     10000  1414   426     0  posix_thread.ip      0      0     1           4f64c75a     1        0
+<6>[  901.499608][    C0] IOMMU:         mdla_buf  20233a000    122000  1414   426     0  posix_thread.ip      0      0     1           ba9dcddb     1        0
+<6>[  901.499683][    C0] IOMMU:         mdla_buf  20220a000    130000  1414   426     0  posix_thread.ip      0      0     1           eff40d27     1        0
+<6>[  901.499757][    C0] IOMMU:         mdla_buf  2020dc000    12e000  1414   426     0  posix_thread.ip      0      0     1           ec094a9d     1        0
+<6>[  901.499832][    C0] IOMMU:         mdla_buf  20206e000     6e000  1414   426     0  posix_thread.ip      0      0     1           a588f52c     1        0
+<6>[  901.499907][    C0] IOMMU:         mdla_buf  202001000     6d000  1414   426     0  posix_thread.ip      0      0     1           dce79e48     1        0
+<6>[  901.499982][    C0] IOMMU:          vdec_fb  211187000      1000   582   582     0           insmod      0      0     1           b9865064     1        0
+<6>[  901.500057][    C0] IOMMU:          vdec_fb  211185000      1000   582   582     0           insmod      0      0     1           d76f589c     1        0
+<6>[  901.500131][    C0] IOMMU:          vdec_fb  21110c000     78000   582   582     0           insmod      0      0     1           952c50d4     1        0
+<6>[  901.500206][    C0] IOMMU:         mdla_buf  202000000      1000   544   544     0           insmod      0      0     1           b5ea5a76     1        0
+<6>[  901.500280][    C0] IOMMU: 0xe639000
+<2>[  901.500304][    C0] [1;41mReceive MIU hit CID 0x6508[m
+<0>[  901.500338][    C0] Kernel Offset: disabled
+<0>[  901.500364][    C0] CPU features: 0x00000000,00204011,00001086
+<0>[  901.500400][    C0] Memory Limit: none
+<2>[  901.500424][    C0] System Panic (boot_reason=0xEE), occur 1/1 times.
+<2>[  901.500462][    C0] [1;41mmdla_panic_event_handler-86[m
+<2>[  901.500494][    C0] [MDLA][MIUP][CID:0x6508 read address: 0xC57CBEE0 - 0xC57CBEFF block:24
+<2>[  901.500544][    C0] jpd_cid = 0x0

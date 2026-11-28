@@ -1,0 +1,351 @@
+filter: CRT
+games: 1131 in /APPS/nes/nes.zip
+==========================================
+DFB library build @ 2026-03-11 11:36
+ID:[706d921a0f3]
+PID=5730
+
+===========================================
+DFB Note: mst_new_ir_first_repeat_time be set to 250 ms
+DFB Note: mst_new_ir_repeat_time be set to 156 ms
+DFB Note: mst_usbir_repeat_time be set to 156 ms
+commandline read: Launcher-nes
+commandline read: /APPS/nes
+commandline read: 864000
+commandline read: play
+[1;33mInit wrapper sys mutex successful. Pid:5730
+[0m[1;33mMI_SYS_Init() without Parameter
+[0m[utopia info] open: /vendor/etc/utopia.conf
+[1;33m_MI_WRAPPER_SYS_InitHW() not support user space mmap pool 
+[0mmdrv_gpio_init not support in so
+[1;33mInvalid parameter!
+[0m[1;33mpstInitParams is NULL.
+[0m[1;33mCan't link libmi_mw.so[0m_s32MikAextinFd: 39, aextin init result : 2  
+Open MI_OSD kernel module successful
+>> enter mi_ipc_Init
+[DFB] _check_GLES2, 172, load /basic/lib/directfb/directfb-1.4-0/gfxdrivers/libdirectfb_mstar_gles2.so !
+[31mmstar_init_driver 2977[ OSD Init Para ( CansMode, AutoFlip, WaitSync, WaitIdle) = (1, 0, 0, 0) ][m
+[DFB] dfb_fbdev_open, open fbdev 0
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb0
+[DFB] dfb_fbdev_open, open fbdev 1
+[DFB] dfb_fbdev_open, open fbdev : /dev/fb1
+[DFB] IDirectFBDisplayLayer_SetConfiguration: layer 1, width=3840, height=2160, buffermode=-1 (pid=5730)
+[DFB] _mstarSetLayerlevel, start layer setting!
+[DFB] _mstarSetLayerlevel, finish layer setting!
+4K mode: on, layer is 3840x2160 (result 0)
+input 0 "MTK TV KEYPAD": left alone
+input 1 "MTK Smart TV IR Receiver": left alone
+input 2 "6B controller": gamepad, taken over
+input 3 "VOC_OWL_INPUT_DEV": left alone
+input 4 "ST LSM6DS3 Accelerometer Sensor": left alone
+input 5 "ST LSM6DS3 Gyroscope Sensor": left alone
+input 6 "ST LSM6DS3 Significant Motion Sensor": left alone
+input 7 "ST LSM6DS3 Step Counter Sensor": left alone
+input 8 "ST LSM6DS3 Step Detector Sensor": left alone
+input 9 "ST LSM6DS3 Tilt Sensor": left alone
+input 10 "uinput-custom-dev": left alone
+your turn
+GPU: drawing with Mali-G57, OpenGL ES 3.2 v1.r43p0-01eac0.df3ee78281d71a3011ea4bab6fc05a19
+picture 720x540 -> 2880x2160 at 480,0: whole, game lines 0 to 539, 4 screen lines each, exact across
+key 289 down
+playing US/Super Mario Bros. 3 (USA) (Rev 1).nes (393232 bytes), 60.10 frames a second, sound 48000 Hz
+sound: using tvavs
+key 289 up
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 297 down
+key 297 up
+key 297 down
+key 297 up
+key 289 down
+key 289 up
+game 60.5 frames a second, shown 61.2, skipped 2 | per frame: game+sound 16.5 ms, draw 3.4 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.0 ms a frame, slowest 9.5 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.6 samples a game frame
+key 296 down
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 289 down
+key 289 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.0 ms, present 0.0 ms | GPU 7.0 ms (no filter) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 6.5 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 296 down
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.2 ms, present 0.0 ms | GPU 7.0 ms (no filter) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.0 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 289 up
+key 289 down
+key 289 up
+key 296 down
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.3 ms, present 0.0 ms | GPU 7.0 ms (no filter) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 5.9 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.7 ms, present 0.0 ms | GPU 6.9 ms (no filter) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.7 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.7 ms, present 0.0 ms | GPU 6.9 ms (no filter) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 5.5 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.7 ms, present 0.0 ms | GPU 6.9 ms (no filter) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.1 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.7 ms, present 0.0 ms | GPU 6.9 ms (no filter) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 5.0 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 296 down
+key 288 down
+filter: scanlines
+key 288 up
+key 296 up
+key 296 down
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.4 ms, present 0.0 ms | GPU 14.7 ms (CRT) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.1 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 290 down
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.2 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 5.2 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 290 up
+key 290 down
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 290 up
+key 289 down
+key 293 down
+key 293 up
+key 289 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.3 ms, present 0.0 ms | GPU 14.7 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 4.5 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.1 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 4.4 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.1 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.3 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.1 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 4.9 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.1 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 4.4 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.2 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.2 ms a frame, slowest 4.0 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 3.1 ms, present 0.0 ms | GPU 14.6 ms (CRT) | sound gaps 0
+   the game's own work: 3.3 ms a frame, slowest 4.1 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 296 down
+key 288 down
+filter: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 291 down
+cable look: composite
+picture 602x240 -> 3010x2160 at 415,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 291 up
+key 291 down
+cable look: S-Video
+key 291 up
+key 296 up
+key 296 down
+key 291 down
+cable look: RGB
+key 291 up
+key 291 down
+cable look: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 291 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.2 ms, present 0.0 ms | GPU 7.0 ms (no filter) | sound gaps 0
+   the game's own work: 3.9 ms a frame, slowest 6.0 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 291 down
+cable look: composite
+picture 602x240 -> 3010x2160 at 415,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 291 up
+key 296 up
+key 289 down
+key 289 up
+key 289 down
+key 289 up
+key 296 down
+key 291 down
+cable look: S-Video
+key 291 up
+key 296 up
+key 289 down
+key 289 up
+key 296 down
+key 291 down
+cable look: RGB
+key 291 up
+key 296 up
+key 289 down
+key 289 up
+key 296 down
+key 291 down
+cable look: off
+picture 256x240 -> 2816x2160 at 512,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 291 up
+key 296 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.9 ms, present 0.0 ms | GPU 7.0 ms (no filter) | sound gaps 0
+   the game's own work: 4.5 ms a frame, slowest 6.8 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+key 296 down
+key 291 down
+cable look: composite
+picture 602x240 -> 3010x2160 at 415,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 291 up
+key 288 down
+filter: scanlines
+key 288 up
+key 288 down
+filter: CRT
+picture 602x240 -> 2880x2160 at 480,0: zoomed, game lines 0 to 239, 9 screen lines each
+key 288 up
+key 291 down
+cable look: S-Video
+key 291 up
+key 296 up
+key 296 down
+key 288 down
+filter: off
+picture 602x240 -> 3010x2160 at 415,0: zoomed, game lines 0 to 239, 9 screen lines each, exact across
+key 288 up
+key 296 up
+key 296 down
+key 291 down
+cable look: RGB
+key 291 up
+key 296 up
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 2.5 ms, present 0.0 ms | GPU 7.1 ms (no filter) | sound gaps 0
+   the game's own work: 4.6 ms a frame, slowest 17.5 ms, 1 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.9 ms, present 0.0 ms | GPU 7.1 ms (no filter) | sound gaps 0
+   the game's own work: 4.7 ms a frame, slowest 5.6 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.9 ms, present 0.0 ms | GPU 7.2 ms (no filter) | sound gaps 0
+   the game's own work: 4.7 ms a frame, slowest 6.6 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+game 60.1 frames a second, shown 60.1, skipped 0 | per frame: game+sound 16.6 ms, draw 1.9 ms, present 0.0 ms | GPU 7.3 ms (no filter) | sound gaps 0
+   the game's own work: 4.6 ms a frame, slowest 6.9 ms, 0 of 600 frames over 16.7 ms; held back by the speed limit: 0
+   sound handed over: 798.7 samples a game frame
+===
+scanlines=0
+gpu=1
+uhd=1
+ntsc=3
