@@ -53,13 +53,25 @@ shared; © the contributors to the Freedoom project, BSD licence. No game is inc
 2. **Get it onto a PC with Python 3.** The installer zip on the latest release is the smallest
    download and has everything needed to install; unpack it. Or take the whole repository (Code,
    Download ZIP, or clone it).
-3. **Run the installer.** On Windows, double-click `install.bat`. Anywhere:
+3. **Install it**, one of two ways:
+
+   **Option 1: run the installer yourself.** On Windows, double-click `install.bat`. Anywhere:
    ```sh
    python installer/install.py
    ```
    It asks for the TV's address and your SSH key, checks whether the TV can run the programs, and then
    asks what you want: which systems, whether to copy your games, whether to add Home-screen tiles.
    It changes nothing before asking, and `--uninstall` takes it all off again.
+
+   **Option 2: have an AI assistant do it with you.** If you use an AI coding assistant that can run
+   commands on your PC (Claude Code and the like), open it in the unpacked folder and tell it:
+   ```text
+   Read installer/AI-INSTALL.md and follow it to install vidaa-retro on my TV.
+   ```
+   [installer/AI-INSTALL.md](installer/AI-INSTALL.md) is the prompt: it tells the assistant what to ask
+   you, which steps to take and what it must never do. It uses the same installer, asks before every
+   change, and is the better route if your TV differs from the test TV. More:
+   [installing with an AI assistant](installer/README.md#installing-with-an-ai-assistant).
 4. **Play.** Start a system from its Home tile: on the controller, A chooses and B goes back. In a
    game, Select + Start leaves.
 
