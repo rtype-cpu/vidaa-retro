@@ -68,7 +68,8 @@ It asks before every step that changes anything on the TV.
    script says which it found and asks whether to go on.
 3. **Offers the on-screen benchmark**, before you choose anything.
 4. **Lets you choose what to install.** Every emulator, both Doom versions and the controller setup
-   program are ticked to begin with; type a number to untick one. It shows the sizes and the space free on the TV.
+   program are ticked to begin with; type a number to untick one. It shows the sizes and the space free
+   on the TV.
 5. **Copies the programs.** Each file is checked after copying and only then takes its place. A file
    that was already there is kept beside it as `<name>.before-install-<date>`. Files that are already
    identical are left alone, so running it again is harmless.
@@ -88,7 +89,7 @@ On a TV that already has Home tiles for these programs, each tile starts its own
 | `--check-only` | Steps 1 and 2 only. Nothing is installed apart from the two check tools in `/APPS/vidaa-retro` |
 | `--benchmark` | Run the on-screen benchmark without asking. With `--check-only`: checks, benchmark, stop |
 | `--systems nes,snes,psx,doom,gzdoom,dreamcast,padsetup` | Install just these, without the list |
-| `--yes` | Do not ask; take the default answer everywhere (the benchmark and the tiles are skipped) |
+| `--yes` | Do not ask; take the default answer everywhere. The benchmark, copying games and the tiles are then left out unless you ask for them with `--benchmark`, `--games` or `--tiles` |
 | `--tiles`, `--no-tiles` | Add Home-screen tiles, or leave them out, without asking |
 | `--port`, `--user` | The TV's SSH port and user (`root`) |
 | `--hostkey` | PuTTY keys only: the TV's host key fingerprint |
@@ -106,8 +107,13 @@ python installer/install.py --tv ... --key ... --uninstall
 The script keeps a list on the TV, `/APPS/vidaa-retro/installed.txt`, of every file it copied and
 every folder it made. Uninstalling removes a file only if it is still exactly the file that was
 installed, puts back the older file where one was kept, and removes folders only if they are empty.
-Your games, BIOS files and saves are never touched. The check tools and their reports stay in
-`/APPS/vidaa-retro`; delete that folder by hand if you want it gone.
+Your games, BIOS files and saves are never touched.
+
+A few small things are left on purpose, because they are yours or the TV's rather than copies of files
+from here: the check tools, their reports and a saved controller layout in `/APPS/vidaa-retro`; the
+launcher's token, its list and its log; and each program's settings. Delete `/APPS/vidaa-retro` and
+`/APPS/launcher` by hand if you want them gone. A launcher that is running keeps running until the TV
+is next restarted.
 
 ## Copying your games
 
@@ -127,10 +133,10 @@ each system's files go, so you can copy them yourself.
 |---|---|---|
 | NES, Super Nintendo | A folder of games (loose files, or one zip per game, in any sub-folders), or one zip holding them all | Makes the one zip the program reads (`nes.zip`, `snes.zip`) on your PC and sends that. A zip that is already the right kind is sent as it is. For NES, a `disksys.rom` in the folder is taken as the Disk System BIOS |
 | PlayStation | A folder | `.chd`, `.pbp` and `.m3u` files go to `games/`; a `.cue` goes into a folder of its own with the files it names; `scph1001.bin` is taken as the BIOS |
-| Doom | Your game file, or a folder of them | A single file is stored as `doom.wad`, the name both Doom programs look for |
+| Doom | Your game file, or a folder of them | A single file is stored as `doom.wad`, the name both Doom programs start with. Several files keep their own names, so one of them must be `doom.wad` |
 | Dreamcast and Naomi | A folder | Each folder with a `.gdi` is copied as one disc; `.chd` and `.cdi` files as discs; zips as arcade sets, under their own names; `dc_boot.bin`, `dc_flash.bin` and `naomi.zip` as BIOS files |
 
-GZDoom has no question of its own: it uses Doom's game file.
+GZDoom uses Doom's game file, so the Doom question is asked when either of them is installed.
 
 Games copied this way are yours to manage. `--uninstall` does not remove them.
 

@@ -77,7 +77,8 @@ SYSTEMS = {
                 ("gzdoom/fm_banks/gs-by-papiezak-and-sneakernets.wopn", "/APPS/gzdoom/fm_banks/gs-by-papiezak-and-sneakernets.wopn", 0),
                 ("gzdoom/autoexec.cfg", "/APPS/gzdoom/.config/gzdoom/autoexec.cfg", 0)],
                ["/APPS/gzdoom/fm_banks", "/APPS/gzdoom/.config/gzdoom"], "loads",
-               ["any Doom game file of yours, anywhere under /APPS (it can share /APPS/doom/doom.wad)",
+               ["/APPS/doom/doom.wad          your game file, the same one Doom uses: GZDoom needs one to start,",
+                "                             and its Home tile starts it with this file",
                 "run: ./gzdoom -iwad /APPS/doom/doom.wad"]),
     "dreamcast": ("Dreamcast and Naomi (Flycast)",
                   [("dreamcast/dclist", "/APPS/dreamcast/dclist", 1), ("dreamcast/flycast_libretro.so", "/APPS/dreamcast/flycast_libretro.so", 0)],
@@ -328,7 +329,10 @@ def choose(args, free):
                 print("  %d  [%s]  %-32s %5.1f MB" % (i, "x" if n in picked else " ", SYSTEMS[n][0], size[n]))
             total = sum(size[n] for n in picked)
             print("  Chosen: %.0f MB%s" % (total, "" if free is None else "   (the TV has %d MB free under /APPS, before your games)" % free))
-            a = input("A number switches that one on or off; Enter goes on; q stops: ").strip().lower()
+            try:
+                a = input("A number switches that one on or off; Enter goes on; q stops: ").strip().lower()
+            except EOFError:                # nobody there to answer: go on with what is ticked
+                a = ""
             if a == "":
                 break
             if a == "q":
@@ -421,8 +425,9 @@ To start a program by hand, over SSH on the TV:
   cd /APPS/<folder> && <the "run:" line above>
 In a game, Select + Start on the controller leaves. With Home-screen tiles installed, A on the
 controller chooses a tile and B goes back.
-To copy one of your files to the TV:  %s install.py --tv ... --key ... --put nes.zip /APPS/nes/nes.zip
-To take everything off again:        %s install.py --tv ... --key ... --uninstall""" % (PY, PY))
+To copy one of your files to the TV:  %s installer/install.py --put nes.zip /APPS/nes/nes.zip
+To take everything off again:        %s installer/install.py --uninstall
+(Both remember your TV and key from this run.)""" % (PY, PY))
 
 
 def typed_path(text):
@@ -456,7 +461,7 @@ GAME_QUESTIONS = {
     "nes": "NES games: a folder of .nes files (or zips of them), or one zip holding them all",
     "snes": "Super Nintendo games: a folder of .sfc / .smc files (or zips of them), or one zip holding them all",
     "psx": "PlayStation: a folder with your disc images (.chd, or .cue with its .bin) and, if it is there, scph1001.bin",
-    "doom": "Doom: your game file (DOOM.WAD, DOOM2.WAD ...) or a folder of them. GZDoom uses the same one",
+    "doom": "Doom and GZDoom: your game file (DOOM.WAD, DOOM2.WAD ...; the free Freedoom works too) or a folder of them",
     "dreamcast": "Dreamcast and Naomi: a folder with your discs (one folder per .gdi disc, or .chd / .cdi files), arcade zips, and the BIOS files",
 }
 
@@ -595,6 +600,9 @@ def plan_games(n, source):
                 name = "doom.wad"                            # the one game file: under the name both Doom programs look for
             if name != "prboom.wad":
                 jobs.append((p, "%s/doom/%s" % (root, name), "game file"))
+        if len(wads) > 1 and not any(j[1].endswith("/doom.wad") for j in jobs):
+            print("  note: none of these is named doom.wad, which is the one both Doom programs start with.\n"
+                  "        Give the one you want by itself to have it stored as doom.wad (the others can stay).")
     elif n == "dreamcast":
         used = set()
         for p in files:                                      # a .gdi disc is a folder: the .gdi and every track beside it
@@ -648,9 +656,10 @@ def copy_games(tv, picked, args, free):
             print("  " + later)
             return
         print("Press Enter at any question to leave that system out.")
-    for n in picked:
-        if n not in GAME_QUESTIONS:
-            continue
+    wanted = [n for n in picked if n in GAME_QUESTIONS]
+    if "gzdoom" in picked and "doom" not in wanted:      # GZDoom alone still needs a game file, in Doom's place
+        wanted.append("doom")
+    for n in wanted:
         if given:
             source = given.get(n, "")
         else:
@@ -825,8 +834,15 @@ def tiles(tv, picked, args):
         if n == "dreamcast":                    # the emulator itself must sit beside the program that loads it
             twin("/APPS/dreamcast/flycast_libretro.so", "flycast_libretro.so")
         if n == "gzdoom":                       # started from the launcher's folder, GZDoom looks for its data here
-            tv.run("mkdir -p /APPS/gzdoom/.config/gzdoom/fm_banks; cd /APPS/gzdoom && for f in *.pk3 fm_banks/*; do "
-                   "[ -e \".config/gzdoom/$f\" ] || ln \"$f\" \".config/gzdoom/$f\" 2>/dev/null || cp -p \"$f\" \".config/gzdoom/$f\"; done")
+            rc, out, _ = tv.run("[ -d /APPS/gzdoom/.config/gzdoom/fm_banks ] || { mkdir -p /APPS/gzdoom/.config/gzdoom/fm_banks && echo dir; }; "
+                                "cd /APPS/gzdoom && for f in *.pk3 fm_banks/*; do [ -e \".config/gzdoom/$f\" ] || "
+                                "{ ln \"$f\" \".config/gzdoom/$f\" 2>/dev/null || cp -p \"$f\" \".config/gzdoom/$f\"; "
+                                "echo \"made $(md5sum \".config/gzdoom/$f\" | awk '{print $1}') $f\"; }; done")
+            for l in out.splitlines():      # listed, so that --uninstall takes these copies off again too
+                if l == "dir":
+                    records.append("dir\t/APPS/gzdoom/.config/gzdoom/fm_banks")
+                elif l.startswith("made ") and len(l.split(" ", 2)) == 3:
+                    records.append("file\t/APPS/gzdoom/.config/gzdoom/%s\t%s\t-" % (l.split(" ", 2)[2], l.split(" ", 2)[1]))
 
     # 5. each tile's page
     template = open(os.path.join(HERE, "tile.html"), encoding="utf-8").read()
@@ -1074,7 +1090,7 @@ def main():
                 print("Ports %s both answer on the TV." % " and ".join(str(x) for x in open_ports))
             else:
                 print("Neither of the usual SSH ports (2222, 8009) answers on %s. Is the address right and the TV on?" % a.tv)
-            answer = "" if a.yes else input("Which port is the TV's SSH on? [%d] " % (open_ports[0] if open_ports else 2222)).strip()
+            answer = question("Which port is the TV's SSH on?", str(open_ports[0] if open_ports else 2222))
             a.port = int(answer) if answer.isdigit() else (open_ports[0] if open_ports else 2222)
 
     tv = TV(a)

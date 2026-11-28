@@ -119,7 +119,8 @@ command with one `--games` for each system they gave a path for. What to point e
 | `doom` | The game file (a `.wad`), or a folder of them |
 | `dreamcast` | A folder holding discs, arcade zips and the BIOS files |
 
-GZDoom uses Doom's game file. If they skip this step, tell them where each system's files go
+GZDoom uses Doom's game file and will not start without one: give `doom=<path>` even when only
+GZDoom was chosen. If they skip this step, tell them where each system's files go
 (`GAMES.md`) and that `--copy-games` can be run any time later.
 
 ### 5. Home-screen tiles

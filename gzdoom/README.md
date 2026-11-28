@@ -26,8 +26,9 @@ plays Doom, Doom II and the other games and mods GZDoom supports, from your own 
 ## What you need
 
 A TV set up as the [main page](../README.md) describes, the program installed
-([installer](../installer/README.md)), and your own game file, the same one the other Doom program
-uses: [GAMES.md](../GAMES.md) says where it goes. The ready-built program is in `prebuilt/gzdoom/`.
+([installer](../installer/README.md)), and **your own game file (a WAD), which GZDoom will not start
+without**. It is the same file the other Doom program uses, `/APPS/doom/doom.wad`:
+[GAMES.md](../GAMES.md) has the details. The ready-built program is in `prebuilt/gzdoom/`.
 The free [Freedoom](https://freedoom.github.io/) game files work as well.
 
 ## Controls

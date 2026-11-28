@@ -86,7 +86,7 @@ The old single-game layout still works: a folder holding `game.chd`, `system/` a
 ```
 /APPS/doom/doomdfb
 /APPS/doom/prboom.wad             from prebuilt/doom (PrBoom's own data, free)
-/APPS/doom/doom.wad               your game file (DOOM.WAD, DOOM2.WAD, PLUTONIA.WAD, TNT.WAD ...)
+/APPS/doom/doom.wad               your game file (DOOM.WAD, DOOM2.WAD, PLUTONIA.WAD, TNT.WAD ...); required
 /APPS/doom/game.txt               optional, three lines: game file, picture size, threads
 /APPS/doom/save/
 ```
@@ -103,9 +103,16 @@ Run: `./doomdfb /APPS/doom 864000 play`
 /APPS/gzdoom/gzdoom
 /APPS/gzdoom/*.pk3 and fm_banks/                from prebuilt/gzdoom (GZDoom's own data)
 /APPS/gzdoom/.config/gzdoom/autoexec.cfg        from prebuilt/gzdoom (controller bindings)
+/APPS/doom/doom.wad                             your game file, the same one Doom uses
 ```
 
-Run: `./gzdoom -iwad /path/to/your/doom.wad`
+**GZDoom needs a game file (a WAD) of yours and will not start without one.** No game is included.
+Its Home tile starts it with `/APPS/doom/doom.wad`, the file the other Doom program uses, so one copy
+serves both, whether or not that other program is installed. Ultimate Doom, Doom II, Final Doom and
+the free [Freedoom](https://freedoom.github.io/) all work; whichever you want, store it as
+`doom.wad`. The installer's games step does this for you.
+
+Run by hand: `./gzdoom -iwad /APPS/doom/doom.wad`, or with any other game file under `/APPS`.
 
 It keeps its settings and saves under `/APPS/gzdoom` (set `TV_GZ_HOME` to move that) and writes what it
 prints to `last-run.log` there. If the program is started from another folder, put the `.pk3` files and

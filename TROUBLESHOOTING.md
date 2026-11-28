@@ -47,7 +47,9 @@ The Home screen reads its list of tiles when the TV starts. Restart the TV.
 - **PlayStation:** it needs your BIOS as `system/scph1001.bin`, and discs in `games/`.
 - **Dreamcast and Naomi:** it needs `system/dc/dc_boot.bin`; arcade sets also need `system/dc/naomi.zip`
   and must keep their MAME file names.
-- **Doom:** it needs your game file as `doom.wad`, and `prboom.wad` beside it.
+- **Doom:** it needs your game file as `/APPS/doom/doom.wad`, and `prboom.wad` beside it.
+- **GZDoom:** its tile needs the same `/APPS/doom/doom.wad`, even if the other Doom program is not
+  installed.
 
 `python installer/install.py --copy-games` puts files in the right places for you. Each program writes
 what it found to `last-run.log` in its folder when started from a tile.
