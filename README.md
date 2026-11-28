@@ -30,7 +30,11 @@ shared; © the contributors to the Freedoom project, BSD licence. No game is inc
 
 - **True 4K.** Apps on this TV normally get a 1920x1080 picture that the TV stretches. These programs
   switch the TV's graphics layer to 3840x2160 and draw into it with the GPU, one layer pixel per panel
-  pixel, so every game pixel is an exact block. [How that works](video/README.md).
+  pixel. [How that works](video/README.md).
+- **Pixel-perfect integer scaling.** With 2160 real lines to work with, a 240-line game gets exactly 9
+  screen lines to every game line, and a whole number of screen pixels across (11 for the NES). Every
+  game pixel is the same size, with no uneven rows, shimmer or blur. This is how the NES, Super
+  Nintendo and PlayStation are shown, and it is what makes their scanline and CRT filters line up.
 - **Native, not in the browser.** Each emulator is compiled for the TV and started directly, with the
   TV's own GPU, sound and USB controller. Versions tried in the TV's browser first were far slower.
 - **Six systems that feel alike.** The same controller shortcuts everywhere, and game lists, saves
