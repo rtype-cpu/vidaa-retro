@@ -83,10 +83,6 @@ pages in place of `YOUR_LAUNCHER_TOKEN`; or let `installer/install.py` do all of
 
 `installer/install.py` does all of this. By hand:
 
-`installer/install.py` does all of this. By hand:
-
-`installer/install.py` does all of this. By hand:
-
 1. Copy the package to `/APPS/re.vidaa-app-launcher.ipk`.
 2. Copy your programs to `/APPS/launcher/bin/Launcher-<name>` (mode 755). Small ones can go inside
    the package with `--program`; the emulators here were copied by hand, which survives restarts.
