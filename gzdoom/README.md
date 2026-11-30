@@ -85,9 +85,9 @@ On the test TV with Vertical Sync off, on Doom episode 1 map 5, turning on the s
 | 3840x2160 | 1920x1080 | 46 to 49 |
 | 3840x2160 | 1280x720 and 960x540 | 51 to 52 |
 
-Title screen and menus on the 1080p layer: about 118. These were measured early in the port, with
-the first screen driver, and have not been repeated; the 4K figures in particular may be lower than
-what it does today. [TECH.md](TECH.md) says what limited each.
+Title screen and menus on the 1080p layer: about 118. The 4K figures were measured again with the
+current screen driver and a fixed view, and came out the same; on the 1080p layer that fixed view
+ran at about 118. [TECH.md](TECH.md) says what limits each.
 
 ## Good to know
 

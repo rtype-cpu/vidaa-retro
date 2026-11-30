@@ -1,0 +1,43 @@
+GZDoom on the test TV, 2026-12-01, with the sdl2-vidaa screen driver (the program installed 2026-11-28).
+Episode 1 map 5 from its start, a fixed view (the view was not turning), Vertical Sync off, about 25 seconds a run.
+Started as: SDL_VIDAA_MODE=<2160 or 1080> SDL_VIDAA_STATS=1 ./gzdoom -iwad /APPS/doom/doom.wad -warp 1 5 +vid_vsync 0 +vid_scalefactor <factor>
+The first line of each run includes loading the map.
+
+=== 4K layer, scene at 3840x2160
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+sdl-vidaa: 24.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 1980 ms, 4 over 50 ms
+sdl-vidaa: 31.2 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 39 ms, 0 over 50 ms
+sdl-vidaa: layer put back to 1920x1080: result 0
+=== 4K layer, scene at 2560x1440
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+sdl-vidaa: 29.7 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 1941 ms, 4 over 50 ms
+sdl-vidaa: 41.3 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 32 ms, 0 over 50 ms
+sdl-vidaa: layer put back to 1920x1080: result 0
+=== 4K layer, scene at 1920x1080
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+sdl-vidaa: 32.4 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 1928 ms, 4 over 50 ms
+sdl-vidaa: 46.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 23 ms, 0 over 50 ms
+sdl-vidaa: 46.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 28 ms, 0 over 50 ms
+sdl-vidaa: layer put back to 1920x1080: result 0
+=== 4K layer, scene at 1280x720
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+sdl-vidaa: 34.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 1946 ms, 4 over 50 ms
+sdl-vidaa: 50.2 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 23 ms, 0 over 50 ms
+sdl-vidaa: 50.4 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 21 ms, 0 over 50 ms
+sdl-vidaa: layer put back to 1920x1080: result 0
+=== 1080p layer, scene at 1920x1080
+sdl-vidaa: screen: layer is 1920x1080
+sdl-vidaa: GPU: OpenGL ES 2 context, 4 config(s) offered, depth 24, stencil 8
+sdl-vidaa: 55.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 1939 ms, 4 over 50 ms
+sdl-vidaa: 120.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 11 ms, 0 over 50 ms
+sdl-vidaa: 118.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 20 ms, 0 over 50 ms
+sdl-vidaa: 115.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 118.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 120.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 10 ms, 0 over 50 ms
+sdl-vidaa: 118.0 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 118.8 frames a second; presenting takes 0.2 ms a frame; longest wait between frames 23 ms, 0 over 50 ms
+sdl-vidaa: layer size set again so that the TV redraws: result 0
