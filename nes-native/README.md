@@ -38,8 +38,8 @@ On the 8BitDo M30. For another pad, run [Controller setup](../padsetup/README.md
 Select is the pad's shortcut button (marked Mode on the M30). The game never sees it, which is why the
 console's own Select is on Z.
 
-In the list: up and down move one game, left and right a page, the shoulder buttons jump to the next
-letter, and B, C or Start plays.
+In the list: up and down move one game, left and right a page, the shoulder buttons jump to the previous
+or next letter, and B, C or Start plays.
 
 ## Picture options
 

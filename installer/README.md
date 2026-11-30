@@ -18,8 +18,8 @@ The address, the port and the path of your key (not the key) are remembered in
 `.vidaa-retro-installer.json` in your home folder, so later runs such as `--copy-games` or `--uninstall`
 need no options.
 
-Run it from a full copy of this repository (it takes the programs from `prebuilt/`). On Linux and macOS
-the command is `python3`.
+Run it from the unpacked installer zip of a release, or from a full copy of this repository (it takes
+the programs from `prebuilt/`). On Linux and macOS the command is `python3`.
 
 ## What you need first
 

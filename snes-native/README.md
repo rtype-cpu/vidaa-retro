@@ -40,8 +40,8 @@ Select is the pad's shortcut button (marked Mode on the M30). The game never see
 the console's Select, leaving a game sent Select and Start to the game, which in Super Mario World
 leaves the level. So the console's own Select is on Z.
 
-In the list: up and down move one game, left and right a page, the shoulder buttons jump to the next
-letter, and B, C or Start plays.
+In the list: up and down move one game, left and right a page, the shoulder buttons jump to the previous
+or next letter, and B, C or Start plays.
 
 ## Good to know
 

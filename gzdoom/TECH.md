@@ -18,8 +18,8 @@ Figures are in the [README](README.md). They were taken with the first version o
 drivers and not repeated after the move to sdl2-vidaa; raw output is in `results/`.
 
 - **On the 3840x2160 layer, the GPU.** GZDoom's last step fills all 8.3 million pixels every frame.
-  The GPU manages about 440 million pixels a second (see [gpu/](../gpu/README.md)), so that step alone
-  holds the rate to about 52 however small the scene is drawn. Mapped buffers, turning dynamic lights
+  The GPU manages about 440 million pixels a second in that step, so it alone holds the rate to
+  about 52 however small the scene is drawn. Mapped buffers, turning dynamic lights
   off and plain texture filtering made no difference.
 - **On the 1920x1080 layer, the processor**, at about 85. One GZDoom thread uses about 80% of a core,
   a second 25%, and sound 8%.

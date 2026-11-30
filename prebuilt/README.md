@@ -23,8 +23,9 @@ What each was built from, and its licence, is in [../THIRD-PARTY.md](../THIRD-PA
 (or, for Snes9x, non-commercial) programs: you may pass them on under those licences, together with
 their source as described there.
 
-Shortcuts in the programs that use the shared host (NES, SNES, PlayStation, Doom), on an 8BitDo M30:
-Select + Start leaves (or returns to the game list), Select + Y steps the screen filter; NES and SNES add
+Shortcuts in the programs that use the shared host (NES, SNES, PlayStation, Doom, Dreamcast), on an
+8BitDo M30: Select + Start leaves (or returns to the game list); NES, SNES and PlayStation have
+Select + Y to step the screen filter; NES and SNES add
 Select + shoulder buttons for save states; NES adds Select + X (cable look), Select + Z (colours), Select + C
 (frame blending), Select + A (how much of the picture's edges is hidden; hidden by default, as a
 television did) and Select + B (reset looks). The built-in layouts are the M30's; another

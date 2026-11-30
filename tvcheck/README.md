@@ -15,8 +15,8 @@ Stop at the first step that says STOP. Each step is only worth running if the on
 
 The easy way is `python installer/install.py --check-only`: it copies both tools to
 `/APPS/vidaa-retro` on the TV, runs the first two steps and shows what they print. By hand, copy
-`tvcheck.sh` and `prebuilt/tvcheck/tvbench` to a folder under `/APPS` on the TV (the installer's
-`--put` does that; the TV has no `scp`), then over SSH:
+`tvcheck.sh` and `prebuilt/tvcheck/tvbench` to a folder under `/APPS` on the TV, `/APPS/tvcheck` in
+this example (the installer's `--put` does that; the TV has no `scp`), then over SSH:
 
 ```sh
 cd /APPS/tvcheck

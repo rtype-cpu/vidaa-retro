@@ -14,7 +14,8 @@ game list, memory cards and screen filters.
   before the frame's sound is written, which puts it on screen about 14 ms sooner.
 - **A game list** of everything in the games folder.
 - **Memory cards**, one file per game.
-- **Scanline and CRT filters** drawn by the GPU, including a CRT filter with an aperture-grille mask.
+- **Scanline and CRT filters** drawn by the GPU: a CRT filter with an aperture-grille mask, and one
+  with a slot mask.
 
 ## What you need
 

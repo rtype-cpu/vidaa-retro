@@ -131,8 +131,13 @@ What using it would take:
 
 Every step is in the kernel driver for the path the whole TV picture uses, so a wrong call could blank
 video until a restart. It is probably possible with a great deal more work, and risky. With a true 4K
-graphics layer available it was not pursued. `tools/armdis.py` and `tools/mi_map.py` are the scripts used to read the
-libraries.
+graphics layer available it was not pursued here. `tools/armdis.py` and `tools/mi_map.py` are the
+scripts used to read the libraries.
+
+It has since been done elsewhere: the sister project
+[vidaa-hdhr](https://github.com/rtype-cpu/vidaa-hdhr) (live TV from an HDHomeRun) hands its own frames
+to this path with `MI_DISP_Flip`, from memory it gets from the maker's allocator, with no decoder or
+external input behind them. Its source is the working example.
 
 ## The test programs in this folder
 

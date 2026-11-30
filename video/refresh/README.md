@@ -24,4 +24,5 @@ timing figures that do not correspond to a real mode. A program therefore cannot
 screen's refresh this way, and paces itself by its sound or by the clock.
 
 Whether a program could hand frames to the video path instead is discussed in
-[../README.md](../README.md); it was not tried.
+[../README.md](../README.md). It was not tried in this project; the sister project
+[vidaa-hdhr](https://github.com/rtype-cpu/vidaa-hdhr) does it for live TV.

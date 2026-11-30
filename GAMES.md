@@ -92,7 +92,7 @@ The old single-game layout still works: a folder holding `game.chd`, `system/` a
 ```
 
 Without `game.txt` it loads `doom.wad`. Example `game.txt`: `doom2.wad`, `1600x1000`, `4`, one per line.
-Picture sizes go from 320x200 up to 2560x1600 in steps (see `doom/README.md` for speeds). The free
+Picture sizes go from 320x200 up to 2560x1600 in steps (see `doom/TECH.md` for speeds). The free
 Freedoom WADs work too.
 
 Run: `./doomdfb /APPS/doom 864000 play`
