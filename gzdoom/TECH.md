@@ -17,10 +17,14 @@ GZDoom's OpenGL ES renderer draws through ARM's Mali driver (OpenGL ES 3.2; the 
 Figures are in the [README](README.md). They were taken with the first version of the TV's SDL2
 drivers and not repeated after the move to sdl2-vidaa; raw output is in `results/`.
 
-- **On the 3840x2160 layer, the GPU.** GZDoom's last step fills all 8.3 million pixels every frame.
-  The GPU manages about 440 million pixels a second in that step, so it alone holds the rate to
-  about 52 however small the scene is drawn. Mapped buffers, turning dynamic lights
-  off and plain texture filtering made no difference.
+- **On the 3840x2160 layer, GZDoom's last step.** However small the scene was drawn, the rate
+  stopped at about 52: the step that puts the finished scene on the screen fills all 8.3 million
+  pixels every frame, and it came to about 440 million pixels a second. Mapped buffers, turning
+  dynamic lights off and plain texture filtering made no difference. That is not the GPU's own
+  limit: the benchmark in [tvcheck/](../tvcheck/README.md) fills about 1300 million pixels a
+  second, and the emulators redraw the whole 3840x2160 layer in about 7 ms. These figures are
+  from early in the port, so the cost may lie in how that step is done or in the first screen
+  driver, and 4K may do better than this today; it has not been measured again.
 - **On the 1920x1080 layer, the processor**, at about 85. One GZDoom thread uses about 80% of a core,
   a second 25%, and sound 8%.
 

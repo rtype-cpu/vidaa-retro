@@ -49,8 +49,9 @@ supported by the TV's maker.
   contains "IR Receiver"). A and B come from `/APPS/vidaa-retro/pad.txt` for the controller that
   file names, otherwise from the built-in codes of the 8BitDo M30's receiver; any other controller
   is left alone. The games take the controller for themselves while they run, so nothing reaches
-  the TV then. An empty file `/APPS/launcher/no-pad-keys` turns it off within a few seconds, and
-  removing the file turns it on again. Controllers plugged in later are found within a few seconds.
+  the TV then. An empty file `/APPS/launcher/no-pad-keys` is meant to turn it off within a few
+  seconds, and removing the file to turn it on again; a controller plugged in later is meant to be
+  found within a few seconds. Neither has been tried on the TV (see "Tested, and not").
 
 ## The token
 

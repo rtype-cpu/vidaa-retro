@@ -78,8 +78,10 @@ shared; © the contributors to the Freedoom project, BSD licence. No game is inc
 Not sure about your TV? `python installer/install.py --check-only` only looks. If something goes wrong:
 [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
-**Sister project:** [sdl2-vidaa](https://github.com/rtype-cpu/sdl2-vidaa), SDL2 for the same TV. It
+**Sister projects:** [sdl2-vidaa](https://github.com/rtype-cpu/sdl2-vidaa), SDL2 for the same TV. It
 began here as the layer under GZDoom and is kept separately so that other SDL2 programs can use it.
+And [vidaa-hdhr](https://github.com/rtype-cpu/vidaa-hdhr), live TV from an HDHomeRun on the same TV,
+started from a Home tile through the launcher service here.
 
 **No games, BIOS files or keys are included.** You supply your own; see [GAMES.md](GAMES.md).
 

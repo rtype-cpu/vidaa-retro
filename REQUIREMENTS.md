@@ -99,7 +99,8 @@ No Linux machine, cross toolchain package or TV SDK was used.
 - One TV, one firmware version. A firmware update could change any of this.
 - The picture is 60 Hz whatever the panel can do: programs draw into the TV's graphics layer, which is
   refreshed at 60 Hz (`video/refresh/README.md`).
-- GZDoom runs on a 1920x1080 layer scaled up by the TV; true 4K reached about 31 frames a second.
+- GZDoom runs on a 1920x1080 layer scaled up by the TV; true 4K reached about 31 frames a second
+  when it was measured, early in the port.
 - While a game runs, anything the TV itself draws (the volume bar, for one) flashes over it for a
   moment. On the stock Home screen that may be constant; it is untested.
 - The remote: GZDoom and the benchmark take the TV's remote for themselves while they run, over

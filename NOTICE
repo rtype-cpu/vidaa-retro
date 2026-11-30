@@ -1,7 +1,10 @@
 vidaa-retro: what the licence in LICENSE covers
 
-This licence covers the files written for this project. It does not cover the
-third-party software listed in THIRD-PARTY.md, including the built programs in
-prebuilt/, the files under */vendor/, fonts/ and dfb/gen/, and the patches in
+This licence covers the files written for this project, and the project's own
+built programs in prebuilt/ (the launcher, the benchmark and controller setup;
+the libraries linked into them keep their own licences). It does not cover the
+third-party software listed in THIRD-PARTY.md: the emulators and game engines
+among the built programs in prebuilt/ and the data files that come with them,
+the files under */vendor/, fonts/ and dfb/gen/, and the patches in
 doom/patches/ and gzdoom/patches/ (which are changes to GPL software and carry
 that software's licence).
