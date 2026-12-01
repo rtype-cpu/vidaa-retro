@@ -1,0 +1,110 @@
+GZDoom on the test TV, 2026-12-01: what its last step cost on the 3840x2160 layer, and after the change.
+Episode 1 map 5 from its start, a fixed view, Vertical Sync off, about 26 seconds a run (the first line of
+each run includes loading the map). Started as:
+  SDL_VIDAA_MODE=<2160 or 1080> SDL_VIDAA_STATS=1 ./gzdoom -iwad /APPS/doom/doom.wad -warp 1 5 +vid_vsync 0 +vid_scalefactor <factor>
+
+--- 1. Trials with the program as it was (built 2026-11-28).
+"plain last step": a stand-in shaders_gles/pp/present.fp that copies the picture and writes it opaque,
+given with -file. "no alpha pass": SDL_VIDAA_KEEP_ALPHA=1, the screen driver's own opaque pass left out.
+
+=== 1 as it is, scene 1920x1080
+sdl-vidaa: 32.3 frames a second; longest wait between frames 1960 ms, 4 over 50 ms
+sdl-vidaa: 46.8 frames a second; longest wait between frames 26 ms, 0 over 50 ms
+sdl-vidaa: 46.8 frames a second; longest wait between frames 24 ms, 0 over 50 ms
+=== 2 medium shader precision, scene 1920x1080
+sdl-vidaa: 33.5 frames a second; longest wait between frames 1938 ms, 4 over 50 ms
+sdl-vidaa: 49.3 frames a second; longest wait between frames 27 ms, 0 over 50 ms
+sdl-vidaa: 49.4 frames a second; longest wait between frames 25 ms, 0 over 50 ms
+=== 3 without the driver's alpha pass, scene 1920x1080
+sdl-vidaa: 38.0 frames a second; longest wait between frames 1933 ms, 4 over 50 ms
+sdl-vidaa: 59.8 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 59.9 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+sdl-vidaa: 59.8 frames a second; longest wait between frames 20 ms, 0 over 50 ms
+=== 4 plain last step, scene 1920x1080
+sdl-vidaa: 39.7 frames a second; longest wait between frames 1944 ms, 4 over 50 ms
+sdl-vidaa: 64.6 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+sdl-vidaa: 64.5 frames a second; longest wait between frames 22 ms, 0 over 50 ms
+sdl-vidaa: 64.2 frames a second; longest wait between frames 35 ms, 0 over 50 ms
+=== 5 plain last step and no alpha pass, scene 1920x1080
+sdl-vidaa: 50.8 frames a second; longest wait between frames 1933 ms, 4 over 50 ms
+sdl-vidaa: 101.5 frames a second; longest wait between frames 16 ms, 0 over 50 ms
+sdl-vidaa: 101.3 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+sdl-vidaa: 101.1 frames a second; longest wait between frames 20 ms, 0 over 50 ms
+sdl-vidaa: 100.9 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+sdl-vidaa: 100.8 frames a second; longest wait between frames 20 ms, 0 over 50 ms
+=== 6 plain last step and no alpha pass, scene 2560x1440
+sdl-vidaa: 44.1 frames a second; longest wait between frames 1986 ms, 4 over 50 ms
+sdl-vidaa: 78.1 frames a second; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 78.0 frames a second; longest wait between frames 20 ms, 0 over 50 ms
+sdl-vidaa: 77.8 frames a second; longest wait between frames 20 ms, 0 over 50 ms
+sdl-vidaa: 77.5 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+=== 7 plain last step and no alpha pass, scene 3840x2160
+sdl-vidaa: 32.9 frames a second; longest wait between frames 1950 ms, 4 over 50 ms
+sdl-vidaa: 48.1 frames a second; longest wait between frames 22 ms, 0 over 50 ms
+sdl-vidaa: 48.1 frames a second; longest wait between frames 22 ms, 0 over 50 ms
+
+--- 2. Three more trials, same stand-in shader and no alpha pass.
+
+=== A medium shader precision (+gles_glsl_precision 1), scene 2560x1440
+81.9, 82.1, 81.7, 82.1 frames a second
+=== B the same, scene 3840x2160
+51.7, 51.7 frames a second
+=== C dynamic lights off (+gl_lights 0), high precision, scene 3840x2160
+48.1, 48.1 frames a second
+
+--- 3. The program with the change built in (the last step copies the picture when gamma, contrast,
+brightness and saturation are at their defaults, and always writes it opaque; the driver's pass is off).
+
+=== 4K layer, scene at 3840x2160
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 32.6 frames a second; longest wait between frames 1970 ms, 4 over 50 ms
+sdl-vidaa: 47.8 frames a second; longest wait between frames 32 ms, 0 over 50 ms
+sdl-vidaa: 47.8 frames a second; longest wait between frames 24 ms, 0 over 50 ms
+=== 4K layer, scene at 2560x1440
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 44.2 frames a second; longest wait between frames 1927 ms, 4 over 50 ms
+sdl-vidaa: 77.1 frames a second; longest wait between frames 14 ms, 0 over 50 ms
+sdl-vidaa: 76.5 frames a second; longest wait between frames 22 ms, 0 over 50 ms
+sdl-vidaa: 76.3 frames a second; longest wait between frames 26 ms, 0 over 50 ms
+sdl-vidaa: 76.9 frames a second; longest wait between frames 16 ms, 0 over 50 ms
+=== 4K layer, scene at 1920x1080
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 50.3 frames a second; longest wait between frames 1943 ms, 4 over 50 ms
+sdl-vidaa: 98.6 frames a second; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 98.4 frames a second; longest wait between frames 16 ms, 0 over 50 ms
+sdl-vidaa: 96.4 frames a second; longest wait between frames 28 ms, 0 over 50 ms
+sdl-vidaa: 98.7 frames a second; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 98.7 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+=== 4K layer, scene at 1280x720
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 52.2 frames a second; longest wait between frames 1977 ms, 4 over 50 ms
+sdl-vidaa: 111.9 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 111.1 frames a second; longest wait between frames 23 ms, 0 over 50 ms
+sdl-vidaa: 111.9 frames a second; longest wait between frames 14 ms, 0 over 50 ms
+sdl-vidaa: 112.6 frames a second; longest wait between frames 14 ms, 0 over 50 ms
+sdl-vidaa: 111.0 frames a second; longest wait between frames 17 ms, 0 over 50 ms
+sdl-vidaa: 111.7 frames a second; longest wait between frames 21 ms, 0 over 50 ms
+=== 1080p layer, scene at 1920x1080
+sdl-vidaa: screen: layer is 1920x1080
+sdl-vidaa: 55.5 frames a second; longest wait between frames 1923 ms, 4 over 50 ms
+sdl-vidaa: 118.0 frames a second; longest wait between frames 22 ms, 0 over 50 ms
+sdl-vidaa: 120.0 frames a second; longest wait between frames 18 ms, 0 over 50 ms
+sdl-vidaa: 120.0 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 120.0 frames a second; longest wait between frames 16 ms, 0 over 50 ms
+sdl-vidaa: 120.0 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 119.7 frames a second; longest wait between frames 19 ms, 0 over 50 ms
+sdl-vidaa: 117.7 frames a second; longest wait between frames 23 ms, 0 over 50 ms
+=== 4K layer, scene at 2560x1440, gamma set to 1.2 (the full last step)
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 33.7 frames a second; longest wait between frames 1926 ms, 4 over 50 ms
+sdl-vidaa: 49.7 frames a second; longest wait between frames 21 ms, 0 over 50 ms
+sdl-vidaa: 49.6 frames a second; longest wait between frames 27 ms, 0 over 50 ms
+
+--- 4. In play, Vertical Sync on, 3840x2160 layer, about 40 to 50 seconds each.
+Scene at 2560x1440: 59.6 to 60.0 frames a second in every block of 300 frames; no wait over 50 ms.
+Scene at 3840x2160: 38, 40, 42, 48, 48, 48 frames a second; no wait over 50 ms.
+
+--- 5. Started with no settings given, as its Home tile starts it (the defaults: 3840x2160 layer, scene two thirds).
+sdl-vidaa: screen: layer is 3840x2160
+sdl-vidaa: 60.0 frames a second; presenting takes 11.4 ms a frame; longest wait between frames 29 ms, 0 over 50 ms
+sdl-vidaa: 60.0 frames a second; presenting takes 11.6 ms a frame; longest wait between frames 28 ms, 0 over 50 ms

@@ -37,10 +37,10 @@ index dfedbe8..52575f6 100644
  	"Please do not attempt to build for other platforms; "
  	"even if the program succeeds in a MAP01 smoke test, "
 diff --git a/src/common/platform/posix/sdl/i_main.cpp b/src/common/platform/posix/sdl/i_main.cpp
-index 4f29bb7..9ac65b4 100644
+index 4f29bb7..c9d3418 100644
 --- a/src/common/platform/posix/sdl/i_main.cpp
 +++ b/src/common/platform/posix/sdl/i_main.cpp
-@@ -148,6 +148,26 @@ void I_StartupJoysticks();
+@@ -148,6 +148,31 @@ void I_StartupJoysticks();
  
  int main (int argc, char **argv)
  {
@@ -50,12 +50,17 @@ index 4f29bb7..9ac65b4 100644
 +		const char *home = getenv("TV_GZ_HOME");
 +		if (!home) home = "/APPS/gzdoom";
 +		setenv("HOME", home, 1);
-+		// The screen layer stays at 1920x1080 (the TV scales it up): filling a 4K layer every frame
-+		// held the GPU to about 52 frames a second whatever the scene. SDL_VIDAA_MODE=2160 asks for 4K.
-+		setenv("SDL_VIDAA_MODE", "1080", 0);
++		// The screen layer is switched to 3840x2160, one layer pixel to a panel pixel, and the scene is
++		// drawn into it at 2560x1440 (vid_scalefactor's default here). SDL_VIDAA_MODE=1080 keeps the
++		// layer at 1920x1080 for the TV to scale up, which is faster still.
++		setenv("SDL_VIDAA_MODE", "2160", 0);
 +		// The game pad arrives as keyboard keys (see sdl2-vidaa); SDL_VIDAA_PAD_KEYS=0 hands it to
 +		// SDL's joystick code instead, for use with the game's own controller menu.
 +		setenv("SDL_VIDAA_PAD_KEYS", "1", 0);
++		// The picture is written opaque by the last step itself (present.fp), so the screen driver need
++		// not go over the whole screen again to make it so: at 3840x2160 that pass cost about 5 ms a
++		// frame. SDL_VIDAA_KEEP_ALPHA=0 brings the driver's pass back.
++		setenv("SDL_VIDAA_KEEP_ALPHA", "1", 0);
 +		if (!isatty(1))
 +		{
 +			char path[512];
@@ -117,6 +122,24 @@ index bbade78..502db3e 100644
  	glReadPixels(viewport.left, viewport.top, viewport.width, viewport.height, GL_RGB, GL_UNSIGNED_BYTE, &pixels[0]);
  	glPixelStorei(GL_PACK_ALIGNMENT, 4);
  
+diff --git a/src/common/rendering/gles/gles_postprocess.cpp b/src/common/rendering/gles/gles_postprocess.cpp
+index 1bedaf9..776da1b 100644
+--- a/src/common/rendering/gles/gles_postprocess.cpp
++++ b/src/common/rendering/gles/gles_postprocess.cpp
+@@ -154,6 +154,13 @@ void FGLRenderer::DrawPresentTexture(const IntRect &box, bool applyGamma)
+ 		mPresentShader->Uniforms->HdrMode = 0;
+ 		mPresentShader->Uniforms->ColorScale = (gl_dither_bpc == -1) ? 255.0f : (float)((1 << gl_dither_bpc) - 1);
+ 	}
++	// TV: with gamma, contrast, brightness and saturation all at their defaults the colour arithmetic
++	// changes nothing, yet it is done for every pixel of the screen (a power function among it). At
++	// 3840x2160 that cost about 6 ms a frame. ColorScale 0 (the OpenGL ES shader has no other use for
++	// it) tells the shader to copy the picture as it is.
++	if (mPresentShader->Uniforms->InvGamma == 1.0f && mPresentShader->Uniforms->Contrast == 1.0f &&
++		mPresentShader->Uniforms->Brightness == 0.0f && mPresentShader->Uniforms->Saturation == 1.0f)
++		mPresentShader->Uniforms->ColorScale = 0.0f;
+ 	mPresentShader->Uniforms->Scale = { screen->mScreenViewport.width / (float)mBuffers->GetWidth(), screen->mScreenViewport.height / (float)mBuffers->GetHeight() };
+ 	mPresentShader->Uniforms->Offset = { 0.0f, 0.0f };
+ 	mPresentShader->Uniforms.SetData();
 diff --git a/src/common/rendering/gles/gles_system.cpp b/src/common/rendering/gles/gles_system.cpp
 index d9bedaf..1fee41a 100644
 --- a/src/common/rendering/gles/gles_system.cpp
@@ -130,3 +153,36 @@ index d9bedaf..1fee41a 100644
  		gles.forceGLSLv100 = gles_force_glsl_v100;
  		gles.maxlights = gles_max_lights_per_surface;
  		gles.numlightvectors = (gles.maxlights * LIGHT_VEC4_NUM);
+diff --git a/src/common/rendering/r_videoscale.cpp b/src/common/rendering/r_videoscale.cpp
+index 51f2844..5935539 100644
+--- a/src/common/rendering/r_videoscale.cpp
++++ b/src/common/rendering/r_videoscale.cpp
+@@ -174,7 +174,10 @@ namespace
+ }
+ 
+ void R_ShowCurrentScaling();
+-CUSTOM_CVAR(Float, vid_scalefactor, 1.0, CVAR_ARCHIVE | CVAR_GLOBALCONFIG | CVAR_NOINITCALL)
++// TV: the scene is drawn at two thirds of the screen's size unless set otherwise, which on the 3840x2160
++// layer is 2560x1440: the largest that held 60 frames a second on the test TV (the whole of it reached
++// 38 to 48 in play). On the 1920x1080 layer (SDL_VIDAA_MODE=1080) set it to 1.
++CUSTOM_CVAR(Float, vid_scalefactor, 0.666667, CVAR_ARCHIVE | CVAR_GLOBALCONFIG | CVAR_NOINITCALL)
+ {
+ 	setsizeneeded = true;
+ 	if (self < 0.05 || self > 2.0)
+diff --git a/wadsrc/static/shaders_gles/pp/present.fp b/wadsrc/static/shaders_gles/pp/present.fp
+index a27b78f..c8f1b5d 100644
+--- a/wadsrc/static/shaders_gles/pp/present.fp
++++ b/wadsrc/static/shaders_gles/pp/present.fp
+@@ -28,5 +28,11 @@ vec4 ApplyGamma(vec4 c)
+ 
+ void main()
+ {
+-	gl_FragColor =  ApplyGamma(texture2D(InputTexture, UVOffset + TexCoord * UVScale));
++	// TV: ColorScale 0 means the colour settings are all at their defaults, and the picture is copied
++	// as it is. Either way it is written opaque: the TV blends its graphics layer over the video
++	// picture by the layer's alpha, and the scene leaves its sky with alpha 0.
++	vec4 c = texture2D(InputTexture, UVOffset + TexCoord * UVScale);
++	if (ColorScale != 0.0)
++		c = ApplyGamma(c);
++	gl_FragColor = vec4(c.rgb, 1.0);
+ }

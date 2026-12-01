@@ -150,7 +150,7 @@ python installer/install.py
 | Super Nintendo | Snes9x | 60 a second in 4K; game list, saves, save states, CRT filters | [snes-native/](snes-native/README.md) |
 | PlayStation | PCSX-ReARMed | Full speed in 4K; game list, memory cards, CRT filters | [psx/native/](psx/native/README.md) |
 | Doom | PrBoom | 60 a second, drawn by the processor at up to 2132x1000 widescreen | [doom/](doom/README.md) |
-| Doom (GPU) | GZDoom 4.14.2 | Held to 60 by default; about 85 to 120 a second with Vertical Sync off, at 1920x1080 (the TV scales it up) | [gzdoom/](gzdoom/README.md) |
+| Doom (GPU) | GZDoom 4.14.2 | 60 frames a second on the 4K layer, with the scene drawn at 2560x1440; about 77 with Vertical Sync off | [gzdoom/](gzdoom/README.md) |
 | Dreamcast and Naomi arcade | Flycast | One game list for discs and arcade sets; Marvel vs. Capcom 2 at 55 to 60 frames a second in 4K, disc and arcade versions alike | [dreamcast/](dreamcast/README.md) |
 
 All but GZDoom share one host program, `native-host/host.c`: it owns the screen (a DirectFB layer

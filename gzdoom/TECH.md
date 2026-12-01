@@ -14,26 +14,45 @@ GZDoom's OpenGL ES renderer draws through ARM's Mali driver (OpenGL ES 3.2; the 
 
 ## What limits the speed
 
-Figures are in the [README](README.md). They were taken with the first version of the TV's SDL2
-drivers. The 4K ones were taken again after the move to sdl2-vidaa, with a fixed view of the same
-map, and came out the same; raw output is in `results/`.
+Figures are in the [README](README.md); raw output is in `results/`.
 
-- **On the 3840x2160 layer, GZDoom's last step.** However small the scene was drawn, the rate
-  stopped at about 52: the step that puts the finished scene on the screen fills all 8.3 million
-  pixels every frame, and it came to about 440 million pixels a second. Mapped buffers, turning
-  dynamic lights off and plain texture filtering made no difference. That is not the GPU's own
-  limit: the benchmark in [tvcheck/](../tvcheck/README.md) fills about 1300 million pixels a
-  second, and the emulators redraw the whole 3840x2160 layer in about 7 ms. Nor is it the screen
-  driver: measured again with the current one, the rates were 31, 41, 47 and 50 at the four scene
-  sizes, as before. The cost is in what GZDoom's own last step does for every pixel of the screen.
-- **On the 1920x1080 layer, the processor**, at about 85. One GZDoom thread uses about 80% of a core,
-  a second 25%, and sound 8%.
+- **On the 3840x2160 layer, the scene.** With the scene at the full 3840x2160 the GPU draws four
+  times the pixels of 1080p, and it reaches about 48 frames a second standing still. At 2560x1440,
+  the default, it reaches about 77.
+- **On the 1920x1080 layer, the processor**, at about 85 when turning. One GZDoom thread uses about
+  80% of a core, a second 25%, and sound 8%.
 
-So the default is the 1080p layer, and the TV scales it up to the panel.
+**The last step used to cost more than half of every frame at 3840x2160.** However small the scene
+was drawn, the rate stopped at about 52. Two things went over all 8.3 million pixels of the screen
+after the scene was done:
+
+- GZDoom's last step, which puts the finished scene on the screen, worked out saturation, contrast,
+  brightness and gamma (a power function among them) for every pixel, even with all four at their
+  defaults, where they change nothing. About 6 ms a frame.
+- The screen driver then went over the screen again to make the picture opaque, because the TV
+  blends its graphics layer by alpha and GZDoom leaves its sky with alpha 0. About 5 ms a frame.
+
+The patch makes the last step a plain copy while the four settings are at their defaults (the full
+arithmetic comes back when one is moved), has it write the picture opaque itself, and tells the
+driver to leave its own pass out (`SDL_VIDAA_KEEP_ALPHA=1`). On the 3840x2160 layer, standing still:
+
+| Scene drawn at | Before | After |
+|---|---|---|
+| 3840x2160 | 31 | 48 |
+| 2560x1440 | 41 | 77 |
+| 1920x1080 | 47 | 98 |
+| 1280x720 | 50 | 112 |
+
+Tried and not kept: medium shader precision (`gles_glsl_precision 1`) gained about 5%, and its
+picture was not examined for faults; dynamic lights off, mapped buffers and plain texture filtering
+made no difference.
+
+So the default is the 3840x2160 layer with the scene at 2560x1440, which held 60 in play on the test
+TV. `SDL_VIDAA_MODE=1080` gives the 1080p layer, which the TV scales up to the panel.
 
 **Pacing.** Presenting a frame does not wait for the screen on this TV. With Vertical Sync on, the
 SDL2 driver paces frames by the clock at 60 a second; its own test program measured 60.0 that way.
-GZDoom itself was not measured with it on.
+GZDoom, started with no settings given, held 60.0 with it on.
 
 ## Controls
 
@@ -122,5 +141,7 @@ Why the unusual flags:
 
 What the GZDoom patch does: relaxes the 64-bit check, skips a shell-only step after linking, reads
 screenshots back in the format OpenGL ES requires, sends every Rendering API choice to the OpenGL ES
-renderer, and sets the SDL2 driver's options for this TV. The ZMusic patch leaves FluidSynth out,
+renderer, makes the last step a plain copy at default colour settings and has it write the picture
+opaque, starts the scene at two thirds of the screen's size, and sets the SDL2 driver's options for
+this TV (the 3840x2160 layer among them). The ZMusic patch leaves FluidSynth out,
 because it needs a library this build does not have.

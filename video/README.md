@@ -73,8 +73,9 @@ layer's surface leaves the compositor nothing to copy. With scanlines the PlaySt
 8.0 ms of GPU time and 59.9 frames a second this way.
 
 A full-screen pattern with a branch-heavy shader and `glFinish` after each frame, in a 4K window, took
-32 ms a frame: a reminder that 8.3 million pixels is a lot for this GPU, and that a 3D program is
-better off on the 1080p layer (see [gzdoom/TECH.md](../gzdoom/TECH.md)).
+32 ms a frame: a reminder that 8.3 million pixels is a lot for this GPU, and that a 3D program does
+well to draw its scene smaller than the layer and to keep its last full-screen step plain (see
+[gzdoom/TECH.md](../gzdoom/TECH.md)).
 
 ## Living with a shared layer
 
