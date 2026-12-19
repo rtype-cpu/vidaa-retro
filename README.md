@@ -10,7 +10,8 @@ saves, game lists and Home-screen tiles. Built and tested on one TV only:
   2.5 GB RAM; 32-bit ARM programs (glibc 2.31) on a 64-bit kernel
 - **Controller:** 8BitDo M30 (2.4 GHz receiver). Other pads can be taught with the controller setup
   program, which has only been tried with the M30. The TV's remote works in the menus of some programs
-- **Home screen:** alvidaa's own Home in place of the stock one (the stock Home is untested)
+- **Home screen:** alvidaa's own Home in place of the stock one (Lane 3), for everything here; and alvidaa's
+  native launcher (Lane 4), for Doom and GZDoom. The stock Home is untested
 
 | The installer's check, on the TV | Scores next to the test TV |
 |---|---|
@@ -53,7 +54,7 @@ shared; © the contributors to the Freedoom project, BSD licence. No game is inc
 2. **Get it onto a PC with Python 3.** The installer zip on the latest release is the smallest
    download and has everything needed to install; unpack it. Or take the whole repository (Code,
    Download ZIP, or clone it).
-3. **Install it**, one of two ways:
+3. **Install it**, one of two ways (on alvidaa's Lane 4 launcher, use [its own packages](#on-alvidaas-lane-4-launcher) instead):
 
    **Option 1: run the installer yourself.** On Windows, double-click `install.bat`. Anywhere:
    ```sh
@@ -100,7 +101,7 @@ root a TV, does not explain how, and cannot help with it. That is the work of
 [alvidaa](https://github.com/carteakey/alvidaa): start there, and come back when you can log in to
 your TV as root.
 
-alvidaa describes three ways of setting a TV up, which it calls lanes. Which one you are on decides
+alvidaa describes four ways of setting a TV up, which it calls lanes. Which one you are on decides
 what you can use here:
 
 | alvidaa lane | Root on the TV? | What works from this project |
@@ -108,6 +109,22 @@ what you can use here:
 | 1. External bridge (a server on another machine) | No | **Nothing.** These are programs that run on the TV as root |
 | 2. On-TV bridge | Yes | **Untested.** The programs should install and start over SSH. The stock Home screen is still running underneath, and it may flicker over the games or show through them. Home-screen tiles are probably not available: the installer checks, and leaves them out if the TV lacks what the launcher needs |
 | 3. Native Home (alvidaa's own Home in place of the stock one) | Yes | **This is what everything was built and tested on**: the programs, the installer and the Home-screen tiles |
+| 4. Native launcher (alvidaa's own program in place of the whole Home screen) | Yes | **Doom and GZDoom only, as separate packages** in [lane4/](lane4/README.md), tried on the test TV. The other systems have no package for it yet |
+
+**Lanes 3 and 4 are both supported**, with the same programs for both. Which to use depends on the Home screen
+your TV shows:
+
+| | Lane 3 | Lane 4 |
+|---|---|---|
+| Systems | All of them | Doom and GZDoom |
+| Installed with | This project's installer | alvidaa's own app installer, from the packages on the release page |
+| Started from | Home-screen tiles | The launcher's apps list |
+| Kept in | `/APPS/<system>/` | `/APPS/alvidaa/apps/` (programs) and `/APPS/alvidaa/app-data/` (games, saves, settings) |
+| Closing a game | Select + Start | Select + Start, or Home twice |
+
+One TV can hold both, and the Lane 4 packages find a `doom.wad` that the installer put in `/APPS/doom/`. Saved
+games and settings are separate, though. Lane 4 also lists your Home-screen tiles, so a game installed both ways
+appears there twice; starting this project's tiles from Lane 4 is untested.
 
 Then check your TV before installing anything: `tvcheck/` has a script that only reads, and it says
 whether the TV is the right kind at all. The installer runs it for you and tells you which Home screen
@@ -135,6 +152,15 @@ add Home-screen tiles, and can take it all off again. It works with an OpenSSH k
 ```sh
 python installer/install.py
 ```
+
+### On alvidaa's Lane 4 launcher
+
+Doom and GZDoom come as two packages on the [release page](https://github.com/rtype-cpu/vidaa-retro/releases),
+`vidaa-doom-<version>.tar.gz` and `vidaa-gzdoom-<version>.tar.gz`, which alvidaa's own app installer puts on the
+TV. The steps, where your game file goes, and a problem to know about when installing from Windows are in
+[lane4/README.md](lane4/README.md).
+
+### More about installing
 
 - What installing means for your TV, in plain terms: [SECURITY.md](SECURITY.md).
 - When something goes wrong: [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
@@ -192,6 +218,7 @@ programs.
 | `native-host/` | The program every emulator here is built around |
 | `nes-native/`, `snes-native/`, `psx/native/`, `doom/`, `gzdoom/`, `dreamcast/` | Each system: a `README.md` for using it and a `TECH.md` on how it is built and how it performs |
 | [video/](video/README.md), [gpu/](gpu/README.md) | The 4K graphics layer and the GPU: how a program uses them, and what must never be done |
+| [lane4/](lane4/README.md) | Doom and GZDoom packed for alvidaa's Lane 4 launcher, and the script that packs them |
 | [vidaa-app-launcher/](vidaa-app-launcher/README.md), [VIDAA-APP-LAUNCHER-README.md](VIDAA-APP-LAUNCHER-README.md), `launcher-tiles/` | Home-screen tiles: the service behind them, and how to add your own |
 | [sdl2-vidaa](https://github.com/rtype-cpu/sdl2-vidaa) (separate repository) | For an SDL2 program instead of an emulator core |
 

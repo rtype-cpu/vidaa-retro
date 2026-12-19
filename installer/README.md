@@ -21,6 +21,9 @@ need no options.
 Run it from the unpacked installer zip of a release, or from a full copy of this repository (it takes
 the programs from `prebuilt/`). On Linux and macOS the command is `python3`.
 
+**On alvidaa's Lane 4 launcher** this installer is untested. Doom and GZDoom have packages of their own for it:
+see [lane4/](../lane4/README.md).
+
 ## What you need first
 
 - **A rooted TV you can already reach over SSH as root.** This project does not root the TV. On the

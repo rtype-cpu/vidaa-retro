@@ -22,7 +22,7 @@ work" form for that.
 
 | Model | Firmware | Chip, as the TV reports it | GPU | Home screen | Checks | Programs | Tiles | Report |
 |---|---|---|---|---|---|---|---|---|
-| Hisense 100U7SAU (100U7 series) | V02.09.50U.Q0311 | MediaTek MT5896 (packages `mtk9655`), 4 x Cortex-A73 | Mali-G57, OpenGL ES 3.2 | alvidaa's native Home | all ok | all six run | yes | the project's own test TV |
+| Hisense 100U7SAU (100U7 series) | V02.09.50U.Q0311 | MediaTek MT5896 (packages `mtk9655`), 4 x Cortex-A73 | Mali-G57, OpenGL ES 3.2 | alvidaa's native Home (Lane 3); Doom and GZDoom also on its native launcher (Lane 4) | all ok | all six run | yes | the project's own test TV |
 
 ## What a report should hold
 

@@ -20,3 +20,4 @@ tv_root_key*
 **/obj/
 __pycache__/
 *.ppm
+lane4/dist/

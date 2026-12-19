@@ -42,8 +42,9 @@ Then ask the user, in one message:
 
 1. The TV's address on their network.
 2. The path of their private key file for the TV's root SSH (OpenSSH format, or a PuTTY `.ppk`).
-3. How the TV was rooted: which alvidaa "lane" (2, an on-TV bridge; or 3, alvidaa's own Home screen),
-   or something else.
+3. How the TV was rooted: which alvidaa "lane" (2, an on-TV bridge; 3, alvidaa's own Home screen; or
+   4, alvidaa's native launcher), or something else. On Lane 4 this installer is untested: only Doom and
+   GZDoom are available there, and [lane4/README.md](../lane4/README.md) says how to install them.
 4. The SSH port, if they know it is not 2222 or 8009 (the installer tries those two by itself).
 
 If the TV is not rooted, or they have no root SSH, stop: this project cannot help with that. Point

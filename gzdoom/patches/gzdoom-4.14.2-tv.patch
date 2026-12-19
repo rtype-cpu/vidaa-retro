@@ -36,6 +36,18 @@ index dfedbe8..52575f6 100644
  	"Only LP64/LLP64 builds are officially supported. "
  	"Please do not attempt to build for other platforms; "
  	"even if the program succeeds in a MAP01 smoke test, "
+diff --git a/src/common/menu/menu.cpp b/src/common/menu/menu.cpp
+index a07dfd3..6751b28 100644
+--- a/src/common/menu/menu.cpp
++++ b/src/common/menu/menu.cpp
+@@ -660,6 +660,7 @@ bool M_Responder (event_t *ev)
+ 				{
+ 				case GK_BACK:			mkey = MKEY_Back;		break;
+ 				case GK_ESCAPE:			mkey = MKEY_Back;		break;
++				case ' ':				mkey = MKEY_Back;		break;	// TV build: the pad's B button arrives as Space
+ 				case GK_RETURN:			mkey = MKEY_Enter;		break;
+ 				case GK_UP:				mkey = MKEY_Up;			break;
+ 				case GK_DOWN:			mkey = MKEY_Down;		break;
 diff --git a/src/common/platform/posix/sdl/i_main.cpp b/src/common/platform/posix/sdl/i_main.cpp
 index 4f29bb7..c9d3418 100644
 --- a/src/common/platform/posix/sdl/i_main.cpp
@@ -98,10 +110,31 @@ index 92bdb15..1e264e1 100644
  		else
  #endif
 diff --git a/src/common/rendering/gles/gles_framebuffer.cpp b/src/common/rendering/gles/gles_framebuffer.cpp
-index bbade78..502db3e 100644
+index bbade78..7ac5db6 100644
 --- a/src/common/rendering/gles/gles_framebuffer.cpp
 +++ b/src/common/rendering/gles/gles_framebuffer.cpp
-@@ -392,6 +392,20 @@ TArray<uint8_t> OpenGLFrameBuffer::GetScreenshotBuffer(int &pitch, ESSType &colo
+@@ -192,6 +192,20 @@ void OpenGLFrameBuffer::CopyScreenToBuffer(int width, int height, uint8_t* scr)
+ 
+ 	// strictly speaking not needed as the glReadPixels should block until the scene is rendered, but this is to safeguard against shitty drivers
+ 	glFinish();
++	if (gles.glesMode == GLES_MODE_GLES)
++	{
++		// TV build: as in GetScreenshotBuffer below; asking for RGB left the saved game's picture as random memory.
++		TArray<uint8_t> rgba;
++		rgba.Resize(width * height * 4);
++		glReadPixels(0, 0, width, height, GL_RGBA, GL_UNSIGNED_BYTE, &rgba[0]);
++		for (int i = 0, n = width * height; i < n; i++)
++		{
++			scr[i * 3] = rgba[i * 4];
++			scr[i * 3 + 1] = rgba[i * 4 + 1];
++			scr[i * 3 + 2] = rgba[i * 4 + 2];
++		}
++	}
++	else
+ 	glReadPixels(0, 0, width, height, GL_RGB, GL_UNSIGNED_BYTE, scr);
+ }
+ 
+@@ -392,6 +406,20 @@ TArray<uint8_t> OpenGLFrameBuffer::GetScreenshotBuffer(int &pitch, ESSType &colo
  	TArray<uint8_t> pixels;
  	pixels.Resize(viewport.width * viewport.height * 3);
  	glPixelStorei(GL_PACK_ALIGNMENT, 1);
@@ -186,3 +219,20 @@ index a27b78f..c8f1b5d 100644
 +		c = ApplyGamma(c);
 +	gl_FragColor = vec4(c.rgb, 1.0);
  }
+diff --git a/wadsrc/static/zscript/engine/ui/menu/loadsavemenu.zs b/wadsrc/static/zscript/engine/ui/menu/loadsavemenu.zs
+index 82b5ea4..8cb4d59 100644
+--- a/wadsrc/static/zscript/engine/ui/menu/loadsavemenu.zs
++++ b/wadsrc/static/zscript/engine/ui/menu/loadsavemenu.zs
+@@ -522,8 +522,10 @@ class SaveMenu : LoadSaveMenu
+ 
+ 		if (mkey == MKEY_Enter)
+ 		{
+-			String SavegameString = (Selected != 0)? manager.GetSavegame(Selected).SaveTitle : "";
+-			mInput = TextEnterMenu.OpenTextEnter(self, Menu.OptionFont(), SavegameString, -1, fromcontroller);
++			// TV build: there is usually no keyboard, so suggest a name (map, date, time) and open the letter
++			// grid, which starts on "end" when there is a name: choosing once more saves.
++			String SavegameString = String.Format("%s %s", Level.MapName, SystemTime.Format("%d %b %H:%M", SystemTime.Now()));
++			mInput = TextEnterMenu.OpenTextEnter(self, Menu.OptionFont(), SavegameString, -1, true);
+ 			mInput.ActivateMenu();
+ 			mEntering = true;
+ 		}

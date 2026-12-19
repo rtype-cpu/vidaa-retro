@@ -143,5 +143,6 @@ What the GZDoom patch does: relaxes the 64-bit check, skips a shell-only step af
 screenshots back in the format OpenGL ES requires, sends every Rendering API choice to the OpenGL ES
 renderer, makes the last step a plain copy at default colour settings and has it write the picture
 opaque, starts the scene at two thirds of the screen's size, and sets the SDL2 driver's options for
-this TV (the 3840x2160 layer among them). The ZMusic patch leaves FluidSynth out,
+this TV (the 3840x2160 layer among them). In menus it makes Space, which is what the pad's B arrives as,
+go back, and it suggests a name for a saved game. The saved game's picture is read back as RGBA too. The ZMusic patch leaves FluidSynth out,
 because it needs a library this build does not have.

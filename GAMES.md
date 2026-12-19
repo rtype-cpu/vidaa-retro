@@ -11,6 +11,9 @@ your own files to these places if you tell it where they are on your PC:
 python installer/install.py --tv TV_IP --key <your key> --copy-games
 ```
 
+The folders below are for the installer and the Home-screen tiles. On alvidaa's Lane 4 launcher, Doom and GZDoom
+look in other folders first: see [lane4/README.md](lane4/README.md#your-game-file).
+
 To copy one file yourself (the test TV has no `scp` or `sftp`, so it goes through the SSH connection):
 
 ```sh

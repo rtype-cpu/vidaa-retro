@@ -22,7 +22,7 @@ been tried on any other model.
 | Security | SELinux enforcing: programs only run from under `/APPS` |
 | Storage used | `/APPS`, an ext4 partition with about 2 GB free before any games |
 | Controller | 8BitDo M30 with its 2.4 GHz USB receiver; the TV's own remote for menus |
-| Home screen | alvidaa's own Home in place of the stock one |
+| Home screen | alvidaa's own Home in place of the stock one (Lane 3). Doom and GZDoom were also run on alvidaa's native launcher (Lane 4, v4.0) |
 | Network | Wi-Fi; root SSH on port 8009 (alvidaa's current notes use 2222) |
 
 ## What you need on the TV

@@ -31,6 +31,9 @@ without**. It is the same file the other Doom program uses, `/APPS/doom/doom.wad
 [GAMES.md](../GAMES.md) has the details. The ready-built program is in `prebuilt/gzdoom/`.
 The free [Freedoom](https://freedoom.github.io/) game files work as well.
 
+On alvidaa's Lane 4 launcher, use the package in [lane4/](../lane4/README.md) instead of the installer. Your
+game file and saves are in other folders there.
+
 ## Controls
 
 On the 8BitDo M30. For another pad, run [Controller setup](../padsetup/README.md) first.
@@ -39,13 +42,15 @@ On the 8BitDo M30. For another pad, run [Controller setup](../padsetup/README.md
 |---|---|
 | Direction pad | Walk and turn |
 | A | Fire |
-| B | Use |
+| B | Use; in menus, back |
 | C | Run |
 | X / Y | Previous / next weapon |
 | Z | Map |
 | Shoulders | Strafe |
 | Start | Menu |
 | Select + Start | Quit |
+
+**Saving:** choose a slot with A. A name (map, date and time) is filled in, and A again saves. B cancels.
 
 **The TV's remote:** arrows move, OK chooses, Back goes back. While the game runs the remote belongs
 to it and the TV does not react to it. **If the game ever stops answering, press Back five times

@@ -20,6 +20,9 @@ A TV set up as the [main page](../README.md) describes, the program installed
 goes. The ready-built program is `prebuilt/doom/doomdfb`, with `prboom.wad` (PrBoom's own data, which
 must sit beside your game file).
 
+On alvidaa's Lane 4 launcher, use the package in [lane4/](../lane4/README.md) instead of the installer. Your
+game file and saves are in other folders there.
+
 ## Controls
 
 On the 8BitDo M30. For another pad, run [Controller setup](../padsetup/README.md) first.

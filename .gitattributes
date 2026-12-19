@@ -7,3 +7,5 @@ vidaa-app-launcher/boot-service/* text eol=lf
 # The ready-built files are copied to the TV as they are and compared by checksum: never change a byte of them.
 prebuilt/** -text
 *.bat text eol=crlf
+lane4/**/*.json text eol=lf
+lane4/licences/** -text
