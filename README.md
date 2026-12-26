@@ -157,7 +157,7 @@ python installer/install.py
 
 Doom and GZDoom come as two packages on the [release page](https://github.com/rtype-cpu/vidaa-retro/releases),
 `vidaa-doom-<version>.tar.gz` and `vidaa-gzdoom-<version>.tar.gz`, which alvidaa's own app installer puts on the
-TV. The steps, where your game file goes, and a problem to know about when installing from Windows are in
+TV. They are in its Homebrew catalog too. Use alvidaa v4.1 or later. The steps, and where your game file goes, are in
 [lane4/README.md](lane4/README.md).
 
 ### More about installing

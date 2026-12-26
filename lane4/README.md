@@ -6,10 +6,11 @@ format that launcher starts. If your TV uses the installer and Home tiles of thi
 
 **Status: run on one TV, the 100U7SAU, on 2026-12-19** in a trial of alvidaa v4.0: both were installed with
 alvidaa's tool, started, saved a game, and closed with Home pressed twice. Loading a saved game has not been
-confirmed there.
+confirmed there. They have not been run on alvidaa v4.1 yet.
 
-**Installing from Windows:** alvidaa's installer (v4.0) leaves the game program without permission to run, and
-the app closes at once with "Permission denied" in its log. Until that is fixed there, install from Linux or macOS.
+**Use alvidaa v4.1 or later.** It fixes two problems in v4.0: installing from Windows left the game program without
+permission to run, so the app closed at once with "Permission denied" in its log; and leaving any app ended the
+launcher if the TV's current input was HDMI4.
 
 ## Building
 
@@ -23,13 +24,20 @@ SHA-256. The same files always give the same checksum.
 ## Installing
 
 Download the package from this project's [releases](https://github.com/rtype-cpu/vidaa-retro/releases), then, in
-a copy of alvidaa (v4.0 or later), with its launcher already on the TV:
+a copy of alvidaa (v4.1 or later), with its launcher already on the TV:
 
 ```sh
 python backends/directfb-launcher/tv-runner/install-standalone.py install-app vidaa-doom-0.1.6.tar.gz --host <tv> --port <port> --key <key> --execute
 ```
 
 Without `--execute` it changes nothing on the TV.
+
+Both are also in alvidaa's Homebrew catalog, as `vidaa-doom` and `vidaa-gzdoom`. That way needs no download first:
+alvidaa fetches the package from our releases and checks it. We have not tried it on a TV yet.
+
+```sh
+python tools/homebrew/homebrew.py install vidaa-doom --host <tv> --port <port> --key <key> --execute
+```
 
 ## Your game file
 
