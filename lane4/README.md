@@ -4,9 +4,9 @@ Packages of the ready-built [Doom](../doom/README.md) and [GZDoom](../gzdoom/REA
 [alvidaa](https://github.com/carteakey/alvidaa)'s Lane 4 (its own native launcher), in the `app.json`
 format that launcher starts. If your TV uses the installer and Home tiles of this project, you don't need these.
 
-**Status: run on one TV, the 100U7SAU, on 2026-12-19** in a trial of alvidaa v4.0: both were installed with
-alvidaa's tool, started, saved a game, and closed with Home pressed twice. Loading a saved game has not been
-confirmed there. They have not been run on alvidaa v4.1 yet.
+**Status: run on one TV, the 100U7SAU,** in trials of alvidaa v4.0 (2026-12-19) and v4.1 (2026-12-29). On v4.0 both
+were installed, started, saved a game, and closed with Home pressed twice. On v4.1 both started and closed the same
+way, and GZDoom saved a game and loaded it again. Loading a saved game in Doom has not been confirmed.
 
 **Use alvidaa v4.1 or later.** It fixes two problems in v4.0: installing from Windows left the game program without
 permission to run, so the app closed at once with "Permission denied" in its log; and leaving any app ended the
@@ -33,7 +33,7 @@ python backends/directfb-launcher/tv-runner/install-standalone.py install-app vi
 Without `--execute` it changes nothing on the TV.
 
 Both are also in alvidaa's Homebrew catalog, as `vidaa-doom` and `vidaa-gzdoom`. That way needs no download first:
-alvidaa fetches the package from our releases and checks it. We have not tried it on a TV yet.
+alvidaa fetches the package from our releases and checks it. We have installed and removed GZDoom that way on the TV; Doom's entry has not been tried on one.
 
 ```sh
 python tools/homebrew/homebrew.py install vidaa-doom --host <tv> --port <port> --key <key> --execute
